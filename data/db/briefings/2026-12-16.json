@@ -1,0 +1,749 @@
+{
+ "counts": {
+  "by_city": {
+   "cortina": 1,
+   "london": 28,
+   "luxembourg": 84,
+   "nyc": 9,
+   "paris": 6,
+   "venice": 2
+  },
+  "live_events": 130,
+  "signals_24h": 16
+ },
+ "date": "2026-12-16",
+ "empty_note": null,
+ "generated_at": "2026-12-16T01:12:38+00:00",
+ "run_id": "20261216T011238Z-7cd4",
+ "sections": {
+  "booking_deadlines": [],
+  "changes": [
+   {
+    "at": "2026-12-14T22:40:47+00:00",
+    "city": "luxembourg",
+    "event_id": "christmas-brass-2026-73b4a42e",
+    "field": "end",
+    "new": "2026-12-16T19:30:00+01:00",
+    "old": "2026-12-16T21:30:00+01:00",
+    "title": "CHRISTMAS BRASS 2026"
+   },
+   {
+    "at": "2026-12-14T22:40:47+00:00",
+    "city": "luxembourg",
+    "event_id": "christmas-brass-2026-73b4a42e",
+    "field": "venue_name",
+    "new": "125 Rue de Treves",
+    "old": "35 Boulevard Charles Simonis",
+    "title": "CHRISTMAS BRASS 2026"
+   },
+   {
+    "at": "2026-12-16T01:12:38+00:00",
+    "city": "luxembourg",
+    "event_id": "christmas-brass-2026-73b4a42e",
+    "field": "end",
+    "new": "2026-12-16T21:30:00+01:00",
+    "old": "2026-12-16T19:30:00+01:00",
+    "title": "CHRISTMAS BRASS 2026"
+   },
+   {
+    "at": "2026-12-16T01:12:38+00:00",
+    "city": "luxembourg",
+    "event_id": "christmas-brass-2026-73b4a42e",
+    "field": "venue_name",
+    "new": "35 Boulevard Charles Simonis",
+    "old": "125 Rue de Treves",
+    "title": "CHRISTMAS BRASS 2026"
+   },
+   {
+    "at": "2026-12-16T01:12:38+00:00",
+    "city": "luxembourg",
+    "event_id": "christmas-brass-2026-73b4a42e",
+    "field": "end",
+    "new": "2026-12-16T19:30:00+01:00",
+    "old": "2026-12-16T21:30:00+01:00",
+    "title": "CHRISTMAS BRASS 2026"
+   },
+   {
+    "at": "2026-12-16T01:12:38+00:00",
+    "city": "luxembourg",
+    "event_id": "christmas-brass-2026-73b4a42e",
+    "field": "venue_name",
+    "new": "125 Rue de Treves",
+    "old": "35 Boulevard Charles Simonis",
+    "title": "CHRISTMAS BRASS 2026"
+   }
+  ],
+  "discovered_24h": [
+   {
+    "category": "art",
+    "city": "nyc",
+    "end": "2026-12-16T16:00:00-05:00",
+    "event_id": "a-closer-look-guided-close-looking-throu-573fbf9b",
+    "start": "2026-12-16T16:00:00-05:00",
+    "title": "A Closer Look: Guided Close-Looking Through Dialogue",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   },
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2026-12-18T10:00:00+01:00",
+    "event_id": "museum-knitting-cafe-mamie-et-moi-aed37b61",
+    "start": "2026-12-18T10:00:00+01:00",
+    "title": "Museum knitting café – Mamie et moi",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   },
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2026-12-18T15:30:00+01:00",
+    "event_id": "petrusse-casemates-guided-tour-98ac6474",
+    "start": "2026-12-18T14:30:00+01:00",
+    "title": "Pétrusse Casemates - Guided Tour",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   },
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2026-12-18T18:00:00+01:00",
+    "event_id": "queer-possibilities-at-villa-vauban-1ed628cf",
+    "start": "2026-12-18T18:00:00+01:00",
+    "title": "Queer possibilities at Villa Vauban?",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · free"
+   },
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2026-12-18T18:00:00+01:00",
+    "event_id": "queer-choir-luxembourg-0452568e",
+    "start": "2026-12-18T18:00:00+01:00",
+    "title": "Queer Choir Luxembourg",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2026-12-18T18:00:00+01:00",
+    "event_id": "visite-guidee-reguliere-the-other-side-o-94b2786b",
+    "start": "2026-12-18T18:00:00+01:00",
+    "title": "Visite guidée régulière : The other side of Wil Lofy",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · free"
+   },
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2026-12-18T20:30:00+01:00",
+    "event_id": "gingerbread-house-decorating-workshop-6e600310",
+    "start": "2026-12-18T18:30:00+01:00",
+    "title": "Gingerbread House Decorating Workshop",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2026-12-18T19:00:00+01:00",
+    "event_id": "visite-guidee-reguliere-une-promenade-a-09a38131",
+    "start": "2026-12-18T19:00:00+01:00",
+    "title": "Visite guidée régulière: Une promenade à travers l’art",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · free"
+   },
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2026-12-19T17:00:00+01:00",
+    "event_id": "vanguard-an-ai-leadership-intensive-foun-7a3b2e33",
+    "start": "2026-12-19T09:00:00+01:00",
+    "title": "VANGUARD — An AI & Leadership Intensive. Founding Cohort, English.",
+    "urgency": "book_soon",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   },
+   {
+    "category": "culture",
+    "city": "luxembourg",
+    "end": "2026-12-17T23:00:00+01:00",
+    "event_id": "blues-impact-9dca8f50",
+    "start": "2026-12-17T20:30:00+01:00",
+    "title": "Blues Impact",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   }
+  ],
+  "discovered_24h_signals": [
+   {
+    "city": "venice",
+    "signal_id": "sig-ec5e6fe57f63",
+    "source": "Bing News — Venezia mostre e design",
+    "title": "Inaugurazione anno accademico Belle Arti Foggia, ospite il presidente della Biennale di Venezia",
+    "url": "https://www.immediato.net/2026/12/15/inaugurazione-anno-accademico-belle-arti-foggia-ospite-il-presidente-della-biennale-di-venezia/"
+   },
+   {
+    "city": "venice",
+    "signal_id": "sig-0f7818b85ece",
+    "source": "Bing News — Venezia mostre e design",
+    "title": "L'Accademia di Belle Arti di Foggia inaugura l'anno accademico con il presidente della Biennale di Venezia",
+    "url": "https://www.statoquotidiano.it/15/12/2026/laccademia-di-belle-arti-di-foggia-inaugura-lanno-accademico-con-il-presidente-della-biennale-di-venezia/"
+   },
+   {
+    "city": "cortina",
+    "signal_id": "sig-2e63a05e3879",
+    "source": "Bing News — Cortina ski season",
+    "title": "Bormio, ok della FIS per la Coppa del Mondo: debutta l'anello \"La Stele\"",
+    "url": "https://www.intornotirano.it/articoli/sport-e-tempo-libero/bormio-ok-della-fis-per-la-coppa-del-mondo-debutta-l-anello-la-stele"
+   },
+   {
+    "city": "paris",
+    "signal_id": "sig-0a64c59aa146",
+    "source": "Connaissance des Arts",
+    "title": "« Je n’arrive plus à m’arrêter » : perle après perle, Mika Ninagawa fait scintiller le Grand Palais",
+    "url": "https://www.connaissancedesarts.com/arts-expositions/paris/je-narrive-plus-a-marreter-perle-apres-perle-mika-ninagawa-fait-scintiller-le-grand-palais-11219527/"
+   },
+   {
+    "city": "paris",
+    "signal_id": "sig-f040dd0028e2",
+    "source": "Vogue France",
+    "title": "Emily in Paris : ce qu'il faut retenir de The Last Runway, le grand défilé dévoilé au Grand Palais",
+    "url": "https://www.vogue.fr/article/emily-in-pari-the-last-runway-grand-palais-mode"
+   },
+   {
+    "city": "paris",
+    "signal_id": "sig-df5167337052",
+    "source": "Bing News — Paris ouvertures",
+    "title": "Le patriarcat relégué au passé dans un musée éphémère à Paris",
+    "url": "https://www.msn.com/fr-fr/actualite/france/le-patriarcat-rel%C3%A9gu%C3%A9-au-pass%C3%A9-dans-un-mus%C3%A9e-%C3%A9ph%C3%A9m%C3%A8re-%C3%A0-paris/ar-AA2jzT3w"
+   },
+   {
+    "city": "paris",
+    "signal_id": "sig-f6095d446e48",
+    "source": "Bing News — Paris vernissages",
+    "title": "Paris noir en Martinique : l’exposition du Centre Pompidou ouvre à l’Habitation Clément",
+    "url": "https://www.afrik.com/paris-noir-en-martinique-l-exposition-du-centre-pompidou-ouvre-a-l-habitation-clement"
+   },
+   {
+    "city": "nyc",
+    "signal_id": "sig-8cded507e095",
+    "source": "Bing News — NYC openings",
+    "title": "Israeli chef’s New York restaurant awarded Michelin star less than a year after opening",
+    "url": "https://www.thejc.com/news/world/israeli-chefs-new-york-restaurant-awarded-michelin-star-less-than-a-year-after-opening-k8xd0kxr"
+   },
+   {
+    "city": "nyc",
+    "signal_id": "sig-b72453a522f3",
+    "source": "Bing News — NYC openings",
+    "title": "All the new restaurant openings to know in New York City",
+    "url": "https://www.msn.com/en-us/money/general/all-the-new-restaurant-openings-to-know-in-new-york-city/ar-AA2gLijG"
+   },
+   {
+    "city": "nyc",
+    "signal_id": "sig-0678902f9ccb",
+    "source": "Bing News — NYC openings",
+    "title": "Hot restaurant group Catch Hospitality opening new spot at 9 West 57 St.",
+    "url": "https://www.msn.com/en-us/news/other/hot-restaurant-group-catch-hospitality-opening-new-spot-at-9-west-57-st/ar-AA2iZrh2"
+   }
+  ],
+  "last_minute": [
+   {
+    "category": "seasonal",
+    "city": "luxembourg",
+    "end": "2026-12-16T16:00:00+01:00",
+    "event_id": "christmas-carol-ee50a23c",
+    "start": "2026-12-16T15:00:00+01:00",
+    "title": "CHRISTMAS CAROL",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · seen in 2 sources"
+   },
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2026-12-16T19:30:00+01:00",
+    "event_id": "jewellery-workshop-at-umani-with-murmure-e7a69c37",
+    "start": "2026-12-16T18:00:00+01:00",
+    "title": "Jewellery workshop at Umani with Murmures Précieux",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   },
+   {
+    "category": "seasonal",
+    "city": "luxembourg",
+    "end": "2026-12-16T19:30:00+01:00",
+    "event_id": "christmas-brass-2026-73b4a42e",
+    "start": "2026-12-16T19:30:00+01:00",
+    "title": "CHRISTMAS BRASS 2026",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · seen in 2 sources · free"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2026-12-17T18:00:00+01:00",
+    "event_id": "visite-guidee-reguliere-the-luxembourg-s-875188b6",
+    "start": "2026-12-17T18:00:00+01:00",
+    "title": "Visite guidée régulière: The Luxembourg Story",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · free"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2026-12-17T18:30:00+01:00",
+    "event_id": "museum-break-workshop-creatif-pour-adult-3ce01b03",
+    "start": "2026-12-17T18:30:00+01:00",
+    "title": "Museum Break : Workshop créatif pour adultes – macramé",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · free"
+   },
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2026-12-17T19:00:00+01:00",
+    "event_id": "selah-sue-and-the-gallands-99675a4c",
+    "start": "2026-12-17T19:00:00+01:00",
+    "title": "Selah Sue and The Gallands",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   }
+  ],
+  "new_openings": [
+   {
+    "city": "paris",
+    "published_at": "2026-12-09T06:00:37+00:00",
+    "signal_id": "sig-53eebc8dff6c",
+    "source": "Connaissance des Arts",
+    "title": "Warhol, Giacometti, Niki de Saint Phalle… : 150 œuvres du Centre Pompidou face aux trésors du Louvre dans une exposition inédite en février 2027",
+    "url": "https://www.connaissancedesarts.com/musees/musee-louvre/warhol-giacometti-niki-de-saint-phalle-150-oeuvres-du-centre-pompidou-face-aux-tresors-du-louvre-dans-une-exposition-inedite-en-fevrier-2027-11219306/",
+    "why": "opening reported by Connaissance des Arts"
+   },
+   {
+    "city": "venice",
+    "published_at": "2026-12-09T08:37:00+00:00",
+    "signal_id": "sig-e610f76c05a9",
+    "source": "VeneziaToday",
+    "title": "San Marco, riaperta dopo tre giorni la calle dov'era esplosa la tubatura",
+    "url": "https://www.veneziatoday.it/cronaca/san-marco-riaperta-calle-dov-era-esplosa-tubatura.html",
+    "why": "opening reported by VeneziaToday"
+   },
+   {
+    "city": "nyc",
+    "published_at": "2026-12-09T15:00:00+00:00",
+    "signal_id": "sig-e0c645d785d9",
+    "source": "Eater New York",
+    "title": "The Lord’s Team Opens a Tiny But Mighty Wine Bar in the East Village",
+    "url": "https://ny.eater.com/news/415430/friars-nyc-wine-bar-opens-chippys-east-village-ed-szymanski-patricia-howard-new-york",
+    "why": "opening reported by Eater New York"
+   },
+   {
+    "city": "paris",
+    "published_at": "2026-12-09T16:19:22+00:00",
+    "signal_id": "sig-57d2ff6c2b2a",
+    "source": "Vogue France",
+    "title": "L’ouverture de “La La Land” : 6 minutes qui ont marqué l’histoire du cinéma",
+    "url": "https://www.vogue.fr/article/scene-ouverture-la-la-land-6-minutes-qui-ont-marque-lhistoire-du-cinema",
+    "why": "opening reported by Vogue France"
+   },
+   {
+    "city": "nyc",
+    "published_at": "2026-12-09T20:45:00+00:00",
+    "signal_id": "sig-d7057ca4c657",
+    "source": "6sqft",
+    "title": "JFK Airport’s new Terminal 6 opens with ‘museum-caliber’ contemporary art",
+    "url": "https://www.6sqft.com/jfk-airports-new-terminal-6-opens-with-museum-caliber-contemporary-art/",
+    "why": "opening reported by 6sqft"
+   },
+   {
+    "city": "luxembourg",
+    "published_at": "2026-12-10T04:00:00+00:00",
+    "signal_id": "sig-12b4d347698d",
+    "source": "Luxemburger Wort",
+    "title": "Die polnische Pierogi-Fabrik ist hiermit eröffnet",
+    "url": "https://www.wort.lu/luxemburg/stadaland/die-polnische-pierogi-fabrik-ist-hiermit-eroeffnet/165816040.html",
+    "why": "opening reported by Luxemburger Wort"
+   },
+   {
+    "city": "london",
+    "published_at": "2026-12-10T10:18:22+00:00",
+    "signal_id": "sig-5e97d54eb796",
+    "source": "Londonist",
+    "title": "The Design Museum Is Opening A Lego Exhibition In 2027",
+    "url": "https://londonist.com/london/museums-and-galleries/lego-exhibition-design-museum-2027",
+    "why": "opening reported by Londonist"
+   },
+   {
+    "city": "paris",
+    "published_at": "2026-12-10T12:00:29+00:00",
+    "signal_id": "sig-70ebdb1c704e",
+    "source": "Vogue France",
+    "title": "L’exposition “Virgil Abloh : The Codes” ouvre ses portes à New York",
+    "url": "https://www.vogue.fr/article/exposition-virgil-abloh-the-codes-new-york",
+    "why": "opening reported by Vogue France"
+   },
+   {
+    "city": "venice",
+    "published_at": "2026-12-10T12:16:18+00:00",
+    "signal_id": "sig-22aa70d315cd",
+    "source": "VeneziaToday",
+    "title": "Inaugurata la casa della comunità di Martellago, servizi sanitari in 24 ambulatori",
+    "url": "https://www.veneziatoday.it/cronaca/inaugurata-casa-della-comunita-martellago.html",
+    "why": "opening reported by VeneziaToday"
+   },
+   {
+    "city": "london",
+    "published_at": "2026-12-10T13:40:05+00:00",
+    "signal_id": "sig-5d4b5ff6f224",
+    "source": "Wallpaper*",
+    "title": "A new Lego exhibition is coming to the Design Museum in London",
+    "url": "https://www.wallpaper.com/design-interiors/lego-exhibition-announced-design-museum-london",
+    "why": "opening reported by Wallpaper*"
+   }
+  ],
+  "plan_a_trip": [
+   {
+    "category": "fashion",
+    "city": "paris",
+    "end": "2027-01-24",
+    "event_id": "ev-pa-pfw-men-fw27",
+    "start": "2027-01-19",
+    "title": "Paris Fashion Week — Menswear FW 2027-28",
+    "urgency": "plan_ahead",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: fashion week · worth a trip"
+   },
+   {
+    "category": "art",
+    "city": "venice",
+    "end": "2027-11-21",
+    "event_id": "ev-ve-biennale-architettura-2027",
+    "start": "2027-05-08",
+    "title": "Biennale Architettura 2027",
+    "urgency": "plan_ahead",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: biennale · worth a trip"
+   },
+   {
+    "category": "fashion",
+    "city": "paris",
+    "end": "2027-03-09",
+    "event_id": "ev-pa-pfw-women-fw27",
+    "start": "2027-03-01",
+    "title": "Paris Fashion Week — Womenswear FW 2027-28",
+    "urgency": "plan_ahead",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: fashion week · worth a trip"
+   },
+   {
+    "category": "sports",
+    "city": "cortina",
+    "end": "2027-01-17",
+    "event_id": "ev-co-ski-world-cup-2027",
+    "start": "2027-01-15",
+    "title": "Ski World Cup — women's speed races, Cortina",
+    "urgency": "plan_ahead",
+    "verification_status": "announced_pending",
+    "why": "reputable publication · distinctive: world cup · worth a trip"
+   },
+   {
+    "category": "sports",
+    "city": "paris",
+    "end": "2027-06-06",
+    "event_id": "ev-pa-roland-garros-2027",
+    "start": "2027-05-23",
+    "title": "Roland-Garros 2027",
+    "urgency": "plan_ahead",
+    "verification_status": "announced_pending",
+    "why": "organiser/partner source · distinctive: grand slam · worth a trip"
+   },
+   {
+    "category": "sports",
+    "city": "london",
+    "end": "2027-07-11",
+    "event_id": "ev-lo-wimbledon-2027",
+    "start": "2027-06-28",
+    "title": "The Championships, Wimbledon 2027",
+    "urgency": "plan_ahead",
+    "verification_status": "announced_pending",
+    "why": "organiser/partner source · distinctive: grand slam · worth a trip"
+   },
+   {
+    "category": "seasonal",
+    "city": "venice",
+    "end": "2027-02-09",
+    "event_id": "ev-ve-carnevale-2027",
+    "start": null,
+    "title": "Carnevale di Venezia 2027",
+    "urgency": "information_pending",
+    "verification_status": "expected",
+    "why": "official source · distinctive: opening · worth a trip"
+   },
+   {
+    "category": "fashion",
+    "city": "paris",
+    "end": "2027-01-28",
+    "event_id": "ev-pa-couture-ss27",
+    "start": "2027-01-25",
+    "title": "Haute Couture Week — Spring/Summer 2027",
+    "urgency": "plan_ahead",
+    "verification_status": "confirmed",
+    "why": "official source · worth a trip"
+   }
+  ],
+  "this_week": [
+   {
+    "category": "art",
+    "city": "nyc",
+    "end": "2026-12-16T12:00:00-05:00",
+    "event_id": "exhibition-tour-roy-lichtenstein-like-ne-2ea36533",
+    "start": "2026-12-16T12:00:00-05:00",
+    "title": "Exhibition Tour: Roy Lichtenstein: Like New",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: limited · happening within two weeks"
+   },
+   {
+    "category": "art",
+    "city": "nyc",
+    "end": "2026-12-16T14:00:00-05:00",
+    "event_id": "exhibition-tour-the-lost-world-the-art-o-451d2782",
+    "start": "2026-12-16T14:00:00-05:00",
+    "title": "Exhibition Tour: The Lost World: The Art of Minnie Evans",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: limited · happening within two weeks"
+   },
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2026-12-17T20:30:00+01:00",
+    "event_id": "queer-choir-luxembourg-6cd32bce",
+    "start": "2026-12-17T19:00:00+01:00",
+    "title": "Queer Choir Luxembourg",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: launch · happening within two weeks"
+   },
+   {
+    "category": "art",
+    "city": "nyc",
+    "end": "2026-12-18T18:30:00-05:00",
+    "event_id": "free-dance-classes-with-ailey-extension-2f806e9e",
+    "start": "2026-12-18T18:30:00-05:00",
+    "title": "Free Dance Classes with Ailey Extension",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: pop-up · happening within two weeks"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2026-12-18T21:00:00+01:00",
+    "event_id": "marc-olivier-hamelin-end-of-residency-d70d3a86",
+    "start": "2026-12-18T18:00:00+01:00",
+    "title": "Marc-Olivier Hamelin | end-of-residency",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: residency · happening within two weeks"
+   },
+   {
+    "category": "seasonal",
+    "city": "luxembourg",
+    "end": "2026-12-17T19:30:00+01:00",
+    "event_id": "christmas-karaoke-4ce6454c",
+    "start": "2026-12-17T19:30:00+01:00",
+    "title": "Christmas Karaoke",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: one night · happening within two weeks"
+   },
+   {
+    "category": "seasonal",
+    "city": "luxembourg",
+    "end": "2026-12-19T10:00:00+01:00",
+    "event_id": "super-maart-christmas-edition-515f542f",
+    "start": "2026-12-19T10:00:00+01:00",
+    "title": "Super Maart – Christmas Edition",
+    "urgency": "book_soon",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: pop-up · happening within two weeks · free"
+   },
+   {
+    "category": "culture",
+    "city": "luxembourg",
+    "end": "2026-12-16T19:00:00+01:00",
+    "event_id": "open-floor-clubbing-5c01d48a",
+    "start": "2026-12-16T19:00:00+01:00",
+    "title": "Open Floor: Clubbing",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · seen in 2 sources · free"
+   },
+   {
+    "category": "art",
+    "city": "nyc",
+    "end": "2026-12-16T13:00:00-05:00",
+    "event_id": "exhibition-tour-untitled-america-7eeee236",
+    "start": "2026-12-16T13:00:00-05:00",
+    "title": "Exhibition Tour: “Untitled” (America)",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   },
+   {
+    "category": "seasonal",
+    "city": "luxembourg",
+    "end": "2026-12-16T16:00:00+01:00",
+    "event_id": "mit-gelassenheit-durch-die-weihnachtszei-c9ffd04e",
+    "start": "2026-12-16T14:30:00+01:00",
+    "title": "Mit Gelassenheit durch die Weihnachtszeit",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · seen in 2 sources · free"
+   }
+  ],
+  "tonight": [
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2026-12-16T19:00:00+01:00",
+    "event_id": "visite-curatoriale-le-corps-et-son-vetem-28873569",
+    "start": "2026-12-16T17:00:00+01:00",
+    "title": "Visite curatoriale – Le corps et son vêtement",
+    "urgency": "monitor",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · seen in 2 sources · free"
+   },
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2026-12-16T19:00:00+01:00",
+    "event_id": "philo-cafe-571ebd80",
+    "start": "2026-12-16T17:30:00+01:00",
+    "title": "Philo-Café",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · seen in 2 sources"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2026-12-16T21:30:00+01:00",
+    "event_id": "leon-a-lena-62f2975d",
+    "start": "2026-12-16T20:00:00+01:00",
+    "title": "Léon a Lena",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · seen in 2 sources"
+   },
+   {
+    "category": "culture",
+    "city": "luxembourg",
+    "end": "2026-12-16T20:30:00+01:00",
+    "event_id": "brian-ca-5cfb0fa8",
+    "start": "2026-12-16T18:30:00+01:00",
+    "title": "Brian CA",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · seen in 2 sources"
+   },
+   {
+    "category": "culture",
+    "city": "luxembourg",
+    "end": "2026-12-16T21:00:00+01:00",
+    "event_id": "hiren-hipp-32026bb9",
+    "start": "2026-12-16T18:30:00+01:00",
+    "title": "Hiren Hipp",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · seen in 2 sources"
+   },
+   {
+    "category": "culture",
+    "city": "luxembourg",
+    "end": "2026-12-16T21:30:00+01:00",
+    "event_id": "portes-ouvertes-sur-l-improvisation-thea-40d51c13",
+    "start": "2026-12-16T18:30:00+01:00",
+    "title": "PORTES OUVERTES SUR L’IMPROVISATION THÉÂTRALE",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · seen in 2 sources"
+   }
+  ],
+  "top_today": [
+   {
+    "category": "culture",
+    "city": "luxembourg",
+    "end": "2026-12-16T20:15:00+01:00",
+    "event_id": "mysterious-skin-great-restorations-78b7f038",
+    "start": "2026-12-16T18:15:00+01:00",
+    "title": "Mysterious Skin (Great Restorations)",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: festival · happening within two weeks"
+   },
+   {
+    "category": "culture",
+    "city": "luxembourg",
+    "end": "2026-12-16T22:15:00+01:00",
+    "event_id": "post-mortem-pablo-larrain-pinochet-trilo-084ce87f",
+    "start": "2026-12-16T20:30:00+01:00",
+    "title": "Post Mortem (Pablo Larraín’ Pinochet Trilogy)",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: festival · happening within two weeks"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": null,
+    "event_id": "assemblee-generale-annuelle-2026-2799ec71",
+    "start": "2026-12-16T18:00:00+01:00",
+    "title": "Assemblée Générale Annuelle 2026",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: fair · happening within two weeks"
+   },
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2026-12-16T12:00:00+01:00",
+    "event_id": "semaine-thailandaise-0e468605",
+    "start": "2026-12-16T11:00:00+01:00",
+    "title": "Semaine Thaïlandaise",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · seen in 2 sources"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2026-12-16T22:00:00+01:00",
+    "event_id": "chicken-wings-26c4bc25",
+    "start": "2026-12-16T17:00:00+01:00",
+    "title": "CHICKEN WINGS",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · seen in 2 sources"
+   }
+  ]
+ },
+ "timezone": "Europe/Luxembourg"
+}
