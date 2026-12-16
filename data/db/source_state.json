@@ -162,16 +162,16 @@
  },
  "curated-research": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-16T01:12:38+00:00",
+  "last_attempt_at": "2026-12-16T15:58:49+00:00",
   "last_counts": {
    "events": 28,
    "signals": 0
   },
-  "last_duration_ms": 43,
+  "last_duration_ms": 73,
   "last_error": null,
-  "last_event_found_at": "2026-12-16T01:12:38+00:00",
+  "last_event_found_at": "2026-12-16T15:58:49+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-16T01:12:38+00:00",
+  "last_success_at": "2026-12-16T15:58:49+00:00",
   "method": "curated",
   "monitorable": true,
   "totals": {
@@ -511,7 +511,7 @@
    "duplicates": 595,
    "events": 1024,
    "signals": 0,
-   "verified_events": 65
+   "verified_events": 62
   }
  },
  "lu-lhoft-events": {
@@ -622,7 +622,7 @@
    "duplicates": 587,
    "events": 836,
    "signals": 0,
-   "verified_events": 21
+   "verified_events": 18
   }
  },
  "lu-vdl-news": {
@@ -1421,23 +1421,23 @@
   }
  },
  "ve-veneziatoday": {
-  "consecutive_failures": 1,
-  "last_attempt_at": "2026-12-16T01:12:38+00:00",
+  "consecutive_failures": 0,
+  "last_attempt_at": "2026-12-16T15:58:49+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 0
+   "signals": 9
   },
-  "last_duration_ms": 1077,
-  "last_error": "https://www.veneziatoday.it/rss: HTTP 403",
-  "last_signal_found_at": "2026-12-14T22:40:47+00:00",
-  "last_status": "failed",
-  "last_success_at": "2026-12-14T22:40:47+00:00",
+  "last_duration_ms": 1193,
+  "last_error": null,
+  "last_signal_found_at": "2026-12-16T15:58:49+00:00",
+  "last_status": "ok",
+  "last_success_at": "2026-12-16T15:58:49+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 96,
+   "signals": 105,
    "verified_events": 0
   }
  },
