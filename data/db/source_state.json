@@ -1,37 +1,37 @@
 {
  "co-bing-events": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 8
   },
-  "last_duration_ms": 42570,
+  "last_duration_ms": 41492,
   "last_error": null,
-  "last_signal_found_at": "2026-12-19T10:46:48+00:00",
+  "last_signal_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 37,
+   "signals": 38,
    "verified_events": 0
   }
  },
  "co-bing-hospitality": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 5
   },
-  "last_duration_ms": 45034,
+  "last_duration_ms": 43801,
   "last_error": null,
   "last_signal_found_at": "2026-12-18T11:19:41+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
@@ -43,16 +43,16 @@
  },
  "co-bing-ski": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 15
+   "signals": 13
   },
-  "last_duration_ms": 29972,
+  "last_duration_ms": 30048,
   "last_error": null,
   "last_signal_found_at": "2026-12-21T12:59:20+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
@@ -109,15 +109,15 @@
  },
  "co-gazzettino-belluno": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 0
   },
-  "last_duration_ms": 602,
+  "last_duration_ms": 152,
   "last_error": null,
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
@@ -141,16 +141,16 @@
  },
  "co-skiworldcup": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 6
   },
-  "last_duration_ms": 1821,
+  "last_duration_ms": 1197,
   "last_error": null,
   "last_signal_found_at": "2026-12-16T01:12:38+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
@@ -162,16 +162,16 @@
  },
  "curated-research": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 28,
    "signals": 0
   },
-  "last_duration_ms": 64,
+  "last_duration_ms": 66,
   "last_error": null,
-  "last_event_found_at": "2026-12-21T12:59:20+00:00",
+  "last_event_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "curated",
   "monitorable": true,
   "totals": {
@@ -195,16 +195,16 @@
  },
  "lo-bing-art": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 1
+   "signals": 0
   },
-  "last_duration_ms": 29995,
+  "last_duration_ms": 29982,
   "last_error": null,
   "last_signal_found_at": "2026-12-18T11:19:41+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
@@ -216,16 +216,16 @@
  },
  "lo-bing-business": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 1
+   "signals": 2
   },
-  "last_duration_ms": 29895,
+  "last_duration_ms": 30036,
   "last_error": null,
   "last_signal_found_at": "2026-12-17T11:41:08+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
@@ -237,22 +237,22 @@
  },
  "lo-bing-openings": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 10
   },
-  "last_duration_ms": 44986,
+  "last_duration_ms": 45029,
   "last_error": null,
-  "last_signal_found_at": "2026-12-21T12:59:20+00:00",
+  "last_signal_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 147,
+   "signals": 148,
    "verified_events": 0
   }
  },
@@ -314,22 +314,22 @@
  },
  "lo-londonist": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 11
+   "signals": 13
   },
-  "last_duration_ms": 514,
+  "last_duration_ms": 486,
   "last_error": null,
-  "last_signal_found_at": "2026-12-21T12:59:20+00:00",
+  "last_signal_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 98,
+   "signals": 100,
    "verified_events": 0
   }
  },
@@ -347,16 +347,16 @@
  },
  "lo-standard-goingout": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 1
+   "signals": 0
   },
-  "last_duration_ms": 342,
+  "last_duration_ms": 184,
   "last_error": null,
   "last_signal_found_at": "2026-12-21T12:59:20+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
@@ -368,16 +368,16 @@
  },
  "lo-vam": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 19,
    "signals": 0
   },
-  "last_duration_ms": 60437,
+  "last_duration_ms": 60882,
   "last_error": null,
-  "last_event_found_at": "2026-12-21T12:59:20+00:00",
+  "last_event_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "jsonld_detail",
   "monitorable": true,
   "totals": {
@@ -389,16 +389,16 @@
  },
  "lu-bing-business": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 0
   },
-  "last_duration_ms": 30316,
+  "last_duration_ms": 30492,
   "last_error": null,
   "last_signal_found_at": "2026-12-19T10:46:48+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
@@ -410,16 +410,16 @@
  },
  "lu-bing-culture": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 2
+   "signals": 1
   },
-  "last_duration_ms": 24323,
+  "last_duration_ms": 24252,
   "last_error": null,
   "last_signal_found_at": "2026-12-17T11:41:08+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
@@ -431,16 +431,16 @@
  },
  "lu-bing-openings": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 0
   },
-  "last_duration_ms": 27290,
+  "last_duration_ms": 27283,
   "last_error": null,
   "last_signal_found_at": "2026-10-31T05:50:30+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
@@ -452,23 +452,23 @@
  },
  "lu-casino-agenda": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
-   "events": 9,
+   "events": 12,
    "signals": 0
   },
-  "last_duration_ms": 26582,
+  "last_duration_ms": 35081,
   "last_error": null,
-  "last_event_found_at": "2026-12-21T12:59:20+00:00",
+  "last_event_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "jsonld_detail",
   "monitorable": true,
   "totals": {
    "duplicates": 13,
-   "events": 38,
+   "events": 41,
    "signals": 0,
-   "verified_events": 9
+   "verified_events": 12
   }
  },
  "lu-eventbrite": {
@@ -495,37 +495,37 @@
  },
  "lu-lcto-whats-on": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 56,
    "signals": 0
   },
-  "last_duration_ms": 182895,
+  "last_duration_ms": 181687,
   "last_error": null,
-  "last_event_found_at": "2026-12-21T12:59:20+00:00",
+  "last_event_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "jsonld_detail",
   "monitorable": true,
   "totals": {
-   "duplicates": 658,
-   "events": 1127,
+   "duplicates": 669,
+   "events": 1134,
    "signals": 0,
-   "verified_events": 62
+   "verified_events": 59
   }
  },
  "lu-lhoft-events": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 0
   },
-  "last_duration_ms": 1680,
+  "last_duration_ms": 1489,
   "last_error": null,
   "last_event_found_at": "2026-10-30T05:55:24+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "tribe_api",
   "monitorable": true,
   "totals": {
@@ -537,16 +537,16 @@
  },
  "lu-lhoft-news": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 1
   },
-  "last_duration_ms": 3329,
+  "last_duration_ms": 3420,
   "last_error": null,
   "last_signal_found_at": "2026-12-04T05:57:41+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
@@ -606,37 +606,37 @@
  },
  "lu-vdl-agenda": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
-   "events": 8,
+   "events": 14,
    "signals": 0
   },
-  "last_duration_ms": 1715,
+  "last_duration_ms": 1422,
   "last_error": null,
-  "last_event_found_at": "2026-12-21T12:59:20+00:00",
+  "last_event_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_events",
   "monitorable": true,
   "totals": {
-   "duplicates": 650,
-   "events": 924,
+   "duplicates": 661,
+   "events": 936,
    "signals": 0,
-   "verified_events": 8
+   "verified_events": 9
   }
  },
  "lu-vdl-news": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 6
+   "signals": 7
   },
-  "last_duration_ms": 4708,
+  "last_duration_ms": 4233,
   "last_error": null,
   "last_signal_found_at": "2026-12-17T11:41:08+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
@@ -648,58 +648,58 @@
  },
  "lu-wort": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 5
+   "signals": 2
   },
-  "last_duration_ms": 1296,
+  "last_duration_ms": 1178,
   "last_error": null,
-  "last_signal_found_at": "2026-12-21T12:59:20+00:00",
+  "last_signal_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 136,
+   "signals": 137,
    "verified_events": 0
   }
  },
  "mx-artnewspaper": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 13
+   "signals": 10
   },
-  "last_duration_ms": 561,
+  "last_duration_ms": 488,
   "last_error": null,
-  "last_signal_found_at": "2026-12-19T10:46:48+00:00",
+  "last_signal_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 85,
+   "signals": 86,
    "verified_events": 0
   }
  },
  "mx-dezeen": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 8
   },
-  "last_duration_ms": 592,
+  "last_duration_ms": 411,
   "last_error": null,
   "last_signal_found_at": "2026-12-21T12:59:20+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
@@ -711,79 +711,79 @@
  },
  "mx-fashionunited": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 4
+   "signals": 3
   },
-  "last_duration_ms": 553,
+  "last_duration_ms": 541,
   "last_error": null,
-  "last_signal_found_at": "2026-12-18T11:19:41+00:00",
+  "last_signal_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 113,
+   "signals": 116,
    "verified_events": 0
   }
  },
  "mx-wallpaper": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 4
   },
-  "last_duration_ms": 878,
+  "last_duration_ms": 700,
   "last_error": null,
-  "last_signal_found_at": "2026-12-19T10:46:48+00:00",
+  "last_signal_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 92,
+   "signals": 94,
    "verified_events": 0
   }
  },
  "mx-wwd": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 1
   },
-  "last_duration_ms": 275,
+  "last_duration_ms": 184,
   "last_error": null,
-  "last_signal_found_at": "2026-12-21T12:59:20+00:00",
+  "last_signal_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 74,
+   "signals": 75,
    "verified_events": 0
   }
  },
  "ny-6sqft": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 2
+   "signals": 0
   },
-  "last_duration_ms": 1449,
+  "last_duration_ms": 1319,
   "last_error": null,
   "last_signal_found_at": "2026-12-17T11:41:08+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
@@ -795,37 +795,37 @@
  },
  "ny-bing-art": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 9
+   "signals": 8
   },
-  "last_duration_ms": 38653,
+  "last_duration_ms": 39146,
   "last_error": null,
-  "last_signal_found_at": "2026-12-21T12:59:20+00:00",
+  "last_signal_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 49,
+   "signals": 51,
    "verified_events": 0
   }
  },
  "ny-bing-business": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 3
+   "signals": 2
   },
-  "last_duration_ms": 39006,
+  "last_duration_ms": 38997,
   "last_error": null,
   "last_signal_found_at": "2026-12-09T18:58:10+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
@@ -837,16 +837,16 @@
  },
  "ny-bing-openings": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 8
+   "signals": 10
   },
-  "last_duration_ms": 51067,
+  "last_duration_ms": 53983,
   "last_error": null,
   "last_signal_found_at": "2026-12-20T10:50:53+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
@@ -858,22 +858,22 @@
  },
  "ny-eater": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 10
   },
-  "last_duration_ms": 316,
+  "last_duration_ms": 255,
   "last_error": null,
-  "last_signal_found_at": "2026-12-21T12:59:20+00:00",
+  "last_signal_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 68,
+   "signals": 69,
    "verified_events": 0
   }
  },
@@ -923,22 +923,22 @@
  },
  "ny-gothamist": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 4
+   "signals": 5
   },
-  "last_duration_ms": 128,
+  "last_duration_ms": 158,
   "last_error": null,
-  "last_signal_found_at": "2026-12-21T12:59:20+00:00",
+  "last_signal_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 66,
+   "signals": 67,
    "verified_events": 0
   }
  },
@@ -968,79 +968,79 @@
  },
  "ny-theskint": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 9
   },
-  "last_duration_ms": 924,
+  "last_duration_ms": 751,
   "last_error": null,
-  "last_signal_found_at": "2026-12-18T11:19:41+00:00",
+  "last_signal_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 36,
+   "signals": 37,
    "verified_events": 0
   }
  },
  "ny-whitney": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 6,
    "signals": 0
   },
-  "last_duration_ms": 18524,
+  "last_duration_ms": 18369,
   "last_error": null,
-  "last_event_found_at": "2026-12-21T12:59:20+00:00",
+  "last_event_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "jsonld_detail",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
-   "events": 257,
+   "events": 259,
    "signals": 0,
    "verified_events": 6
   }
  },
  "pa-bing-art": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 12
+   "signals": 13
   },
-  "last_duration_ms": 36274,
+  "last_duration_ms": 36447,
   "last_error": null,
-  "last_signal_found_at": "2026-12-21T12:59:20+00:00",
+  "last_signal_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 109,
+   "signals": 110,
    "verified_events": 0
   }
  },
  "pa-bing-business": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 4
+   "signals": 3
   },
-  "last_duration_ms": 39056,
+  "last_duration_ms": 42009,
   "last_error": null,
   "last_signal_found_at": "2026-12-20T10:50:53+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
@@ -1052,16 +1052,16 @@
  },
  "pa-bing-openings": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 16
+   "signals": 14
   },
-  "last_duration_ms": 50476,
+  "last_duration_ms": 49612,
   "last_error": null,
   "last_signal_found_at": "2026-12-20T10:50:53+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
@@ -1073,22 +1073,22 @@
  },
  "pa-connaissance-arts": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 6
+   "signals": 5
   },
-  "last_duration_ms": 539,
+  "last_duration_ms": 1375,
   "last_error": null,
-  "last_signal_found_at": "2026-12-21T12:59:20+00:00",
+  "last_signal_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 98,
+   "signals": 100,
    "verified_events": 0
   }
  },
@@ -1140,37 +1140,37 @@
  },
  "pa-lemonde-arts": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 15
+   "signals": 16
   },
-  "last_duration_ms": 3142,
+  "last_duration_ms": 3005,
   "last_error": null,
-  "last_signal_found_at": "2026-12-21T12:59:20+00:00",
+  "last_signal_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 81,
+   "signals": 82,
    "verified_events": 0
   }
  },
  "pa-lemonde-gastro": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 4
   },
-  "last_duration_ms": 261,
+  "last_duration_ms": 147,
   "last_error": null,
   "last_signal_found_at": "2026-12-19T10:46:48+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
@@ -1216,22 +1216,22 @@
  },
  "pa-vogue-fr": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 3
+   "signals": 2
   },
-  "last_duration_ms": 2338,
+  "last_duration_ms": 2358,
   "last_error": null,
-  "last_signal_found_at": "2026-12-21T12:59:20+00:00",
+  "last_signal_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 93,
+   "signals": 94,
    "verified_events": 0
   }
  },
@@ -1249,16 +1249,16 @@
  },
  "ve-bing-art": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 4
+   "signals": 5
   },
-  "last_duration_ms": 41931,
+  "last_duration_ms": 42052,
   "last_error": null,
   "last_signal_found_at": "2026-12-20T10:50:53+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
@@ -1270,16 +1270,16 @@
  },
  "ve-bing-business": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 2
   },
-  "last_duration_ms": 44396,
+  "last_duration_ms": 42066,
   "last_error": null,
   "last_signal_found_at": "2026-12-18T11:19:41+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
@@ -1291,22 +1291,22 @@
  },
  "ve-bing-openings": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 12
+   "signals": 10
   },
-  "last_duration_ms": 52325,
+  "last_duration_ms": 50712,
   "last_error": null,
-  "last_signal_found_at": "2026-12-21T12:59:20+00:00",
+  "last_signal_found_at": "2026-12-22T12:42:19+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "bing_news",
   "monitorable": true,
   "totals": {
    "duplicates": 0,
    "events": 0,
-   "signals": 44,
+   "signals": 45,
    "verified_events": 0
   }
  },
@@ -1324,15 +1324,15 @@
  },
  "ve-cini": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 0
   },
-  "last_duration_ms": 1619,
+  "last_duration_ms": 926,
   "last_error": null,
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
@@ -1378,15 +1378,15 @@
  },
  "ve-gazzettino": {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
    "signals": 0
   },
-  "last_duration_ms": 2009,
+  "last_duration_ms": 1595,
   "last_error": null,
   "last_status": "ok",
-  "last_success_at": "2026-12-21T12:59:20+00:00",
+  "last_success_at": "2026-12-22T12:42:19+00:00",
   "method": "rss_news",
   "monitorable": true,
   "totals": {
@@ -1421,16 +1421,16 @@
   }
  },
  "ve-veneziatoday": {
-  "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-21T12:59:20+00:00",
+  "consecutive_failures": 1,
+  "last_attempt_at": "2026-12-22T12:42:19+00:00",
   "last_counts": {
    "events": 0,
-   "signals": 3
+   "signals": 0
   },
-  "last_duration_ms": 1377,
-  "last_error": null,
+  "last_duration_ms": 881,
+  "last_error": "https://www.veneziatoday.it/rss: HTTP 403",
   "last_signal_found_at": "2026-12-21T12:59:20+00:00",
-  "last_status": "ok",
+  "last_status": "failed",
   "last_success_at": "2026-12-21T12:59:20+00:00",
   "method": "rss_news",
   "monitorable": true,
