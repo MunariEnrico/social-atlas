@@ -60,9 +60,9 @@
    }
   ],
   "id": "american-photographs-e3afa3d5",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-11-10T06:02:01+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -102,7 +102,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/exhibitions/american-photographs"
    }
@@ -179,9 +179,9 @@
   "hidden": false,
   "history": [],
   "id": "dimensions-contemporary-chinese-studio-c-ac685802",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-27T05:44:41+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-19T10:46:48+00:00",
    "error": null,
@@ -221,7 +221,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/exhibitions/dimensions-contemporary-chinese-studio-crafts"
    }
@@ -737,9 +737,9 @@
   "hidden": false,
   "history": [],
   "id": "notes-on-weathering-d04bc2b1",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -779,7 +779,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-casino-agenda",
     "url": "https://casino-luxembourg.lu/en/agenda/notes-weathering"
    }
@@ -1168,7 +1168,8 @@
     "Official structured data: availability instock (as of 2026-12-21 12:59 UTC)",
     "Official structured data: availability instock (as of 2026-12-22 12:42 UTC)",
     "Official structured data: availability instock (as of 2026-12-23 12:19 UTC)",
-    "Official structured data: availability instock (as of 2026-12-24 12:28 UTC)"
+    "Official structured data: availability instock (as of 2026-12-24 12:28 UTC)",
+    "Official structured data: availability instock (as of 2026-12-25 12:14 UTC)"
    ],
    "free": false,
    "inferred": [
@@ -1183,7 +1184,7 @@
     "min": 22.5,
     "per_person": null,
     "source_url": "https://www.vam.ac.uk/exhibitions/the-music-is-black-a-british-story",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "ticket",
@@ -1226,9 +1227,9 @@
   "hidden": false,
   "history": [],
   "id": "the-music-is-black-a-british-story-b7c63b16",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -1265,7 +1266,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/exhibitions/the-music-is-black-a-british-story"
    }
@@ -1349,9 +1350,9 @@
   "hidden": false,
   "history": [],
   "id": "urushi-now-contemporary-japanese-lacquer-221271a1",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -1391,7 +1392,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/exhibitions/urushi-now-contemporary-japanese-lacquer"
    }
@@ -1468,7 +1469,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-ve-biennale-arte-2026",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -1605,7 +1606,8 @@
     "Official structured data: availability instock (as of 2026-12-21 12:59 UTC)",
     "Official structured data: availability instock (as of 2026-12-22 12:42 UTC)",
     "Official structured data: availability instock (as of 2026-12-23 12:19 UTC)",
-    "Official structured data: availability instock (as of 2026-12-24 12:28 UTC)"
+    "Official structured data: availability instock (as of 2026-12-24 12:28 UTC)",
+    "Official structured data: availability instock (as of 2026-12-25 12:14 UTC)"
    ],
    "free": false,
    "inferred": [
@@ -1620,7 +1622,7 @@
     "min": 17.0,
     "per_person": null,
     "source_url": "https://www.vam.ac.uk/exhibitions/rising-voices-contemporary-art-from-asia-australia-and-the-pacific",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "ticket",
@@ -1663,9 +1665,9 @@
   "hidden": false,
   "history": [],
   "id": "rising-voices-contemporary-art-from-asia-f49806f7",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -1702,7 +1704,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/exhibitions/rising-voices-contemporary-art-from-asia-australia-and-the-pacific"
    }
@@ -1786,9 +1788,9 @@
   "hidden": false,
   "history": [],
   "id": "lost-music-venues-5cfacf89",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -1828,7 +1830,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/exhibitions/lost-music-venues"
    }
@@ -2057,7 +2059,8 @@
     "Official structured data: availability instock (as of 2026-12-21 12:59 UTC)",
     "Official structured data: availability instock (as of 2026-12-22 12:42 UTC)",
     "Official structured data: availability instock (as of 2026-12-23 12:19 UTC)",
-    "Official structured data: availability instock (as of 2026-12-24 12:28 UTC)"
+    "Official structured data: availability instock (as of 2026-12-24 12:28 UTC)",
+    "Official structured data: availability instock (as of 2026-12-25 12:14 UTC)"
    ],
    "free": false,
    "inferred": [
@@ -2072,7 +2075,7 @@
     "min": 5.0,
     "per_person": null,
     "source_url": "https://www.vam.ac.uk/exhibitions/david-bowie-centre",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "ticket",
@@ -2115,9 +2118,9 @@
   "hidden": false,
   "history": [],
   "id": "david-bowie-centre-370c9236",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -2154,7 +2157,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/exhibitions/david-bowie-centre"
    }
@@ -2539,9 +2542,9 @@
   "hidden": false,
   "history": [],
   "id": "bharti-kher-at-the-v-a-556aa2a6",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-11-02T06:13:30+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -2581,7 +2584,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/exhibitions/bharti-kher-at-the-va"
    }
@@ -2965,9 +2968,9 @@
   "hidden": false,
   "history": [],
   "id": "the-hearth-room-d6049ce6",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -3007,7 +3010,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-casino-agenda",
     "url": "https://casino-luxembourg.lu/en/agenda/hearth-room"
    }
@@ -3226,7 +3229,7 @@
   "last_updated_at": "2026-11-16T06:34:18+00:00",
   "last_verified_at": "2026-12-22T12:42:19+00:00",
   "link_check": {
-   "checked_at": "2026-12-18T11:19:41+00:00",
+   "checked_at": "2026-12-25T12:14:07+00:00",
    "error": null,
    "ok": true,
    "status": 200
@@ -3349,9 +3352,9 @@
    }
   ],
   "id": "the-burberry-trench-crafting-an-icon-6f5d1d26",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-18T11:19:41+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -3391,7 +3394,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/exhibitions/the-burberry-trench-crafting-an-icon"
    }
@@ -3467,9 +3470,9 @@
   "hidden": false,
   "history": [],
   "id": "bebe-trek-dc9bd70a",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -3509,7 +3512,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-casino-agenda",
     "url": "https://casino-luxembourg.lu/en/agenda/bebe-trek"
    }
@@ -3585,9 +3588,9 @@
   "hidden": false,
   "history": [],
   "id": "pipes-have-their-ways-822811ec",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -3627,7 +3630,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-casino-agenda",
     "url": "https://casino-luxembourg.lu/en/agenda/pipes-have-their-ways"
    }
@@ -3824,9 +3827,9 @@
   "hidden": false,
   "history": [],
   "id": "shapes-beyond-geometry-fb15f12d",
-  "last_seen_at": "2026-12-23T12:19:39+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-22T12:42:19+00:00",
-  "last_verified_at": "2026-12-23T12:19:39+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -3882,7 +3885,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-23T12:19:39+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/shapes-beyond-geometry-ers1pe"
    }
@@ -3960,9 +3963,9 @@
   "hidden": false,
   "history": [],
   "id": "freddie-mercury-splendid-things-fda16389",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -4002,7 +4005,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things"
    }
@@ -13223,7 +13226,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-pa-salon-chocolat-2026",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -31585,7 +31588,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-ny-marathon-2026",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -47993,7 +47996,8 @@
     "Official structured data: availability instock (as of 2026-12-21 12:59 UTC)",
     "Official structured data: availability instock (as of 2026-12-22 12:42 UTC)",
     "Official structured data: availability instock (as of 2026-12-23 12:19 UTC)",
-    "Official structured data: availability instock (as of 2026-12-24 12:28 UTC)"
+    "Official structured data: availability instock (as of 2026-12-24 12:28 UTC)",
+    "Official structured data: availability instock (as of 2026-12-25 12:14 UTC)"
    ],
    "free": false,
    "inferred": [
@@ -48008,7 +48012,7 @@
     "min": 25.0,
     "per_person": null,
     "source_url": "https://www.vam.ac.uk/exhibitions/constantinople-to-istanbul-one-city-two-empires",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "ticket",
@@ -48050,9 +48054,9 @@
   "hidden": false,
   "history": [],
   "id": "constantinople-to-istanbul-one-city-two-1507f02b",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-19T10:46:48+00:00",
    "error": null,
@@ -48089,7 +48093,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/exhibitions/constantinople-to-istanbul-one-city-two-empires"
    }
@@ -66103,7 +66107,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-pa-paris-photo-2026",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -66607,9 +66611,9 @@
   "hidden": false,
   "history": [],
   "id": "sonic-investigations-864c3215",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-11-09T06:17:59+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -66649,7 +66653,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/sonic-investigations-whoyla"
    }
@@ -70251,7 +70255,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-lo-jazz-festival-2026",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -70375,7 +70379,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-ve-fenice-fedora-2026",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -73891,7 +73895,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-lo-lord-mayors-show-2026",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -75502,7 +75506,7 @@
   "timezone": "Europe/Luxembourg",
   "title": "Massimo Beni - 3500 cm²",
   "trip_suitable": false,
-  "urgency": "monitor",
+  "urgency": "last_chance",
   "venue_address": "21A Avenue Gaston Diderich // , L-1420, Luxembourg",
   "venue_name": "21A Avenue Gaston Diderich",
   "verification_evidence": [
@@ -86992,7 +86996,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-lu-internet-days-2026",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-11-18T06:16:56+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -93115,7 +93119,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-lo-winter-wonderland-2026",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -93171,7 +93175,7 @@
   "timezone": "Europe/London",
   "title": "Hyde Park Winter Wonderland 2026",
   "trip_suitable": true,
-  "urgency": "monitor",
+  "urgency": "last_chance",
   "venue_address": null,
   "venue_name": "Hyde Park",
   "verification_evidence": [
@@ -98076,7 +98080,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-lu-art-week-2026",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -99437,9 +99441,9 @@
   "hidden": false,
   "history": [],
   "id": "winterlights-christmas-shopping-033d064c",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-11-18T06:16:56+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-19T10:46:48+00:00",
    "error": null,
@@ -99477,7 +99481,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/winterlights-christmas-shopping"
    }
@@ -99488,7 +99492,7 @@
   "timezone": "Europe/Luxembourg",
   "title": "Winterlights Christmas Shopping",
   "trip_suitable": false,
-  "urgency": "monitor",
+  "urgency": "last_chance",
   "venue_address": "2 place d'Armes // , 1136, Luxembourg-Ville",
   "venue_name": "2 place d'Armes",
   "verification_evidence": [
@@ -103474,9 +103478,9 @@
   "hidden": false,
   "history": [],
   "id": "endangered-gestures-b5ef26da",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-11-26T15:18:02+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-19T10:46:48+00:00",
    "error": null,
@@ -103520,7 +103524,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-casino-agenda",
     "url": "https://casino-luxembourg.lu/en/agenda/endangered-gestures"
    }
@@ -103597,7 +103601,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-ve-festa-salute-2026",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "neighborhood": "Dorsoduro",
@@ -110767,7 +110771,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-pa-champs-elysees-lights-2026",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "neighborhood": "8e — Champs-Élysées",
@@ -110818,7 +110822,7 @@
   "timezone": "Europe/Paris",
   "title": "Champs-Élysées Christmas illuminations",
   "trip_suitable": false,
-  "urgency": "monitor",
+  "urgency": "last_chance",
   "venue_address": null,
   "venue_name": "Avenue des Champs-Élysées",
   "verification_evidence": [
@@ -127845,7 +127849,8 @@
     "Official structured data: availability instock (as of 2026-12-21 12:59 UTC)",
     "Official structured data: availability instock (as of 2026-12-22 12:42 UTC)",
     "Official structured data: availability instock (as of 2026-12-23 12:19 UTC)",
-    "Official structured data: availability instock (as of 2026-12-24 12:28 UTC)"
+    "Official structured data: availability instock (as of 2026-12-24 12:28 UTC)",
+    "Official structured data: availability instock (as of 2026-12-25 12:14 UTC)"
    ],
    "free": true,
    "inferred": [
@@ -127856,7 +127861,7 @@
     "currency": "GBP",
     "display": "Free",
     "source_url": "https://www.vam.ac.uk/event/p1O2wn5Vn1e/festive-lights-at-young-v-a-nov-2026-jan-2027",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "ticket",
@@ -127899,9 +127904,9 @@
   "hidden": false,
   "history": [],
   "id": "festive-lights-at-young-v-a-436d4567",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-05T14:22:58+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-21T12:59:20+00:00",
    "error": null,
@@ -127938,7 +127943,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/event/p1O2wn5Vn1e/festive-lights-at-young-v-a-nov-2026-jan-2027"
    }
@@ -131576,7 +131581,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-co-ski-season-2026",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -132318,9 +132323,9 @@
   "hidden": false,
   "history": [],
   "id": "sierra-nevada-natives-98ce1288",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-11-26T15:18:02+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-19T10:46:48+00:00",
    "error": null,
@@ -132360,7 +132365,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/sierra-nevada-natives-t5ikic"
    }
@@ -146363,7 +146368,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-ny-tree-lighting-2026",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -148259,7 +148264,7 @@
   "timezone": "Europe/Luxembourg",
   "title": "Museum Break – Winter edition",
   "trip_suitable": false,
-  "urgency": "monitor",
+  "urgency": "last_chance",
   "venue_address": "14, rue du Saint Esprit // , 2090, Luxembourg",
   "venue_name": "14, rue du Saint Esprit",
   "verification_evidence": [
@@ -148326,9 +148331,9 @@
   "hidden": false,
   "history": [],
   "id": "the-adobe-creative-residents-on-display-2688cac6",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-19T10:46:48+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-19T10:46:48+00:00",
    "error": null,
@@ -148369,7 +148374,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/exhibitions/the-adobe-creative-residents-on-display-2026"
    }
@@ -148627,7 +148632,7 @@
   "timezone": "Europe/Luxembourg",
   "title": "Villa Noël",
   "trip_suitable": false,
-  "urgency": "monitor",
+  "urgency": "last_chance",
   "venue_address": "18 av. Emile Reuter // , 2040, Luxembourg",
   "venue_name": "18 av. Emile Reuter",
   "verification_evidence": [
@@ -186193,7 +186198,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-ve-fenice-etoiles-2026",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -198969,14 +198974,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 37,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -199209,14 +199213,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 37,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -199449,14 +199452,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 37,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -199566,14 +199568,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 62,
+   "insider": 50,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)",
      "niche/limited format: limited"
     ],
@@ -199822,14 +199823,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 37,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -201360,14 +201360,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 45,
-   "insider": 37,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -201481,14 +201480,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 37,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -201614,13 +201612,12 @@
   "review_flags": [],
   "scores": {
    "actionability": 60,
-   "insider": 37,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link"
     ],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -201746,11 +201743,10 @@
   "review_flags": [],
   "scores": {
    "actionability": 80,
-   "insider": 62,
+   "insider": 50,
    "reasons": {
     "actionability_gaps": [],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)",
      "niche/limited format: apre"
     ],
@@ -201877,11 +201873,10 @@
   "review_flags": [],
   "scores": {
    "actionability": 80,
-   "insider": 37,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -202007,13 +202002,12 @@
   "review_flags": [],
   "scores": {
    "actionability": 60,
-   "insider": 37,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link"
     ],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -202127,14 +202121,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 37,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -202248,14 +202241,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 37,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -203239,14 +203231,12 @@
   "review_flags": [],
   "scores": {
    "actionability": 65,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [
      "access unverified"
     ],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -203384,12 +203374,10 @@
   "review_flags": [],
   "scores": {
    "actionability": 80,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -203770,14 +203758,12 @@
   "review_flags": [],
   "scores": {
    "actionability": 60,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [
      "no booking link"
     ],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -204044,15 +204030,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -204551,11 +204535,10 @@
   "review_flags": [],
   "scores": {
    "actionability": 80,
-   "insider": 37,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -204682,11 +204665,10 @@
   "review_flags": [],
   "scores": {
    "actionability": 80,
-   "insider": 50,
+   "insider": 38,
    "reasons": {
     "actionability_gaps": [],
     "insider": [
-     "discovered this week",
      "niche/limited format: apre"
     ],
     "relevance": [
@@ -204813,14 +204795,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 37,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -205489,13 +205470,12 @@
   "review_flags": [],
   "scores": {
    "actionability": 60,
-   "insider": 37,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link"
     ],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -205617,14 +205597,12 @@
   "review_flags": [],
   "scores": {
    "actionability": 65,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [
      "access unverified"
     ],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -205821,14 +205799,12 @@
   ],
   "scores": {
    "actionability": 65,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [
      "access unverified"
     ],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -205966,12 +205942,10 @@
   "review_flags": [],
   "scores": {
    "actionability": 80,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -206108,12 +206082,10 @@
   "review_flags": [],
   "scores": {
    "actionability": 80,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "distinctive: festival",
@@ -206240,14 +206212,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 35,
-   "insider": 62,
+   "insider": 50,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)",
      "niche/limited format: emerging"
     ],
@@ -207456,12 +207427,10 @@
   "review_flags": [],
   "scores": {
    "actionability": 80,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -207598,12 +207567,10 @@
   "review_flags": [],
   "scores": {
    "actionability": 80,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -207851,15 +207818,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 35,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -208014,15 +207979,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 45,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -208159,12 +208122,10 @@
   "review_flags": [],
   "scores": {
    "actionability": 80,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -208567,15 +208528,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 45,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -208712,12 +208671,10 @@
   "review_flags": [],
   "scores": {
    "actionability": 80,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -208848,14 +208805,12 @@
   "review_flags": [],
   "scores": {
    "actionability": 65,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [
      "access unverified"
     ],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -209097,14 +209052,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 37,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -209233,12 +209187,10 @@
   "review_flags": [],
   "scores": {
    "actionability": 80,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -209501,15 +209453,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 35,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -209647,14 +209597,12 @@
   "review_flags": [],
   "scores": {
    "actionability": 65,
-   "insider": 25,
+   "insider": 13,
    "reasons": {
     "actionability_gaps": [
      "access unverified"
     ],
-    "insider": [
-     "discovered this week"
-    ],
+    "insider": [],
     "relevance": [
      "official source",
      "seen in 2 sources"
@@ -212066,14 +212014,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 37,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -212738,14 +212685,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 62,
+   "insider": 50,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered this week",
      "limited coverage detected (1 monitored source)",
      "niche/limited format: pop-up"
     ],
@@ -223880,14 +223826,14 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -224118,14 +224064,14 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -224233,14 +224179,14 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 75,
+   "insider": 62,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)",
      "niche/limited format: limited"
     ],
@@ -224353,14 +224299,14 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -226639,11 +226585,11 @@
   "review_flags": [],
   "scores": {
    "actionability": 80,
-   "insider": 38,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [],
     "insider": [
-     "discovered in the last 3 days"
+     "discovered this week"
     ],
     "relevance": [
      "official source",
@@ -227989,11 +227935,10 @@
     ],
     "relevance": [
      "official source",
-     "distinctive: limited",
-     "happening within two weeks"
+     "distinctive: limited"
     ]
    },
-   "relevance": 76
+   "relevance": 71
   },
   "social_accounts": [],
   "source_url": "https://whitney.org/events/exhibition-tour-lichtenstein",
@@ -228384,11 +228329,10 @@
     ],
     "relevance": [
      "official source",
-     "happening within two weeks",
      "seen in 2 sources"
     ]
    },
-   "relevance": 64
+   "relevance": 59
   },
   "social_accounts": [],
   "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/noel-chez-les-muppets-cinema-paradiso-1fgotd",
@@ -228517,11 +228461,10 @@
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
-     "official source",
-     "happening within two weeks"
+     "official source"
     ]
    },
-   "relevance": 64
+   "relevance": 59
   },
   "social_accounts": [],
   "source_url": "https://whitney.org/events/closer-look-fall2026",
@@ -228652,11 +228595,10 @@
     ],
     "relevance": [
      "official source",
-     "happening within two weeks",
      "seen in 2 sources"
     ]
    },
-   "relevance": 70
+   "relevance": 65
   },
   "social_accounts": [],
   "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/chicken-wings-q5goq5",
@@ -228795,11 +228737,10 @@
     ],
     "relevance": [
      "official source",
-     "happening within two weeks",
      "seen in 2 sources"
     ]
    },
-   "relevance": 64
+   "relevance": 59
   },
   "social_accounts": [],
   "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/you-ve-got-mail-classics-before-christmas-y5zjnl",
@@ -228929,11 +228870,10 @@
     ],
     "relevance": [
      "official source",
-     "happening within two weeks",
      "seen in 2 sources"
     ]
    },
-   "relevance": 67
+   "relevance": 62
   },
   "social_accounts": [],
   "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/wednesday-s-book-club-ftpir",
@@ -229073,11 +229013,10 @@
     ],
     "relevance": [
      "official source",
-     "happening within two weeks",
      "seen in 2 sources"
     ]
    },
-   "relevance": 67
+   "relevance": 62
   },
   "social_accounts": [],
   "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/no-pablo-larrain-pinochet-trilogy-uggf-z",
@@ -229190,15 +229129,11 @@
   "official_url": "https://whitney.org/events/exhibition-tour-lichtenstein",
   "preset_verification": null,
   "published_at": null,
-  "radar": [
-   "just_discovered",
-   "before_everyone_knows",
-   "last_minute"
-  ],
+  "radar": [],
   "related_ids": [],
   "review_flags": [],
   "scores": {
-   "actionability": 35,
+   "actionability": 25,
    "insider": 75,
    "reasons": {
     "actionability_gaps": [
@@ -229237,7 +229172,7 @@
   "timezone": "America/New_York",
   "title": "Exhibition Tour: Roy Lichtenstein: Like New",
   "trip_suitable": false,
-  "urgency": "information_pending",
+  "urgency": "none",
   "venue_address": "99 Gansevoort St, 10014, New York",
   "venue_name": "Whitney Museum of American Art",
   "verification_evidence": [
@@ -229249,7 +229184,7 @@
     "url": "https://whitney.org/events/exhibition-tour-lichtenstein"
    }
   ],
-  "verification_status": "confirmed"
+  "verification_status": "past"
  },
  {
   "all_day": false,
@@ -229315,15 +229250,11 @@
   "official_url": "https://www.vdl.lu/fr/agenda/city-promenade-4",
   "preset_verification": null,
   "published_at": null,
-  "radar": [
-   "just_discovered",
-   "before_everyone_knows",
-   "last_minute"
-  ],
+  "radar": [],
   "related_ids": [],
   "review_flags": [],
   "scores": {
-   "actionability": 35,
+   "actionability": 25,
    "insider": 50,
    "reasons": {
     "actionability_gaps": [
@@ -229335,11 +229266,10 @@
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
-     "official source",
-     "happening within two weeks"
+     "official source"
     ]
    },
-   "relevance": 60
+   "relevance": 55
   },
   "social_accounts": [],
   "source_url": "https://www.vdl.lu/fr/agenda/city-promenade-4",
@@ -229362,7 +229292,7 @@
   "timezone": "Europe/Luxembourg",
   "title": "City Promenade",
   "trip_suitable": false,
-  "urgency": "information_pending",
+  "urgency": "none",
   "venue_address": null,
   "venue_name": null,
   "verification_evidence": [
@@ -229374,7 +229304,7 @@
     "url": "https://www.vdl.lu/fr/agenda/city-promenade-4"
    }
   ],
-  "verification_status": "confirmed"
+  "verification_status": "past"
  },
  {
   "all_day": false,
@@ -229443,15 +229373,11 @@
   "official_url": "https://whitney.org/events/untitled-america-exh-tour-2026",
   "preset_verification": null,
   "published_at": null,
-  "radar": [
-   "just_discovered",
-   "before_everyone_knows",
-   "last_minute"
-  ],
+  "radar": [],
   "related_ids": [],
   "review_flags": [],
   "scores": {
-   "actionability": 35,
+   "actionability": 25,
    "insider": 50,
    "reasons": {
     "actionability_gaps": [
@@ -229488,7 +229414,7 @@
   "timezone": "America/New_York",
   "title": "Exhibition Tour: “Untitled” (America)",
   "trip_suitable": false,
-  "urgency": "information_pending",
+  "urgency": "none",
   "venue_address": "99 Gansevoort St, 10014, New York",
   "venue_name": "Whitney Museum of American Art",
   "verification_evidence": [
@@ -229500,7 +229426,7 @@
     "url": "https://whitney.org/events/untitled-america-exh-tour-2026"
    }
   ],
-  "verification_status": "confirmed"
+  "verification_status": "past"
  },
  {
   "all_day": false,
@@ -229569,15 +229495,11 @@
   "official_url": "https://whitney.org/events/minnie-evans-tour",
   "preset_verification": null,
   "published_at": null,
-  "radar": [
-   "just_discovered",
-   "before_everyone_knows",
-   "last_minute"
-  ],
+  "radar": [],
   "related_ids": [],
   "review_flags": [],
   "scores": {
-   "actionability": 35,
+   "actionability": 25,
    "insider": 75,
    "reasons": {
     "actionability_gaps": [
@@ -229616,7 +229538,7 @@
   "timezone": "America/New_York",
   "title": "Exhibition Tour: The Lost World: The Art of Minnie Evans",
   "trip_suitable": false,
-  "urgency": "information_pending",
+  "urgency": "none",
   "venue_address": "99 Gansevoort St, 10014, New York",
   "venue_name": "Whitney Museum of American Art",
   "verification_evidence": [
@@ -229628,7 +229550,7 @@
     "url": "https://whitney.org/events/minnie-evans-tour"
    }
   ],
-  "verification_status": "confirmed"
+  "verification_status": "past"
  },
  {
   "all_day": false,
@@ -229694,17 +229616,13 @@
   "official_url": "https://www.vdl.lu/fr/agenda/celebrez-noel-chez-junco-a-luxembourg",
   "preset_verification": null,
   "published_at": null,
-  "radar": [
-   "just_discovered",
-   "before_everyone_knows",
-   "last_minute"
-  ],
+  "radar": [],
   "related_ids": [],
   "review_flags": [
    "possible duplicate of celebrate-christmas-at-junco-in-luxembou-069eddb8 (similarity 0.76)"
   ],
   "scores": {
-   "actionability": 35,
+   "actionability": 25,
    "insider": 50,
    "reasons": {
     "actionability_gaps": [
@@ -229743,7 +229661,7 @@
   "timezone": "Europe/Luxembourg",
   "title": "Célébrez Noël chez Junco à Luxembourg",
   "trip_suitable": false,
-  "urgency": "information_pending",
+  "urgency": "none",
   "venue_address": null,
   "venue_name": null,
   "verification_evidence": [
@@ -229755,7 +229673,7 @@
     "url": "https://www.vdl.lu/fr/agenda/celebrez-noel-chez-junco-a-luxembourg"
    }
   ],
-  "verification_status": "confirmed"
+  "verification_status": "past"
  },
  {
   "all_day": false,
@@ -229841,22 +229759,19 @@
   "official_url": "https://www.vdl.lu/fr/agenda/visite-guidee-reguliere-luxembourg-story-1",
   "preset_verification": null,
   "published_at": null,
-  "radar": [
-   "just_discovered",
-   "last_minute"
-  ],
+  "radar": [],
   "related_ids": [],
   "review_flags": [],
   "scores": {
-   "actionability": 55,
-   "insider": 38,
+   "actionability": 45,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days"
+     "discovered this week"
     ],
     "relevance": [
      "official source",
@@ -229896,7 +229811,7 @@
   "timezone": "Europe/Luxembourg",
   "title": "Visite guidée régulière: The Luxembourg Story",
   "trip_suitable": false,
-  "urgency": "monitor",
+  "urgency": "none",
   "venue_address": "14 rue Saint Esprit - // , L-2090, Luxembourg",
   "venue_name": "14 rue Saint Esprit -",
   "verification_evidence": [
@@ -229908,7 +229823,7 @@
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/visite-guidee-reguliere-the-luxembourg-story-fwjogf"
    }
   ],
-  "verification_status": "confirmed"
+  "verification_status": "past"
  },
  {
   "all_day": false,
@@ -229977,23 +229892,19 @@
   "official_url": "https://www.luxembourg-city.com/en/what-s-on/event/celebrate-christmas-at-junco-in-luxembourg-qopeoo",
   "preset_verification": null,
   "published_at": null,
-  "radar": [
-   "just_discovered",
-   "before_everyone_knows",
-   "last_minute"
-  ],
+  "radar": [],
   "related_ids": [],
   "review_flags": [],
   "scores": {
-   "actionability": 35,
-   "insider": 50,
+   "actionability": 25,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -230022,7 +229933,7 @@
   "timezone": "Europe/Luxembourg",
   "title": "Celebrate Christmas at Junco in Luxembourg!",
   "trip_suitable": false,
-  "urgency": "information_pending",
+  "urgency": "none",
   "venue_address": "6 Rue du Fort Niedergrünewald // , 2226, Luxembourg",
   "venue_name": "6 Rue du Fort Niedergrünewald",
   "verification_evidence": [
@@ -230034,7 +229945,7 @@
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/celebrate-christmas-at-junco-in-luxembourg-qopeoo"
    }
   ],
-  "verification_status": "confirmed"
+  "verification_status": "past"
  },
  {
   "all_day": false,
@@ -230116,21 +230027,18 @@
   "official_url": "https://www.vdl.lu/fr/agenda/menu-du-reveillon-de-noel",
   "preset_verification": null,
   "published_at": null,
-  "radar": [
-   "just_discovered",
-   "last_minute"
-  ],
+  "radar": [],
   "related_ids": [],
   "review_flags": [],
   "scores": {
-   "actionability": 70,
-   "insider": 38,
+   "actionability": 60,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link"
     ],
     "insider": [
-     "discovered in the last 3 days"
+     "discovered this week"
     ],
     "relevance": [
      "official source",
@@ -230170,7 +230078,7 @@
   "timezone": "Europe/Luxembourg",
   "title": "Menu du Réveillon de Noël",
   "trip_suitable": false,
-  "urgency": "act_now",
+  "urgency": "none",
   "venue_address": "8 Rives de Clausen // , L-2165, LUXEMBOURG",
   "venue_name": "8 Rives de Clausen",
   "verification_evidence": [
@@ -230182,7 +230090,7 @@
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/menu-du-reveillon-de-noel-udzsgs"
    }
   ],
-  "verification_status": "confirmed"
+  "verification_status": "past"
  },
  {
   "all_day": false,
@@ -230206,12 +230114,12 @@
     "min": 135.0,
     "per_person": null,
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/menu-de-noel-dihtj",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "view",
     "label": "View official event",
-    "url": "https://www.luxembourg-city.com/en/what-s-on/event/menu-de-noel-dihtj"
+    "url": "https://www.vdl.lu/fr/agenda/menu-de-noel"
    },
    "registration": "unknown",
    "registration_url": null,
@@ -230227,7 +230135,7 @@
   "closing_soon": false,
   "confidence": "high",
   "conflicts": [],
-  "coverage": 1,
+  "coverage": 2,
   "curated": false,
   "date_basis": null,
   "date_status": "confirmed",
@@ -230240,6 +230148,7 @@
    "description": "lu-lcto-whats-on",
    "end": "lu-lcto-whats-on",
    "event_status": "lu-lcto-whats-on",
+   "official_url": "lu-vdl-agenda",
    "start": "lu-lcto-whats-on",
    "title": "lu-lcto-whats-on",
    "venue_address": "lu-lcto-whats-on",
@@ -230249,9 +230158,9 @@
   "hidden": false,
   "history": [],
   "id": "menu-de-noel-2f97ba08",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-21T12:59:20+00:00",
    "error": null,
@@ -230260,33 +230169,29 @@
   },
   "neighborhood": null,
   "occurrences": [],
-  "official_url": "https://www.luxembourg-city.com/en/what-s-on/event/menu-de-noel-dihtj",
+  "official_url": "https://www.vdl.lu/fr/agenda/menu-de-noel",
   "preset_verification": null,
   "published_at": null,
-  "radar": [
-   "just_discovered",
-   "before_everyone_knows",
-   "last_minute"
-  ],
+  "radar": [],
   "related_ids": [],
   "review_flags": [],
   "scores": {
-   "actionability": 70,
-   "insider": 50,
+   "actionability": 60,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link"
     ],
     "insider": [
-     "discovered in the last 3 days",
-     "limited coverage detected (1 monitored source)"
+     "discovered this week"
     ],
     "relevance": [
      "official source",
-     "happening within two weeks"
+     "happening within two weeks",
+     "seen in 2 sources"
     ]
    },
-   "relevance": 64
+   "relevance": 70
   },
   "social_accounts": [],
   "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/menu-de-noel-dihtj",
@@ -230296,18 +230201,29 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/menu-de-noel-dihtj"
+   },
+   {
+    "name": "Ville de Luxembourg — Agenda",
+    "official": true,
+    "published_at": null,
+    "reliability": 1,
+    "seen_at": "2026-12-25T12:14:07+00:00",
+    "source_id": "lu-vdl-agenda",
+    "url": "https://www.vdl.lu/fr/agenda/menu-de-noel"
    }
   ],
   "start": "2026-12-25T12:00:00+01:00",
   "subcategory": null,
-  "tags": [],
+  "tags": [
+   "start time from official feed"
+  ],
   "timezone": "Europe/Luxembourg",
   "title": "Menu de Noël",
   "trip_suitable": false,
-  "urgency": "act_now",
+  "urgency": "none",
   "venue_address": "8 Rives de Clausen // , L-2165, LUXEMBOURG",
   "venue_name": "8 Rives de Clausen",
   "verification_evidence": [
@@ -230317,6 +230233,142 @@
     "publisher": "Luxembourg City Tourist Office — What's On",
     "reliability": 1,
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/menu-de-noel-dihtj"
+   }
+  ],
+  "verification_status": "past"
+ },
+ {
+  "all_day": false,
+  "booking": {
+   "access": "unknown",
+   "access_notes": null,
+   "age_restriction": null,
+   "booking_deadline": null,
+   "dress_code": null,
+   "evidence": [],
+   "free": null,
+   "inferred": [],
+   "price": null,
+   "primary_action": {
+    "kind": "verify",
+    "label": "Verify access",
+    "url": "https://www.vdl.lu/fr/agenda/queer-christmas-together"
+   },
+   "registration": "unknown",
+   "registration_url": null,
+   "reservation": "unknown",
+   "reservation_url": null,
+   "ticket_release": null,
+   "ticket_url": null,
+   "tickets": "unknown",
+   "verified_at": null
+  },
+  "category": "seasonal",
+  "city": "luxembourg",
+  "closing_soon": false,
+  "confidence": "high",
+  "conflicts": [],
+  "coverage": 2,
+  "curated": false,
+  "date_basis": null,
+  "date_status": "confirmed",
+  "description": "Join us for 🌲Queer Christmas Together🌲 at the Rainbow Center, Rosa Lëtzebuerg's queer cultural center!If you’re spending December 25th alone and want to celebrate the holidays in a cozy, friendly atmosphere, we warmly welcome you to join us. 💖12:0...",
+  "duplicate_of": null,
+  "end": "2026-12-25T16:00:00+01:00",
+  "event_status": "scheduled",
+  "expected_window": null,
+  "field_sources": {
+   "description": "lu-lcto-whats-on",
+   "end": "lu-lcto-whats-on",
+   "event_status": "lu-lcto-whats-on",
+   "official_url": "lu-vdl-agenda",
+   "start": "lu-lcto-whats-on",
+   "title": "lu-lcto-whats-on",
+   "venue_address": "lu-lcto-whats-on",
+   "venue_name": "lu-lcto-whats-on"
+  },
+  "first_discovered_at": "2026-12-21T12:59:20+00:00",
+  "hidden": false,
+  "history": [],
+  "id": "queer-christmas-together-6df7a02f",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
+  "last_updated_at": "2026-12-21T12:59:20+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
+  "link_check": {
+   "checked_at": "2026-12-21T12:59:20+00:00",
+   "error": null,
+   "ok": true,
+   "status": 200
+  },
+  "neighborhood": null,
+  "occurrences": [],
+  "official_url": "https://www.vdl.lu/fr/agenda/queer-christmas-together",
+  "preset_verification": null,
+  "published_at": null,
+  "radar": [
+   "last_minute"
+  ],
+  "related_ids": [],
+  "review_flags": [],
+  "scores": {
+   "actionability": 35,
+   "insider": 25,
+   "reasons": {
+    "actionability_gaps": [
+     "no booking link",
+     "access unverified"
+    ],
+    "insider": [
+     "discovered this week"
+    ],
+    "relevance": [
+     "official source",
+     "happening within two weeks",
+     "seen in 2 sources"
+    ]
+   },
+   "relevance": 64
+  },
+  "social_accounts": [],
+  "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/queer-christmas-together-xpc8qt",
+  "sources": [
+   {
+    "name": "Luxembourg City Tourist Office — What's On",
+    "official": true,
+    "published_at": null,
+    "reliability": 1,
+    "seen_at": "2026-12-25T12:14:07+00:00",
+    "source_id": "lu-lcto-whats-on",
+    "url": "https://www.luxembourg-city.com/en/what-s-on/event/queer-christmas-together-xpc8qt"
+   },
+   {
+    "name": "Ville de Luxembourg — Agenda",
+    "official": true,
+    "published_at": null,
+    "reliability": 1,
+    "seen_at": "2026-12-25T12:14:07+00:00",
+    "source_id": "lu-vdl-agenda",
+    "url": "https://www.vdl.lu/fr/agenda/queer-christmas-together"
+   }
+  ],
+  "start": "2026-12-25T12:00:00+01:00",
+  "subcategory": null,
+  "tags": [
+   "start time from official feed"
+  ],
+  "timezone": "Europe/Luxembourg",
+  "title": "Queer Christmas Together",
+  "trip_suitable": false,
+  "urgency": "information_pending",
+  "venue_address": "19 Rue St. Esprit // , 1475",
+  "venue_name": "19 Rue St. Esprit",
+  "verification_evidence": [
+   {
+    "checked_at": "2026-12-21T12:59:20+00:00",
+    "note": "Event published by the organiser/venue (structured data or official feed).",
+    "publisher": "Luxembourg City Tourist Office — What's On",
+    "reliability": 1,
+    "url": "https://www.luxembourg-city.com/en/what-s-on/event/queer-christmas-together-xpc8qt"
    }
   ],
   "verification_status": "confirmed"
@@ -230336,7 +230388,7 @@
    "primary_action": {
     "kind": "verify",
     "label": "Verify access",
-    "url": "https://www.luxembourg-city.com/en/what-s-on/event/queer-christmas-together-xpc8qt"
+    "url": "https://www.vdl.lu/fr/agenda/city-promenade-61"
    },
    "registration": "unknown",
    "registration_url": null,
@@ -230347,7 +230399,7 @@
    "tickets": "unknown",
    "verified_at": null
   },
-  "category": "seasonal",
+  "category": "art",
   "city": "luxembourg",
   "closing_soon": false,
   "confidence": "high",
@@ -230356,36 +230408,34 @@
   "curated": false,
   "date_basis": null,
   "date_status": "confirmed",
-  "description": "Join us for 🌲Queer Christmas Together🌲 at the Rainbow Center, Rosa Lëtzebuerg's queer cultural center!If you’re spending December 25th alone and want to celebrate the holidays in a cozy, friendly atmosphere, we warmly welcome you to join us. 💖12:0...",
+  "description": "La City Promenade est la formule parfaite pour vous familiariser avec les incontournables et les lieux insolites de la ville de Luxembourg lors de votre séjour. Lors de cette visite classique, vous découvrirez la ville…",
   "duplicate_of": null,
-  "end": "2026-12-25T16:00:00+01:00",
+  "end": null,
   "event_status": "scheduled",
   "expected_window": null,
   "field_sources": {
-   "description": "lu-lcto-whats-on",
-   "end": "lu-lcto-whats-on",
-   "event_status": "lu-lcto-whats-on",
-   "start": "lu-lcto-whats-on",
-   "title": "lu-lcto-whats-on",
-   "venue_address": "lu-lcto-whats-on",
-   "venue_name": "lu-lcto-whats-on"
+   "description": "lu-vdl-agenda",
+   "event_status": "lu-vdl-agenda",
+   "official_url": "lu-vdl-agenda",
+   "start": "lu-vdl-agenda",
+   "title": "lu-vdl-agenda"
   },
-  "first_discovered_at": "2026-12-21T12:59:20+00:00",
+  "first_discovered_at": "2026-12-25T12:14:07+00:00",
   "hidden": false,
   "history": [],
-  "id": "queer-christmas-together-6df7a02f",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
-  "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "id": "city-promenade-775bea5f",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
+  "last_updated_at": "2026-12-25T12:14:07+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
-   "checked_at": "2026-12-21T12:59:20+00:00",
+   "checked_at": "2026-12-25T12:14:07+00:00",
    "error": null,
    "ok": true,
    "status": 200
   },
   "neighborhood": null,
   "occurrences": [],
-  "official_url": "https://www.luxembourg-city.com/en/what-s-on/event/queer-christmas-together-xpc8qt",
+  "official_url": "https://www.vdl.lu/fr/agenda/city-promenade-61",
   "preset_verification": null,
   "published_at": null,
   "radar": [
@@ -230412,37 +230462,39 @@
      "happening within two weeks"
     ]
    },
-   "relevance": 58
+   "relevance": 60
   },
   "social_accounts": [],
-  "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/queer-christmas-together-xpc8qt",
+  "source_url": "https://www.vdl.lu/fr/agenda/city-promenade-1",
   "sources": [
    {
-    "name": "Luxembourg City Tourist Office — What's On",
+    "name": "Ville de Luxembourg — Agenda",
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
-    "source_id": "lu-lcto-whats-on",
-    "url": "https://www.luxembourg-city.com/en/what-s-on/event/queer-christmas-together-xpc8qt"
+    "seen_at": "2026-12-25T12:14:07+00:00",
+    "source_id": "lu-vdl-agenda",
+    "url": "https://www.vdl.lu/fr/agenda/city-promenade-61"
    }
   ],
-  "start": "2026-12-25T12:00:00+01:00",
+  "start": "2026-12-25T13:00:00+01:00",
   "subcategory": null,
-  "tags": [],
+  "tags": [
+   "start time from official feed"
+  ],
   "timezone": "Europe/Luxembourg",
-  "title": "Queer Christmas Together",
+  "title": "City Promenade",
   "trip_suitable": false,
   "urgency": "information_pending",
-  "venue_address": "19 Rue St. Esprit // , 1475",
-  "venue_name": "19 Rue St. Esprit",
+  "venue_address": null,
+  "venue_name": null,
   "verification_evidence": [
    {
-    "checked_at": "2026-12-21T12:59:20+00:00",
+    "checked_at": "2026-12-25T12:14:07+00:00",
     "note": "Event published by the organiser/venue (structured data or official feed).",
-    "publisher": "Luxembourg City Tourist Office — What's On",
+    "publisher": "Ville de Luxembourg — Agenda",
     "reliability": 1,
-    "url": "https://www.luxembourg-city.com/en/what-s-on/event/queer-christmas-together-xpc8qt"
+    "url": "https://www.vdl.lu/fr/agenda/city-promenade-1"
    }
   ],
   "verification_status": "confirmed"
@@ -230469,7 +230521,7 @@
     "min": 24.0,
     "per_person": null,
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/petrusse-casemates",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "view",
@@ -230512,9 +230564,9 @@
   "hidden": false,
   "history": [],
   "id": "petrusse-casemates-guided-tour-ba2c01f1",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-21T12:59:20+00:00",
    "error": null,
@@ -230527,21 +230579,19 @@
   "preset_verification": null,
   "published_at": null,
   "radar": [
-   "just_discovered",
-   "before_everyone_knows",
    "last_minute"
   ],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 70,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -230559,7 +230609,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/petrusse-casemates"
    }
@@ -230593,19 +230643,13 @@
    "booking_deadline": null,
    "dress_code": null,
    "evidence": [],
-   "free": true,
+   "free": null,
    "inferred": [],
-   "price": {
-    "amount": 0,
-    "currency": "EUR",
-    "display": "Free",
-    "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/visite-guidee-reguliere-une-promenade-a-travers-l-rsquo-art-nsial5",
-    "verified_at": "2026-12-24T12:28:36+00:00"
-   },
+   "price": null,
    "primary_action": {
     "kind": "verify",
     "label": "Verify access",
-    "url": "https://www.luxembourg-city.com/en/what-s-on/event/visite-guidee-reguliere-une-promenade-a-travers-l-rsquo-art-nsial5"
+    "url": "https://www.vdl.lu/fr/agenda/celebrez-noel-chez-junco-a-luxembourg"
    },
    "registration": "unknown",
    "registration_url": null,
@@ -230613,10 +230657,10 @@
    "reservation_url": null,
    "ticket_release": null,
    "ticket_url": null,
-   "tickets": "free_registration",
+   "tickets": "unknown",
    "verified_at": null
   },
-  "category": "art",
+  "category": "seasonal",
   "city": "luxembourg",
   "closing_soon": false,
   "confidence": "high",
@@ -230625,7 +230669,132 @@
   "curated": false,
   "date_basis": null,
   "date_status": "confirmed",
-  "description": "Each Friday you may participate at the regular guided tour of the permanent exhibition «A stroll through art. European painting and sculpture, 17th - 19th century» for free. Villa Vauban’s permanent exhibition takes visitors on a tour through three c...",
+  "description": "À l’approche des fêtes de fin d’année, Junco, votre restaurant à Luxembourg-Kirchberg, vous invite à célébrer Noël autour d’un menu spécialement imaginé pour l’occasion. Pour cette période festive, notre équipe vous…",
+  "duplicate_of": null,
+  "end": null,
+  "event_status": "scheduled",
+  "expected_window": null,
+  "field_sources": {
+   "description": "lu-vdl-agenda",
+   "event_status": "lu-vdl-agenda",
+   "start": "lu-vdl-agenda",
+   "title": "lu-vdl-agenda"
+  },
+  "first_discovered_at": "2026-12-25T12:14:07+00:00",
+  "hidden": false,
+  "history": [],
+  "id": "celebrez-noel-chez-junco-a-luxembourg-285bb9f5",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
+  "last_updated_at": "2026-12-25T12:14:07+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
+  "link_check": {
+   "checked_at": "2026-12-25T12:14:07+00:00",
+   "error": null,
+   "ok": true,
+   "status": 200
+  },
+  "neighborhood": null,
+  "occurrences": [],
+  "official_url": "https://www.vdl.lu/fr/agenda/celebrez-noel-chez-junco-a-luxembourg",
+  "preset_verification": null,
+  "published_at": null,
+  "radar": [
+   "just_discovered",
+   "before_everyone_knows",
+   "last_minute"
+  ],
+  "related_ids": [],
+  "review_flags": [],
+  "scores": {
+   "actionability": 35,
+   "insider": 50,
+   "reasons": {
+    "actionability_gaps": [
+     "no booking link",
+     "access unverified"
+    ],
+    "insider": [
+     "discovered in the last 3 days",
+     "limited coverage detected (1 monitored source)"
+    ],
+    "relevance": [
+     "official source",
+     "happening within two weeks"
+    ]
+   },
+   "relevance": 54
+  },
+  "social_accounts": [],
+  "source_url": "https://www.vdl.lu/fr/agenda/celebrez-noel-chez-junco-a-luxembourg",
+  "sources": [
+   {
+    "name": "Ville de Luxembourg — Agenda",
+    "official": true,
+    "published_at": null,
+    "reliability": 1,
+    "seen_at": "2026-12-25T12:14:07+00:00",
+    "source_id": "lu-vdl-agenda",
+    "url": "https://www.vdl.lu/fr/agenda/celebrez-noel-chez-junco-a-luxembourg"
+   }
+  ],
+  "start": "2026-12-25T18:00:00+01:00",
+  "subcategory": null,
+  "tags": [
+   "start time from official feed"
+  ],
+  "timezone": "Europe/Luxembourg",
+  "title": "Célébrez Noël chez Junco à Luxembourg",
+  "trip_suitable": false,
+  "urgency": "information_pending",
+  "venue_address": null,
+  "venue_name": null,
+  "verification_evidence": [
+   {
+    "checked_at": "2026-12-25T12:14:07+00:00",
+    "note": "Event published by the organiser/venue (structured data or official feed).",
+    "publisher": "Ville de Luxembourg — Agenda",
+    "reliability": 1,
+    "url": "https://www.vdl.lu/fr/agenda/celebrez-noel-chez-junco-a-luxembourg"
+   }
+  ],
+  "verification_status": "confirmed"
+ },
+ {
+  "all_day": false,
+  "booking": {
+   "access": "unknown",
+   "access_notes": null,
+   "age_restriction": null,
+   "booking_deadline": null,
+   "dress_code": null,
+   "evidence": [],
+   "free": null,
+   "inferred": [],
+   "price": null,
+   "primary_action": {
+    "kind": "verify",
+    "label": "Verify access",
+    "url": "https://www.luxembourg-city.com/en/what-s-on/event/celebrate-christmas-at-junco-in-luxembourg-qopeoo"
+   },
+   "registration": "unknown",
+   "registration_url": null,
+   "reservation": "unknown",
+   "reservation_url": null,
+   "ticket_release": null,
+   "ticket_url": null,
+   "tickets": "unknown",
+   "verified_at": null
+  },
+  "category": "food",
+  "city": "luxembourg",
+  "closing_soon": false,
+  "confidence": "high",
+  "conflicts": [],
+  "coverage": 1,
+  "curated": false,
+  "date_basis": null,
+  "date_status": "confirmed",
+  "description": "Celebrate Christmas at Junco in Luxembourg!As the festive season approaches, Junco, your restaurant in Luxembourg-Kirchberg, invites you to celebrate Christmas with a specially curated festive menu.For this special time of year, our team has created ...",
   "duplicate_of": null,
   "end": "2026-12-25T19:00:00+01:00",
   "event_status": "scheduled",
@@ -230639,22 +230808,22 @@
    "venue_address": "lu-lcto-whats-on",
    "venue_name": "lu-lcto-whats-on"
   },
-  "first_discovered_at": "2026-12-21T12:59:20+00:00",
+  "first_discovered_at": "2026-12-25T12:14:07+00:00",
   "hidden": false,
   "history": [],
-  "id": "visite-guidee-reguliere-une-promenade-a-47059123",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
-  "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "id": "celebrate-christmas-at-junco-in-luxembou-6c691941",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
+  "last_updated_at": "2026-12-25T12:14:07+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
-   "checked_at": "2026-12-21T12:59:20+00:00",
+   "checked_at": "2026-12-25T12:14:07+00:00",
    "error": null,
    "ok": true,
    "status": 200
   },
   "neighborhood": null,
   "occurrences": [],
-  "official_url": "https://www.luxembourg-city.com/en/what-s-on/event/visite-guidee-reguliere-une-promenade-a-travers-l-rsquo-art-nsial5",
+  "official_url": "https://www.luxembourg-city.com/en/what-s-on/event/celebrate-christmas-at-junco-in-luxembourg-qopeoo",
   "preset_verification": null,
   "published_at": null,
   "radar": [
@@ -230663,9 +230832,11 @@
    "last_minute"
   ],
   "related_ids": [],
-  "review_flags": [],
+  "review_flags": [
+   "possible duplicate of celebrez-noel-chez-junco-a-luxembourg-285bb9f5 (similarity 0.76)"
+  ],
   "scores": {
-   "actionability": 55,
+   "actionability": 35,
    "insider": 50,
    "reasons": {
     "actionability_gaps": [
@@ -230684,6 +230855,154 @@
    "relevance": 64
   },
   "social_accounts": [],
+  "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/celebrate-christmas-at-junco-in-luxembourg-qopeoo",
+  "sources": [
+   {
+    "name": "Luxembourg City Tourist Office — What's On",
+    "official": true,
+    "published_at": null,
+    "reliability": 1,
+    "seen_at": "2026-12-25T12:14:07+00:00",
+    "source_id": "lu-lcto-whats-on",
+    "url": "https://www.luxembourg-city.com/en/what-s-on/event/celebrate-christmas-at-junco-in-luxembourg-qopeoo"
+   }
+  ],
+  "start": "2026-12-25T19:00:00+01:00",
+  "subcategory": null,
+  "tags": [],
+  "timezone": "Europe/Luxembourg",
+  "title": "Celebrate Christmas at Junco in Luxembourg!",
+  "trip_suitable": false,
+  "urgency": "information_pending",
+  "venue_address": "6 Rue du Fort Niedergrünewald // , 2226, Luxembourg",
+  "venue_name": "6 Rue du Fort Niedergrünewald",
+  "verification_evidence": [
+   {
+    "checked_at": "2026-12-25T12:14:07+00:00",
+    "note": "Event published by the organiser/venue (structured data or official feed).",
+    "publisher": "Luxembourg City Tourist Office — What's On",
+    "reliability": 1,
+    "url": "https://www.luxembourg-city.com/en/what-s-on/event/celebrate-christmas-at-junco-in-luxembourg-qopeoo"
+   }
+  ],
+  "verification_status": "confirmed"
+ },
+ {
+  "all_day": false,
+  "booking": {
+   "access": "unknown",
+   "access_notes": "Free — whether booking is needed is not stated.",
+   "age_restriction": null,
+   "booking_deadline": null,
+   "dress_code": null,
+   "evidence": [
+    "Listing text: “gratuit”"
+   ],
+   "free": true,
+   "inferred": [],
+   "price": {
+    "amount": 0,
+    "currency": "EUR",
+    "display": "Free",
+    "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/visite-guidee-reguliere-une-promenade-a-travers-l-rsquo-art-nsial5",
+    "verified_at": "2026-12-25T12:14:07+00:00"
+   },
+   "primary_action": {
+    "kind": "verify",
+    "label": "Verify access",
+    "url": "https://www.vdl.lu/fr/agenda/visite-guidee-reguliere-une-promenade-a-travers-lart-0"
+   },
+   "registration": "unknown",
+   "registration_url": null,
+   "reservation": "unknown",
+   "reservation_url": null,
+   "ticket_release": null,
+   "ticket_url": null,
+   "tickets": "free_registration",
+   "verified_at": null
+  },
+  "category": "art",
+  "city": "luxembourg",
+  "closing_soon": false,
+  "confidence": "high",
+  "conflicts": [],
+  "coverage": 2,
+  "curated": false,
+  "date_basis": null,
+  "date_status": "confirmed",
+  "description": "Each Friday you may participate at the regular guided tour of the permanent exhibition «A stroll through art. European painting and sculpture, 17th - 19th century» for free. Villa Vauban’s permanent exhibition takes visitors on a tour through three c...",
+  "duplicate_of": null,
+  "end": "2026-12-25T19:00:00+01:00",
+  "event_status": "scheduled",
+  "expected_window": null,
+  "field_sources": {
+   "description": "lu-lcto-whats-on",
+   "end": "lu-lcto-whats-on",
+   "event_status": "lu-lcto-whats-on",
+   "official_url": "lu-vdl-agenda",
+   "start": "lu-lcto-whats-on",
+   "title": "lu-lcto-whats-on",
+   "venue_address": "lu-lcto-whats-on",
+   "venue_name": "lu-lcto-whats-on"
+  },
+  "first_discovered_at": "2026-12-21T12:59:20+00:00",
+  "hidden": false,
+  "history": [
+   {
+    "at": "2026-12-25T12:14:07+00:00",
+    "field": "booking.tickets",
+    "new": "free_entry",
+    "old": "free_registration",
+    "source": "lu-vdl-agenda"
+   },
+   {
+    "at": "2026-12-25T12:14:07+00:00",
+    "field": "booking.tickets",
+    "new": "free_registration",
+    "old": "free_entry",
+    "source": "lu-lcto-whats-on"
+   }
+  ],
+  "id": "visite-guidee-reguliere-une-promenade-a-47059123",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
+  "last_updated_at": "2026-12-25T12:14:07+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
+  "link_check": {
+   "checked_at": "2026-12-21T12:59:20+00:00",
+   "error": null,
+   "ok": true,
+   "status": 200
+  },
+  "neighborhood": null,
+  "occurrences": [],
+  "official_url": "https://www.vdl.lu/fr/agenda/visite-guidee-reguliere-une-promenade-a-travers-lart-0",
+  "preset_verification": null,
+  "published_at": null,
+  "radar": [
+   "last_minute"
+  ],
+  "related_ids": [],
+  "review_flags": [],
+  "scores": {
+   "actionability": 55,
+   "insider": 25,
+   "reasons": {
+    "actionability_gaps": [
+     "no booking link",
+     "access unverified"
+    ],
+    "insider": [
+     "discovered this week"
+    ],
+    "relevance": [
+     "official source",
+     "happening within two weeks",
+     "seen in 2 sources"
+    ]
+   },
+   "relevance": 70
+  },
+  "social_accounts": [],
   "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/visite-guidee-reguliere-une-promenade-a-travers-l-rsquo-art-nsial5",
   "sources": [
    {
@@ -230691,14 +231010,25 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/visite-guidee-reguliere-une-promenade-a-travers-l-rsquo-art-nsial5"
+   },
+   {
+    "name": "Ville de Luxembourg — Agenda",
+    "official": true,
+    "published_at": null,
+    "reliability": 1,
+    "seen_at": "2026-12-25T12:14:07+00:00",
+    "source_id": "lu-vdl-agenda",
+    "url": "https://www.vdl.lu/fr/agenda/visite-guidee-reguliere-une-promenade-a-travers-lart-0"
    }
   ],
   "start": "2026-12-25T19:00:00+01:00",
   "subcategory": null,
-  "tags": [],
+  "tags": [
+   "start time from official feed"
+  ],
   "timezone": "Europe/Luxembourg",
   "title": "Visite guidée régulière: Une promenade à travers l’art",
   "trip_suitable": false,
@@ -230738,7 +231068,7 @@
     "min": 20.0,
     "per_person": null,
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/bock-casemates",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "view",
@@ -230781,9 +231111,9 @@
   "hidden": false,
   "history": [],
   "id": "bock-casemates-guided-tour-2d9075ff",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-21T12:59:20+00:00",
    "error": null,
@@ -230796,21 +231126,19 @@
   "preset_verification": null,
   "published_at": null,
   "radar": [
-   "just_discovered",
-   "before_everyone_knows",
    "last_minute"
   ],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 70,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -230828,7 +231156,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/bock-casemates"
    }
@@ -230906,9 +231234,9 @@
   "hidden": false,
   "history": [],
   "id": "a-closer-look-guided-close-looking-throu-59794910",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-24T12:28:36+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -230954,7 +231282,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "ny-whitney",
     "url": "https://whitney.org/events/closer-look-fall2026"
    }
@@ -230975,6 +231303,132 @@
     "publisher": "Whitney Museum of American Art — Events",
     "reliability": 1,
     "url": "https://whitney.org/events/closer-look-fall2026"
+   }
+  ],
+  "verification_status": "confirmed"
+ },
+ {
+  "all_day": false,
+  "booking": {
+   "access": "unknown",
+   "access_notes": null,
+   "age_restriction": null,
+   "booking_deadline": null,
+   "dress_code": null,
+   "evidence": [],
+   "free": null,
+   "inferred": [],
+   "price": null,
+   "primary_action": {
+    "kind": "verify",
+    "label": "Verify access",
+    "url": "https://whitney.org/events/untitled-america-exh-tour-2026"
+   },
+   "registration": "unknown",
+   "registration_url": null,
+   "reservation": "unknown",
+   "reservation_url": null,
+   "ticket_release": null,
+   "ticket_url": null,
+   "tickets": "unknown",
+   "verified_at": null
+  },
+  "category": "art",
+  "city": "nyc",
+  "closing_soon": false,
+  "confidence": "high",
+  "conflicts": [],
+  "coverage": 1,
+  "curated": false,
+  "date_basis": null,
+  "date_status": "confirmed",
+  "description": "Gallery tours through the Whitney’s current exhibitions are offered each day. Join a museum docent for insight into the works on view. See events calendar for timings. Times and locations are subject to change or cancellation. Please confirm daily tour times on our calendar.",
+  "duplicate_of": null,
+  "end": "2026-12-26T13:00:00-05:00",
+  "event_status": "scheduled",
+  "expected_window": null,
+  "field_sources": {
+   "description": "ny-whitney",
+   "end": "ny-whitney",
+   "event_status": "ny-whitney",
+   "start": "ny-whitney",
+   "title": "ny-whitney",
+   "venue_address": "ny-whitney",
+   "venue_name": "ny-whitney"
+  },
+  "first_discovered_at": "2026-12-25T12:14:07+00:00",
+  "hidden": false,
+  "history": [],
+  "id": "exhibition-tour-untitled-america-a816f525",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
+  "last_updated_at": "2026-12-25T12:14:07+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
+  "link_check": {
+   "checked_at": "2026-12-25T12:14:07+00:00",
+   "error": null,
+   "ok": true,
+   "status": 200
+  },
+  "neighborhood": null,
+  "occurrences": [],
+  "official_url": "https://whitney.org/events/untitled-america-exh-tour-2026",
+  "preset_verification": null,
+  "published_at": null,
+  "radar": [
+   "just_discovered",
+   "before_everyone_knows",
+   "last_minute"
+  ],
+  "related_ids": [],
+  "review_flags": [],
+  "scores": {
+   "actionability": 35,
+   "insider": 50,
+   "reasons": {
+    "actionability_gaps": [
+     "no booking link",
+     "access unverified"
+    ],
+    "insider": [
+     "discovered in the last 3 days",
+     "limited coverage detected (1 monitored source)"
+    ],
+    "relevance": [
+     "official source",
+     "happening within two weeks"
+    ]
+   },
+   "relevance": 64
+  },
+  "social_accounts": [],
+  "source_url": "https://whitney.org/events/untitled-america-exh-tour-2026",
+  "sources": [
+   {
+    "name": "Whitney Museum of American Art — Events",
+    "official": true,
+    "published_at": null,
+    "reliability": 1,
+    "seen_at": "2026-12-25T12:14:07+00:00",
+    "source_id": "ny-whitney",
+    "url": "https://whitney.org/events/untitled-america-exh-tour-2026"
+   }
+  ],
+  "start": "2026-12-26T13:00:00-05:00",
+  "subcategory": null,
+  "tags": [],
+  "timezone": "America/New_York",
+  "title": "Exhibition Tour: “Untitled” (America)",
+  "trip_suitable": false,
+  "urgency": "information_pending",
+  "venue_address": "99 Gansevoort St, 10014, New York",
+  "venue_name": "Whitney Museum of American Art",
+  "verification_evidence": [
+   {
+    "checked_at": "2026-12-25T12:14:07+00:00",
+    "note": "Event published by the organiser/venue (structured data or official feed).",
+    "publisher": "Whitney Museum of American Art — Events",
+    "reliability": 1,
+    "url": "https://whitney.org/events/untitled-america-exh-tour-2026"
    }
   ],
   "verification_status": "confirmed"
@@ -231032,9 +231486,9 @@
   "hidden": false,
   "history": [],
   "id": "guided-tours-of-the-shapes-beyond-geomet-63ecd380",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-21T12:59:20+00:00",
    "error": null,
@@ -231047,22 +231501,20 @@
   "preset_verification": null,
   "published_at": null,
   "radar": [
-   "just_discovered",
-   "before_everyone_knows",
    "last_minute"
   ],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 35,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -231080,7 +231532,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/guided-tours-of-the-shapes-beyond-geometry-exhibition-qwltiu"
    }
@@ -231121,7 +231573,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/regular-guided-tour-the-other-side-of-wil-lofy-tg2dk0",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "verify",
@@ -231164,9 +231616,9 @@
   "hidden": false,
   "history": [],
   "id": "regular-guided-tour-the-other-side-of-wi-ef556b4b",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-20T10:50:53+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-20T10:50:53+00:00",
    "error": null,
@@ -231210,7 +231662,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/regular-guided-tour-the-other-side-of-wil-lofy-tg2dk0"
    }
@@ -231286,9 +231738,9 @@
   "hidden": false,
   "history": [],
   "id": "workshop-plaster-birds-and-stalactites-d12b8b74",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-22T12:42:19+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -231334,7 +231786,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-casino-agenda",
     "url": "https://casino-luxembourg.lu/en/agenda/workshop-plaster-birds-and-stalactites"
    }
@@ -231368,6 +231820,134 @@
    "booking_deadline": null,
    "dress_code": null,
    "evidence": [],
+   "free": null,
+   "inferred": [],
+   "price": null,
+   "primary_action": {
+    "kind": "verify",
+    "label": "Verify access",
+    "url": "https://whitney.org/events/exhibition-tour-lichtenstein"
+   },
+   "registration": "unknown",
+   "registration_url": null,
+   "reservation": "unknown",
+   "reservation_url": null,
+   "ticket_release": null,
+   "ticket_url": null,
+   "tickets": "unknown",
+   "verified_at": null
+  },
+  "category": "art",
+  "city": "nyc",
+  "closing_soon": false,
+  "confidence": "high",
+  "conflicts": [],
+  "coverage": 1,
+  "curated": false,
+  "date_basis": null,
+  "date_status": "confirmed",
+  "description": "Gallery tours through the Whitney’s current exhibitions are offered each day. Join a museum docent for insight into the works on view. See the events calendar for timings. Tours are free with Museum admission. No reservations are necessary, but capacity is limited to twenty…",
+  "duplicate_of": null,
+  "end": "2026-12-26T15:00:00-05:00",
+  "event_status": "scheduled",
+  "expected_window": null,
+  "field_sources": {
+   "description": "ny-whitney",
+   "end": "ny-whitney",
+   "event_status": "ny-whitney",
+   "start": "ny-whitney",
+   "title": "ny-whitney",
+   "venue_address": "ny-whitney",
+   "venue_name": "ny-whitney"
+  },
+  "first_discovered_at": "2026-12-25T12:14:07+00:00",
+  "hidden": false,
+  "history": [],
+  "id": "exhibition-tour-roy-lichtenstein-like-ne-1b9c5c99",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
+  "last_updated_at": "2026-12-25T12:14:07+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
+  "link_check": {
+   "checked_at": "2026-12-25T12:14:07+00:00",
+   "error": null,
+   "ok": true,
+   "status": 200
+  },
+  "neighborhood": null,
+  "occurrences": [],
+  "official_url": "https://whitney.org/events/exhibition-tour-lichtenstein",
+  "preset_verification": null,
+  "published_at": null,
+  "radar": [
+   "just_discovered",
+   "before_everyone_knows",
+   "last_minute"
+  ],
+  "related_ids": [],
+  "review_flags": [],
+  "scores": {
+   "actionability": 35,
+   "insider": 75,
+   "reasons": {
+    "actionability_gaps": [
+     "no booking link",
+     "access unverified"
+    ],
+    "insider": [
+     "discovered in the last 3 days",
+     "limited coverage detected (1 monitored source)",
+     "niche/limited format: limited"
+    ],
+    "relevance": [
+     "official source",
+     "distinctive: limited",
+     "happening within two weeks"
+    ]
+   },
+   "relevance": 76
+  },
+  "social_accounts": [],
+  "source_url": "https://whitney.org/events/exhibition-tour-lichtenstein",
+  "sources": [
+   {
+    "name": "Whitney Museum of American Art — Events",
+    "official": true,
+    "published_at": null,
+    "reliability": 1,
+    "seen_at": "2026-12-25T12:14:07+00:00",
+    "source_id": "ny-whitney",
+    "url": "https://whitney.org/events/exhibition-tour-lichtenstein"
+   }
+  ],
+  "start": "2026-12-26T15:00:00-05:00",
+  "subcategory": null,
+  "tags": [],
+  "timezone": "America/New_York",
+  "title": "Exhibition Tour: Roy Lichtenstein: Like New",
+  "trip_suitable": false,
+  "urgency": "information_pending",
+  "venue_address": "99 Gansevoort St, 10014, New York",
+  "venue_name": "Whitney Museum of American Art",
+  "verification_evidence": [
+   {
+    "checked_at": "2026-12-25T12:14:07+00:00",
+    "note": "Event published by the organiser/venue (structured data or official feed).",
+    "publisher": "Whitney Museum of American Art — Events",
+    "reliability": 1,
+    "url": "https://whitney.org/events/exhibition-tour-lichtenstein"
+   }
+  ],
+  "verification_status": "confirmed"
+ },
+ {
+  "all_day": false,
+  "booking": {
+   "access": "unknown",
+   "access_notes": null,
+   "age_restriction": null,
+   "booking_deadline": null,
+   "dress_code": null,
+   "evidence": [],
    "free": true,
    "inferred": [],
    "price": {
@@ -231375,7 +231955,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/regular-guided-tour-a-stroll-through-art-sqfisw",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "verify",
@@ -231418,9 +231998,9 @@
   "hidden": false,
   "history": [],
   "id": "regular-guided-tour-a-stroll-through-art-dc25cce4",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-21T12:59:20+00:00",
    "error": null,
@@ -231433,22 +232013,20 @@
   "preset_verification": null,
   "published_at": null,
   "radar": [
-   "just_discovered",
-   "before_everyone_knows",
    "last_minute"
   ],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 55,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -231466,7 +232044,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/regular-guided-tour-a-stroll-through-art-sqfisw"
    }
@@ -231544,9 +232122,9 @@
   "hidden": false,
   "history": [],
   "id": "ugly-sweater-xmas-party-73052aa1",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-21T12:59:20+00:00",
    "error": null,
@@ -231559,22 +232137,20 @@
   "preset_verification": null,
   "published_at": null,
   "radar": [
-   "just_discovered",
-   "before_everyone_knows",
    "last_minute"
   ],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 35,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -231592,7 +232168,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/ugly-sweater-xmas-party-4ix-hs"
    }
@@ -231668,9 +232244,9 @@
   "hidden": false,
   "history": [],
   "id": "sunday-shopping-0d15612c",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-21T12:59:20+00:00",
    "error": null,
@@ -231683,22 +232259,20 @@
   "preset_verification": null,
   "published_at": null,
   "radar": [
-   "just_discovered",
-   "before_everyone_knows",
    "last_minute"
   ],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 35,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -231716,7 +232290,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/sunday-shopping-copy"
    }
@@ -231794,9 +232368,9 @@
   "hidden": false,
   "history": [],
   "id": "member-morning-4a925644",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -231809,21 +232383,21 @@
   "preset_verification": null,
   "published_at": null,
   "radar": [
-   "just_discovered",
-   "before_everyone_knows"
+   "before_everyone_knows",
+   "last_minute"
   ],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 35,
-   "insider": 75,
+   "insider": 62,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)",
      "niche/limited format: opens"
     ],
@@ -231842,7 +232416,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "ny-whitney",
     "url": "https://whitney.org/events/holiday-member-mornings-2026"
    }
@@ -231883,7 +232457,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/visite-guidee-reguliere-fundatio-huzhsc",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "verify",
@@ -231926,9 +232500,9 @@
   "hidden": false,
   "history": [],
   "id": "visite-guidee-reguliere-fundatio-e7636afc",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-21T12:59:20+00:00",
    "error": null,
@@ -231941,22 +232515,20 @@
   "preset_verification": null,
   "published_at": null,
   "radar": [
-   "just_discovered",
-   "before_everyone_knows",
    "last_minute"
   ],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 55,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -231974,7 +232546,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/visite-guidee-reguliere-fundatio-huzhsc"
    }
@@ -232015,7 +232587,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/visite-reguliere-city-visions-8o8rtx",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "verify",
@@ -232058,9 +232630,9 @@
   "hidden": false,
   "history": [],
   "id": "visite-reguliere-city-visions-9e19547d",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-21T12:59:20+00:00",
    "error": null,
@@ -232073,21 +232645,20 @@
   "preset_verification": null,
   "published_at": null,
   "radar": [
-   "just_discovered",
-   "before_everyone_knows"
+   "last_minute"
   ],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 55,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -232105,7 +232676,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/visite-reguliere-city-visions-8o8rtx"
    }
@@ -232116,7 +232687,7 @@
   "timezone": "Europe/Luxembourg",
   "title": "Visite régulière : City Visions",
   "trip_suitable": false,
-  "urgency": "book_soon",
+  "urgency": "act_now",
   "venue_address": "14 rue Saint Esprit - // , L-2090, Luxembourg",
   "venue_name": "14 rue Saint Esprit -",
   "verification_evidence": [
@@ -232139,6 +232710,134 @@
    "booking_deadline": null,
    "dress_code": null,
    "evidence": [],
+   "free": null,
+   "inferred": [],
+   "price": null,
+   "primary_action": {
+    "kind": "verify",
+    "label": "Verify access",
+    "url": "https://whitney.org/events/minnie-evans-tour"
+   },
+   "registration": "unknown",
+   "registration_url": null,
+   "reservation": "unknown",
+   "reservation_url": null,
+   "ticket_release": null,
+   "ticket_url": null,
+   "tickets": "unknown",
+   "verified_at": null
+  },
+  "category": "art",
+  "city": "nyc",
+  "closing_soon": false,
+  "confidence": "high",
+  "conflicts": [],
+  "coverage": 1,
+  "curated": false,
+  "date_basis": null,
+  "date_status": "confirmed",
+  "description": "Gallery tours through the Whitney’s current exhibitions are offered each day. Join a museum docent for insight into the works on view. See the events calendar for timings. Tours are free with Museum admission. No reservations are necessary, but capacity is limited to twenty…",
+  "duplicate_of": null,
+  "end": "2026-12-27T14:00:00-05:00",
+  "event_status": "scheduled",
+  "expected_window": null,
+  "field_sources": {
+   "description": "ny-whitney",
+   "end": "ny-whitney",
+   "event_status": "ny-whitney",
+   "start": "ny-whitney",
+   "title": "ny-whitney",
+   "venue_address": "ny-whitney",
+   "venue_name": "ny-whitney"
+  },
+  "first_discovered_at": "2026-12-25T12:14:07+00:00",
+  "hidden": false,
+  "history": [],
+  "id": "exhibition-tour-the-lost-world-the-art-o-a90996e5",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
+  "last_updated_at": "2026-12-25T12:14:07+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
+  "link_check": {
+   "checked_at": "2026-12-25T12:14:07+00:00",
+   "error": null,
+   "ok": true,
+   "status": 200
+  },
+  "neighborhood": null,
+  "occurrences": [],
+  "official_url": "https://whitney.org/events/minnie-evans-tour",
+  "preset_verification": null,
+  "published_at": null,
+  "radar": [
+   "just_discovered",
+   "before_everyone_knows",
+   "last_minute"
+  ],
+  "related_ids": [],
+  "review_flags": [],
+  "scores": {
+   "actionability": 35,
+   "insider": 75,
+   "reasons": {
+    "actionability_gaps": [
+     "no booking link",
+     "access unverified"
+    ],
+    "insider": [
+     "discovered in the last 3 days",
+     "limited coverage detected (1 monitored source)",
+     "niche/limited format: limited"
+    ],
+    "relevance": [
+     "official source",
+     "distinctive: limited",
+     "happening within two weeks"
+    ]
+   },
+   "relevance": 76
+  },
+  "social_accounts": [],
+  "source_url": "https://whitney.org/events/minnie-evans-tour",
+  "sources": [
+   {
+    "name": "Whitney Museum of American Art — Events",
+    "official": true,
+    "published_at": null,
+    "reliability": 1,
+    "seen_at": "2026-12-25T12:14:07+00:00",
+    "source_id": "ny-whitney",
+    "url": "https://whitney.org/events/minnie-evans-tour"
+   }
+  ],
+  "start": "2026-12-27T14:00:00-05:00",
+  "subcategory": null,
+  "tags": [],
+  "timezone": "America/New_York",
+  "title": "Exhibition Tour: The Lost World: The Art of Minnie Evans",
+  "trip_suitable": false,
+  "urgency": "information_pending",
+  "venue_address": "99 Gansevoort St, 10014, New York",
+  "venue_name": "Whitney Museum of American Art",
+  "verification_evidence": [
+   {
+    "checked_at": "2026-12-25T12:14:07+00:00",
+    "note": "Event published by the organiser/venue (structured data or official feed).",
+    "publisher": "Whitney Museum of American Art — Events",
+    "reliability": 1,
+    "url": "https://whitney.org/events/minnie-evans-tour"
+   }
+  ],
+  "verification_status": "confirmed"
+ },
+ {
+  "all_day": false,
+  "booking": {
+   "access": "unknown",
+   "access_notes": null,
+   "age_restriction": null,
+   "booking_deadline": null,
+   "dress_code": null,
+   "evidence": [],
    "free": true,
    "inferred": [],
    "price": {
@@ -232146,7 +232845,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/decouvrez-la-muerbelsmillen-p6qhyr",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "verify",
@@ -232189,9 +232888,9 @@
   "hidden": false,
   "history": [],
   "id": "decouvrez-la-muerbelsmillen-97cfe7ee",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-21T12:59:20+00:00",
    "error": null,
@@ -232204,21 +232903,21 @@
   "preset_verification": null,
   "published_at": null,
   "radar": [
-   "just_discovered",
-   "before_everyone_knows"
+   "before_everyone_knows",
+   "last_minute"
   ],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 55,
-   "insider": 75,
+   "insider": 62,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)",
      "niche/limited format: ouvre"
     ],
@@ -232237,7 +232936,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/decouvrez-la-muerbelsmillen-p6qhyr"
    }
@@ -232248,7 +232947,7 @@
   "timezone": "Europe/Luxembourg",
   "title": "Découvrez la Muerbelsmillen",
   "trip_suitable": false,
-  "urgency": "book_soon",
+  "urgency": "act_now",
   "venue_address": "14 rue Saint Esprit - // , L-2090, Luxembourg",
   "venue_name": "14 rue Saint Esprit -",
   "verification_evidence": [
@@ -232274,7 +232973,8 @@
     "Official listing says “complet” (checked 2026-12-21 12:59 UTC)",
     "Official listing says “complet” (checked 2026-12-22 12:42 UTC)",
     "Official listing says “complet” (checked 2026-12-23 12:19 UTC)",
-    "Official listing says “complet” (checked 2026-12-24 12:28 UTC)"
+    "Official listing says “complet” (checked 2026-12-24 12:28 UTC)",
+    "Official listing says “complet” (checked 2026-12-25 12:14 UTC)"
    ],
    "free": null,
    "inferred": [],
@@ -232320,9 +233020,9 @@
   "hidden": false,
   "history": [],
   "id": "from-renoir-to-monet-impressionism-from-23eaae4a",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-21T12:59:20+00:00",
    "error": null,
@@ -232334,22 +233034,19 @@
   "official_url": "https://www.luxembourg-city.com/en/what-s-on/event/from-renoir-to-monet-impressionism-from-the-rau-collection-tfgg3y",
   "preset_verification": null,
   "published_at": null,
-  "radar": [
-   "just_discovered",
-   "before_everyone_knows"
-  ],
+  "radar": [],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 45,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -232367,7 +233064,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/from-renoir-to-monet-impressionism-from-the-rau-collection-tfgg3y"
    }
@@ -232415,7 +233112,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/regelma-ige-fuhrung-the-luxembourg-story-9hl7rv",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "verify",
@@ -232458,9 +233155,9 @@
   "hidden": false,
   "history": [],
   "id": "regelma-ige-fuhrung-the-luxembourg-story-37621cd2",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -232473,8 +233170,7 @@
   "preset_verification": null,
   "published_at": null,
   "radar": [
-   "just_discovered",
-   "before_everyone_knows"
+   "last_minute"
   ],
   "related_ids": [],
   "review_flags": [
@@ -232482,14 +233178,14 @@
   ],
   "scores": {
    "actionability": 55,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -232507,7 +233203,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/regelma-ige-fuhrung-the-luxembourg-story-9hl7rv"
    }
@@ -232518,7 +233214,7 @@
   "timezone": "Europe/Luxembourg",
   "title": "Regelmäßige Führung: The Luxembourg Story",
   "trip_suitable": false,
-  "urgency": "book_soon",
+  "urgency": "act_now",
   "venue_address": "14 rue Saint Esprit - // , L-2090, Luxembourg",
   "venue_name": "14 rue Saint Esprit -",
   "verification_evidence": [
@@ -232548,7 +233244,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/regelma-ige-fuhrung-the-other-side-of-wil-lofy-lso-kw",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "verify",
@@ -232591,9 +233287,9 @@
   "hidden": false,
   "history": [],
   "id": "regelma-ige-fuhrung-the-other-side-of-wi-679563fe",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-21T12:59:20+00:00",
    "error": null,
@@ -232606,21 +233302,20 @@
   "preset_verification": null,
   "published_at": null,
   "radar": [
-   "just_discovered",
-   "before_everyone_knows"
+   "last_minute"
   ],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 55,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -232638,7 +233333,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/regelma-ige-fuhrung-the-other-side-of-wil-lofy-lso-kw"
    }
@@ -232649,7 +233344,7 @@
   "timezone": "Europe/Luxembourg",
   "title": "Regelmäßige Führung : The other side of Wil Lofy",
   "trip_suitable": false,
-  "urgency": "book_soon",
+  "urgency": "act_now",
   "venue_address": "18 Avenue Emile Reuter // , L-2420, Luxembourg",
   "venue_name": "18 Avenue Emile Reuter",
   "verification_evidence": [
@@ -232679,7 +233374,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/regular-guided-tour-the-luxembourg-story-kvrb0d",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "verify",
@@ -232722,9 +233417,9 @@
   "hidden": false,
   "history": [],
   "id": "regular-guided-tour-the-luxembourg-story-b220a8f0",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -232737,21 +233432,20 @@
   "preset_verification": null,
   "published_at": null,
   "radar": [
-   "just_discovered",
-   "before_everyone_knows"
+   "last_minute"
   ],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 55,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -232769,7 +233463,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/regular-guided-tour-the-luxembourg-story-kvrb0d"
    }
@@ -232780,7 +233474,7 @@
   "timezone": "Europe/Luxembourg",
   "title": "Regular guided tour: The Luxembourg Story",
   "trip_suitable": false,
-  "urgency": "book_soon",
+  "urgency": "act_now",
   "venue_address": "14 rue Saint Esprit - // , L-2090, Luxembourg",
   "venue_name": "14 rue Saint Esprit -",
   "verification_evidence": [
@@ -232847,9 +233541,9 @@
   "hidden": false,
   "history": [],
   "id": "visites-guidees-de-l-exposition-la-vie-s-b226fc9d",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -232862,21 +233556,20 @@
   "preset_verification": null,
   "published_at": null,
   "radar": [
-   "just_discovered",
-   "before_everyone_knows"
+   "last_minute"
   ],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 35,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -232894,7 +233587,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/visites-guidees-de-l-exposition-la-vie-secrete-du-naturmusee-uluwcg"
    }
@@ -232941,7 +233634,7 @@
     "min": 270.0,
     "per_person": null,
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/stage-theatre-hx4w-4",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "view",
@@ -232984,9 +233677,9 @@
   "hidden": false,
   "history": [],
   "id": "stage-theatre-cinema-99a312f1",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -232999,20 +233692,19 @@
   "preset_verification": null,
   "published_at": null,
   "radar": [
-   "just_discovered",
-   "before_everyone_knows"
+   "last_minute"
   ],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 70,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -233031,7 +233723,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/stage-theatre-hx4w-4"
    }
@@ -233042,7 +233734,7 @@
   "timezone": "Europe/Luxembourg",
   "title": "Stage Théâtre/Cinéma",
   "trip_suitable": false,
-  "urgency": "book_soon",
+  "urgency": "act_now",
   "venue_address": "5 avenue Marie-Thérèse // , L-2132, LUXEMBOURG",
   "venue_name": "5 avenue Marie-Thérèse",
   "verification_evidence": [
@@ -233072,7 +233764,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/open-floor-breaking-zdvbl",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "ticket",
@@ -233115,9 +233807,9 @@
   "hidden": false,
   "history": [],
   "id": "open-floor-breaking-5a3b5323",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-22T12:42:19+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -233161,7 +233853,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/open-floor-breaking-zdvbl"
    }
@@ -233202,7 +233894,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/open-floor-funk-and-disco-jggjep",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "ticket",
@@ -233245,9 +233937,9 @@
   "hidden": false,
   "history": [],
   "id": "open-floor-funk-and-disco-0c53981a",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-22T12:42:19+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -233291,7 +233983,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/open-floor-funk-and-disco-jggjep"
    }
@@ -233332,7 +234024,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/museum-break-snowy-fingertips-vw4iso",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "verify",
@@ -233375,9 +234067,9 @@
   "hidden": false,
   "history": [],
   "id": "museum-break-snowy-fingertips-52c33eb2",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -233389,24 +234081,21 @@
   "official_url": "https://www.luxembourg-city.com/en/what-s-on/event/museum-break-snowy-fingertips-vw4iso",
   "preset_verification": null,
   "published_at": null,
-  "radar": [
-   "just_discovered",
-   "before_everyone_knows"
-  ],
+  "radar": [],
   "related_ids": [],
   "review_flags": [
    "possible duplicate of museum-break-winter-edition-9d0b82e7 (similarity 0.71)"
   ],
   "scores": {
    "actionability": 55,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -233424,7 +234113,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/museum-break-snowy-fingertips-vw4iso"
    }
@@ -233502,9 +234191,9 @@
   "hidden": false,
   "history": [],
   "id": "a-closer-look-guided-close-looking-throu-a187f3a3",
-  "last_seen_at": "2026-12-23T12:19:39+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-23T12:19:39+00:00",
-  "last_verified_at": "2026-12-23T12:19:39+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-23T12:19:39+00:00",
    "error": null,
@@ -233549,7 +234238,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-23T12:19:39+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "ny-whitney",
     "url": "https://whitney.org/events/a-closer-look-dec-2026"
    }
@@ -233627,9 +234316,9 @@
   "hidden": false,
   "history": [],
   "id": "exhibition-tour-roy-lichtenstein-like-ne-dabdba41",
-  "last_seen_at": "2026-12-23T12:19:39+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-23T12:19:39+00:00",
-  "last_verified_at": "2026-12-23T12:19:39+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-23T12:19:39+00:00",
    "error": null,
@@ -233676,7 +234365,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-23T12:19:39+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "ny-whitney",
     "url": "https://whitney.org/events/lichtenstein-exhibition-tour-dec-22-29"
    }
@@ -233717,7 +234406,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/museum-break-le-lac-magique-deg6x1",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "verify",
@@ -233760,9 +234449,9 @@
   "hidden": false,
   "history": [],
   "id": "museum-break-le-lac-magique-4d52805f",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-24T12:28:36+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -233807,7 +234496,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/museum-break-le-lac-magique-deg6x1"
    }
@@ -233885,9 +234574,9 @@
   "hidden": false,
   "history": [],
   "id": "moien-queers-0924a266",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-23T12:19:39+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-23T12:19:39+00:00",
    "error": null,
@@ -233932,7 +234621,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/schwatzt-dir-letzebuergesch-a20lo"
    }
@@ -234008,9 +234697,9 @@
   "hidden": false,
   "history": [],
   "id": "intergenerational-workshop-this-is-not-a-f5af276b",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-16T01:12:38+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-23T12:19:39+00:00",
    "error": null,
@@ -234052,7 +234741,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-casino-agenda",
     "url": "https://casino-luxembourg.lu/en/agenda/intergenerational-workshop-not-lampshade"
    }
@@ -234099,7 +234788,7 @@
     "min": 24.5,
     "per_person": null,
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/chicken-wings-q5goq5",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "view",
@@ -234142,9 +234831,9 @@
   "hidden": false,
   "history": [],
   "id": "chicken-wings-5aa23b96",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-24T12:28:36+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -234188,7 +234877,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/chicken-wings-q5goq5"
    }
@@ -234209,6 +234898,137 @@
     "publisher": "Luxembourg City Tourist Office — What's On",
     "reliability": 1,
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/chicken-wings-q5goq5"
+   }
+  ],
+  "verification_status": "confirmed"
+ },
+ {
+  "all_day": false,
+  "booking": {
+   "access": "unknown",
+   "access_notes": null,
+   "age_restriction": null,
+   "booking_deadline": null,
+   "dress_code": null,
+   "evidence": [],
+   "free": true,
+   "inferred": [],
+   "price": {
+    "amount": 0,
+    "currency": "EUR",
+    "display": "Free",
+    "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/visite-guidee-reguliere-the-luxembourg-story-fwjogf",
+    "verified_at": "2026-12-25T12:14:07+00:00"
+   },
+   "primary_action": {
+    "kind": "verify",
+    "label": "Verify access",
+    "url": "https://www.luxembourg-city.com/en/what-s-on/event/visite-guidee-reguliere-the-luxembourg-story-fwjogf"
+   },
+   "registration": "unknown",
+   "registration_url": null,
+   "reservation": "unknown",
+   "reservation_url": null,
+   "ticket_release": null,
+   "ticket_url": null,
+   "tickets": "free_registration",
+   "verified_at": null
+  },
+  "category": "art",
+  "city": "luxembourg",
+  "closing_soon": false,
+  "confidence": "high",
+  "conflicts": [],
+  "coverage": 1,
+  "curated": false,
+  "date_basis": null,
+  "date_status": "confirmed",
+  "description": "Every thursday you may participate in a guided tour of the exhibition “The Luxembourg Story: More than 1000 years of urban history” for free. A reservation is recommended in order to guarantee you a spot on the guided tour. DATES: Tous les jeudis (FR...",
+  "duplicate_of": null,
+  "end": "2026-12-31T18:00:00+01:00",
+  "event_status": "scheduled",
+  "expected_window": null,
+  "field_sources": {
+   "description": "lu-lcto-whats-on",
+   "end": "lu-lcto-whats-on",
+   "event_status": "lu-lcto-whats-on",
+   "start": "lu-lcto-whats-on",
+   "title": "lu-lcto-whats-on",
+   "venue_address": "lu-lcto-whats-on",
+   "venue_name": "lu-lcto-whats-on"
+  },
+  "first_discovered_at": "2026-12-25T12:14:07+00:00",
+  "hidden": false,
+  "history": [],
+  "id": "visite-guidee-reguliere-the-luxembourg-s-9095ca35",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
+  "last_updated_at": "2026-12-25T12:14:07+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
+  "link_check": {
+   "checked_at": "2026-12-25T12:14:07+00:00",
+   "error": null,
+   "ok": true,
+   "status": 200
+  },
+  "neighborhood": null,
+  "occurrences": [],
+  "official_url": "https://www.luxembourg-city.com/en/what-s-on/event/visite-guidee-reguliere-the-luxembourg-story-fwjogf",
+  "preset_verification": null,
+  "published_at": null,
+  "radar": [
+   "just_discovered",
+   "before_everyone_knows"
+  ],
+  "related_ids": [],
+  "review_flags": [],
+  "scores": {
+   "actionability": 55,
+   "insider": 50,
+   "reasons": {
+    "actionability_gaps": [
+     "no booking link",
+     "access unverified"
+    ],
+    "insider": [
+     "discovered in the last 3 days",
+     "limited coverage detected (1 monitored source)"
+    ],
+    "relevance": [
+     "official source",
+     "happening within two weeks"
+    ]
+   },
+   "relevance": 64
+  },
+  "social_accounts": [],
+  "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/visite-guidee-reguliere-the-luxembourg-story-fwjogf",
+  "sources": [
+   {
+    "name": "Luxembourg City Tourist Office — What's On",
+    "official": true,
+    "published_at": null,
+    "reliability": 1,
+    "seen_at": "2026-12-25T12:14:07+00:00",
+    "source_id": "lu-lcto-whats-on",
+    "url": "https://www.luxembourg-city.com/en/what-s-on/event/visite-guidee-reguliere-the-luxembourg-story-fwjogf"
+   }
+  ],
+  "start": "2026-12-31T18:00:00+01:00",
+  "subcategory": null,
+  "tags": [],
+  "timezone": "Europe/Luxembourg",
+  "title": "Visite guidée régulière: The Luxembourg Story",
+  "trip_suitable": false,
+  "urgency": "book_soon",
+  "venue_address": "14 rue Saint Esprit - // , L-2090, Luxembourg",
+  "venue_name": "14 rue Saint Esprit -",
+  "verification_evidence": [
+   {
+    "checked_at": "2026-12-25T12:14:07+00:00",
+    "note": "Event published by the organiser/venue (structured data or official feed).",
+    "publisher": "Luxembourg City Tourist Office — What's On",
+    "reliability": 1,
+    "url": "https://www.luxembourg-city.com/en/what-s-on/event/visite-guidee-reguliere-the-luxembourg-story-fwjogf"
    }
   ],
   "verification_status": "confirmed"
@@ -234266,9 +235086,9 @@
   "hidden": false,
   "history": [],
   "id": "2027-loading-8b0cdefc",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-22T12:42:19+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -234315,7 +235135,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/2027-loading-clqjlp"
    }
@@ -234393,9 +235213,9 @@
   "hidden": false,
   "history": [],
   "id": "celebrate-new-year-s-eve-at-junco-in-lux-5072a70e",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-22T12:42:19+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -234440,7 +235260,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/celebrate-new-year-s-eve-at-junco-in-luxembourg-1rvo8f"
    }
@@ -234487,7 +235307,7 @@
     "min": 185.0,
     "per_person": null,
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/menu-de-nouvel-an-drp5ea",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "view",
@@ -234530,9 +235350,9 @@
   "hidden": false,
   "history": [],
   "id": "menu-de-nouvel-an-750f7b2b",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -234544,21 +235364,18 @@
   "official_url": "https://www.luxembourg-city.com/en/what-s-on/event/menu-de-nouvel-an-drp5ea",
   "preset_verification": null,
   "published_at": null,
-  "radar": [
-   "just_discovered",
-   "before_everyone_knows"
-  ],
+  "radar": [],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 70,
-   "insider": 50,
+   "insider": 37,
    "reasons": {
     "actionability_gaps": [
      "no booking link"
     ],
     "insider": [
-     "discovered in the last 3 days",
+     "discovered this week",
      "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
@@ -234576,7 +235393,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/menu-de-nouvel-an-drp5ea"
    }
@@ -234623,7 +235440,7 @@
     "min": 145.0,
     "per_person": null,
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/new-year-s-eve-celebrations-okknkl",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "ticket",
@@ -234666,9 +235483,9 @@
   "hidden": false,
   "history": [],
   "id": "new-year-s-eve-celebrations-dda1341a",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-21T12:59:20+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -234680,18 +235497,16 @@
   "official_url": "https://www.luxembourg-city.com/en/what-s-on/event/new-year-s-eve-celebrations-okknkl",
   "preset_verification": null,
   "published_at": null,
-  "radar": [
-   "just_discovered"
-  ],
+  "radar": [],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 90,
-   "insider": 38,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [],
     "insider": [
-     "discovered in the last 3 days"
+     "discovered this week"
     ],
     "relevance": [
      "official source",
@@ -234708,7 +235523,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/new-year-s-eve-celebrations-okknkl"
    }
@@ -234755,7 +235570,7 @@
     "min": 65.0,
     "per_person": null,
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/candide-fd-k4l",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "ticket",
@@ -234798,9 +235613,9 @@
   "hidden": false,
   "history": [],
   "id": "candide-4b851cd5",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-22T12:42:19+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -234843,7 +235658,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/candide-fd-k4l"
    }
@@ -234884,7 +235699,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/museum-break-lutin-de-noel-gqac9v",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "verify",
@@ -234927,9 +235742,9 @@
   "hidden": false,
   "history": [],
   "id": "museum-break-lutin-de-noel-3529ec7b",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-24T12:28:36+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -234976,7 +235791,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/museum-break-lutin-de-noel-gqac9v"
    }
@@ -235017,7 +235832,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/villa-noel-frosty-mandala-sdacpw",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "verify",
@@ -235060,9 +235875,9 @@
   "hidden": false,
   "history": [],
   "id": "villa-noel-frosty-mandala-1d5bc255",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-23T12:19:39+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-23T12:19:39+00:00",
    "error": null,
@@ -235109,7 +235924,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/villa-noel-frosty-mandala-sdacpw"
    }
@@ -235150,7 +235965,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/filmfriend-tuffi-atelier-xebomf",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "verify",
@@ -235193,9 +236008,9 @@
   "hidden": false,
   "history": [],
   "id": "filmfriend-tuffi-atelier-b39643bc",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-23T12:19:39+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-23T12:19:39+00:00",
    "error": null,
@@ -235240,7 +236055,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/filmfriend-tuffi-atelier-xebomf"
    }
@@ -235316,9 +236131,9 @@
   "hidden": false,
   "history": [],
   "id": "workshop-salt-dough-figures-0c631582",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-22T12:42:19+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -235363,7 +236178,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-casino-agenda",
     "url": "https://casino-luxembourg.lu/en/agenda/workshop-salt-dough-figures"
    }
@@ -235441,9 +236256,9 @@
   "hidden": false,
   "history": [],
   "id": "new-year-no-resolutions-d15f6d26",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-23T12:19:39+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-23T12:19:39+00:00",
    "error": null,
@@ -235488,7 +236303,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/new-year-no-resolutions-0ihhpc"
    }
@@ -235564,9 +236379,9 @@
   "hidden": false,
   "history": [],
   "id": "workshop-winter-birds-welcome-76b5a67e",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-22T12:42:19+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -235611,7 +236426,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-casino-agenda",
     "url": "https://casino-luxembourg.lu/en/agenda/workshop-winter-birds-welcome"
    }
@@ -235652,7 +236467,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/museum-break-workshop-creatif-pour-adultes-punch-needle-nz2f-8",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "verify",
@@ -235695,9 +236510,9 @@
   "hidden": false,
   "history": [],
   "id": "museum-break-workshop-creatif-pour-adult-0e5bfd5e",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-23T12:19:39+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-23T12:19:39+00:00",
    "error": null,
@@ -235742,7 +236557,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/museum-break-workshop-creatif-pour-adultes-punch-needle-nz2f-8"
    }
@@ -235783,7 +236598,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/open-floor-breaking-3py3jx",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "ticket",
@@ -235826,9 +236641,9 @@
   "hidden": false,
   "history": [],
   "id": "open-floor-breaking-bd7579be",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-23T12:19:39+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-23T12:19:39+00:00",
    "error": null,
@@ -235872,7 +236687,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/open-floor-breaking-3py3jx"
    }
@@ -235950,9 +236765,9 @@
   "hidden": false,
   "history": [],
   "id": "board-games-night-77068859",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-23T12:19:39+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-23T12:19:39+00:00",
    "error": null,
@@ -235997,7 +236812,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/board-games-night-3dkubu"
    }
@@ -236075,9 +236890,9 @@
   "hidden": false,
   "history": [],
   "id": "blues-social-dance-with-blues-taster-cla-a7d3fb50",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-23T12:19:39+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-23T12:19:39+00:00",
    "error": null,
@@ -236122,7 +236937,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/social-dance-with-taster-class-at-tetro-lho4wl"
    }
@@ -236163,7 +236978,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/open-floor-funk-and-disco-exzjic",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "ticket",
@@ -236206,9 +237021,9 @@
   "hidden": false,
   "history": [],
   "id": "open-floor-funk-and-disco-61189118",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-23T12:19:39+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-23T12:19:39+00:00",
    "error": null,
@@ -236252,7 +237067,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/open-floor-funk-and-disco-exzjic"
    }
@@ -236330,9 +237145,9 @@
   "hidden": false,
   "history": [],
   "id": "semaine-thailandaise-6e806842",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-24T12:28:36+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -236377,7 +237192,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/semaine-thailandaise-rvzete"
    }
@@ -236424,7 +237239,7 @@
     "min": 140.0,
     "per_person": null,
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/theaterlabos-6-19-zq6w3q",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "ticket",
@@ -236467,9 +237282,9 @@
   "hidden": false,
   "history": [],
   "id": "theaterlabos-6-19-d44bbf18",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-24T12:28:36+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -236512,7 +237327,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/theaterlabos-6-19-zq6w3q"
    }
@@ -236559,7 +237374,7 @@
     "min": 10.0,
     "per_person": null,
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/improv-acting-taster-workshop-j-wn-m",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "ticket",
@@ -236602,9 +237417,9 @@
   "hidden": false,
   "history": [],
   "id": "improv-acting-taster-workshop-ed88b880",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-24T12:28:36+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -236646,7 +237461,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/improv-acting-taster-workshop-j-wn-m"
    }
@@ -236680,7 +237495,8 @@
    "booking_deadline": null,
    "dress_code": null,
    "evidence": [
-    "Official listing says “complet” (checked 2026-12-24 12:28 UTC)"
+    "Official listing says “complet” (checked 2026-12-24 12:28 UTC)",
+    "Official listing says “complet” (checked 2026-12-25 12:14 UTC)"
    ],
    "free": false,
    "inferred": [
@@ -236695,7 +237511,7 @@
     "min": 140.0,
     "per_person": null,
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/bachata-classes-for-beginners-a0-lbf-dance-school-vzis89",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "view",
@@ -236738,9 +237554,9 @@
   "hidden": false,
   "history": [],
   "id": "bachata-classes-in-luxembourg-beginners-03a9d94e",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-24T12:28:36+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -236784,7 +237600,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/bachata-classes-for-beginners-a0-lbf-dance-school-vzis89"
    }
@@ -236838,7 +237654,7 @@
     "min": 140.0,
     "per_person": null,
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/bachata-classes-level-a1-lbf-dance-school-qghwnc",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "view",
@@ -236881,9 +237697,9 @@
   "hidden": false,
   "history": [],
   "id": "bachata-classes-in-luxembourg-intermedia-047043fa",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-24T12:28:36+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -236929,7 +237745,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/bachata-classes-level-a1-lbf-dance-school-qghwnc"
    }
@@ -236950,6 +237766,131 @@
     "publisher": "Luxembourg City Tourist Office — What's On",
     "reliability": 1,
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/bachata-classes-level-a1-lbf-dance-school-qghwnc"
+   }
+  ],
+  "verification_status": "confirmed"
+ },
+ {
+  "all_day": false,
+  "booking": {
+   "access": "unknown",
+   "access_notes": null,
+   "age_restriction": null,
+   "booking_deadline": null,
+   "dress_code": null,
+   "evidence": [],
+   "free": null,
+   "inferred": [],
+   "price": null,
+   "primary_action": {
+    "kind": "verify",
+    "label": "Verify access",
+    "url": "https://www.luxembourg-city.com/en/what-s-on/event/thomas-decock-trio-t8q-a9"
+   },
+   "registration": "unknown",
+   "registration_url": null,
+   "reservation": "unknown",
+   "reservation_url": null,
+   "ticket_release": null,
+   "ticket_url": null,
+   "tickets": "unknown",
+   "verified_at": null
+  },
+  "category": "culture",
+  "city": "luxembourg",
+  "closing_soon": false,
+  "confidence": "high",
+  "conflicts": [],
+  "coverage": 1,
+  "curated": false,
+  "date_basis": null,
+  "date_status": "confirmed",
+  "description": "Thomas Decock Organ TrioA tribute to the timeless sound of the classic Hammond organ trio. Drawing inspiration from the rich traditions of blues, hard bop and soul jazz, the music is built around infectious grooves, soulful melodies and swinging inte...",
+  "duplicate_of": null,
+  "end": "2027-01-05T23:00:00+01:00",
+  "event_status": "scheduled",
+  "expected_window": null,
+  "field_sources": {
+   "description": "lu-lcto-whats-on",
+   "end": "lu-lcto-whats-on",
+   "event_status": "lu-lcto-whats-on",
+   "start": "lu-lcto-whats-on",
+   "title": "lu-lcto-whats-on",
+   "venue_address": "lu-lcto-whats-on",
+   "venue_name": "lu-lcto-whats-on"
+  },
+  "first_discovered_at": "2026-12-25T12:14:07+00:00",
+  "hidden": false,
+  "history": [],
+  "id": "thomas-decock-trio-feef05d1",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
+  "last_updated_at": "2026-12-25T12:14:07+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
+  "link_check": {
+   "checked_at": "2026-12-25T12:14:07+00:00",
+   "error": null,
+   "ok": true,
+   "status": 200
+  },
+  "neighborhood": null,
+  "occurrences": [],
+  "official_url": "https://www.luxembourg-city.com/en/what-s-on/event/thomas-decock-trio-t8q-a9",
+  "preset_verification": null,
+  "published_at": null,
+  "radar": [
+   "just_discovered",
+   "before_everyone_knows"
+  ],
+  "related_ids": [],
+  "review_flags": [],
+  "scores": {
+   "actionability": 35,
+   "insider": 50,
+   "reasons": {
+    "actionability_gaps": [
+     "no booking link",
+     "access unverified"
+    ],
+    "insider": [
+     "discovered in the last 3 days",
+     "limited coverage detected (1 monitored source)"
+    ],
+    "relevance": [
+     "official source",
+     "happening within two weeks"
+    ]
+   },
+   "relevance": 61
+  },
+  "social_accounts": [],
+  "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/thomas-decock-trio-t8q-a9",
+  "sources": [
+   {
+    "name": "Luxembourg City Tourist Office — What's On",
+    "official": true,
+    "published_at": null,
+    "reliability": 1,
+    "seen_at": "2026-12-25T12:14:07+00:00",
+    "source_id": "lu-lcto-whats-on",
+    "url": "https://www.luxembourg-city.com/en/what-s-on/event/thomas-decock-trio-t8q-a9"
+   }
+  ],
+  "start": "2027-01-05T20:30:00+01:00",
+  "subcategory": null,
+  "tags": [],
+  "timezone": "Europe/Luxembourg",
+  "title": "Thomas Decock Trio",
+  "trip_suitable": false,
+  "urgency": "information_pending",
+  "venue_address": "15-17 Rue Münster // , 2160, Luxembourg",
+  "venue_name": "15-17 Rue Münster",
+  "verification_evidence": [
+   {
+    "checked_at": "2026-12-25T12:14:07+00:00",
+    "note": "Event published by the organiser/venue (structured data or official feed).",
+    "publisher": "Luxembourg City Tourist Office — What's On",
+    "reliability": 1,
+    "url": "https://www.luxembourg-city.com/en/what-s-on/event/thomas-decock-trio-t8q-a9"
    }
   ],
   "verification_status": "confirmed"
@@ -237096,7 +238037,7 @@
     "currency": "EUR",
     "display": "Free",
     "source_url": "https://www.luxembourg-city.com/en/what-s-on/event/city-visions-deep-dive-niwzbk",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "verify",
@@ -237139,9 +238080,9 @@
   "hidden": false,
   "history": [],
   "id": "city-visions-deep-dive-390bf967",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-14T22:40:47+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-22T12:42:19+00:00",
    "error": null,
@@ -237153,23 +238094,19 @@
   "official_url": "https://www.luxembourg-city.com/en/what-s-on/event/city-visions-deep-dive-niwzbk",
   "preset_verification": null,
   "published_at": null,
-  "radar": [
-   "before_everyone_knows"
-  ],
+  "radar": [],
   "related_ids": [],
   "review_flags": [],
   "scores": {
    "actionability": 55,
-   "insider": 52,
+   "insider": 25,
    "reasons": {
     "actionability_gaps": [
      "no booking link",
      "access unverified"
     ],
     "insider": [
-     "discovered this week",
-     "limited coverage detected (1 monitored source)",
-     "announced well ahead"
+     "limited coverage detected (1 monitored source)"
     ],
     "relevance": [
      "official source"
@@ -237185,7 +238122,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/city-visions-deep-dive-niwzbk"
    }
@@ -237196,7 +238133,7 @@
   "timezone": "Europe/Luxembourg",
   "title": "City Visions – Deep dive",
   "trip_suitable": false,
-  "urgency": "plan_ahead",
+  "urgency": "book_soon",
   "venue_address": "14 rue Saint Esprit - // , L-2090, Luxembourg",
   "venue_name": "14 rue Saint Esprit -",
   "verification_evidence": [
@@ -237262,7 +238199,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-co-ski-world-cup-2027",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -237323,7 +238260,7 @@
   "timezone": "Europe/Rome",
   "title": "Ski World Cup — women's speed races, Cortina",
   "trip_suitable": true,
-  "urgency": "plan_ahead",
+  "urgency": "information_pending",
   "venue_address": null,
   "venue_name": "Pista Olympia delle Tofane",
   "verification_evidence": [
@@ -237353,7 +238290,7 @@
     "currency": "GBP",
     "display": "Free",
     "source_url": "https://www.vam.ac.uk/event/gWegRpB4JBP/a-parliament-of-things-jan-2027",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "ticket",
@@ -237396,9 +238333,9 @@
   "hidden": false,
   "history": [],
   "id": "a-parliament-of-things-853df3fb",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-23T12:19:39+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-23T12:19:39+00:00",
    "error": null,
@@ -237443,7 +238380,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/event/gWegRpB4JBP/a-parliament-of-things-jan-2027"
    }
@@ -237521,7 +238458,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-pa-pfw-men-fw27",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -237730,7 +238667,7 @@
     "currency": "GBP",
     "display": "Free",
     "source_url": "https://www.vam.ac.uk/event/47GMb87LW7/shahed-saleem-where-are-you-really-from-jan-2027",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "ticket",
@@ -237773,9 +238710,9 @@
   "hidden": false,
   "history": [],
   "id": "shahed-saleem-where-are-you-really-from-787731bf",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-23T12:19:39+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-23T12:19:39+00:00",
    "error": null,
@@ -237819,7 +238756,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/event/47GMb87LW7/shahed-saleem-where-are-you-really-from-jan-2027"
    }
@@ -237897,7 +238834,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-pa-couture-ss27",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -238265,11 +239202,11 @@
   "hidden": false,
   "history": [],
   "id": "first-person-view-08a9a1c7",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-18T11:19:41+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
-   "checked_at": "2026-12-18T11:19:41+00:00",
+   "checked_at": "2026-12-25T12:14:07+00:00",
    "error": null,
    "ok": true,
    "status": 200
@@ -238311,7 +239248,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-casino-agenda",
     "url": "https://casino-luxembourg.lu/en/agenda/first-person-view"
    }
@@ -238387,9 +239324,9 @@
   "hidden": false,
   "history": [],
   "id": "call-for-applications-master-s-forum-on-54c0289b",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-23T12:19:39+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-23T12:19:39+00:00",
    "error": null,
@@ -238434,7 +239371,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-casino-agenda",
     "url": "https://casino-luxembourg.lu/en/agenda/call-applications-masters-forum-artistic-research-notation"
    }
@@ -238512,7 +239449,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-pa-pfw-women-fw27",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -238655,9 +239592,9 @@
    }
   ],
   "id": "punk-to-pop-10bb7d6b",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-12-17T11:41:08+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-20T10:50:53+00:00",
    "error": null,
@@ -238697,7 +239634,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/exhibitions/punk-to-pop"
    }
@@ -238775,9 +239712,9 @@
   "hidden": false,
   "history": [],
   "id": "eimaischen-4129df3e",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -238817,7 +239754,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/eimaischen"
    }
@@ -238895,9 +239832,9 @@
   "hidden": false,
   "history": [],
   "id": "octave-maertchen-ea31f6fb",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -238937,7 +239874,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/octave"
    }
@@ -239014,9 +239951,9 @@
   "hidden": false,
   "history": [],
   "id": "south-asia-now-fashion-art-design-9988d8fe",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-20T10:50:53+00:00",
    "error": null,
@@ -239056,7 +239993,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/exhibitions/south-asia-now-fashion-art-design"
    }
@@ -239135,7 +240072,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-ve-biennale-architettura-2027",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -239265,7 +240202,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-pa-roland-garros-2027",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -239515,9 +240452,9 @@
   "hidden": false,
   "history": [],
   "id": "sculpture-in-clay-a74ae423",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-20T10:50:53+00:00",
    "error": null,
@@ -239557,7 +240494,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/exhibitions/sculpture-in-clay"
    }
@@ -239758,7 +240695,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-lo-tech-week-2027",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -239893,7 +240830,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-pa-vivatech-2027",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -240022,9 +240959,9 @@
   "hidden": false,
   "history": [],
   "id": "national-holiday-54479757",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -240062,7 +240999,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/national-holiday"
    }
@@ -240141,7 +241078,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-lo-wimbledon-2027",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -240270,9 +241207,9 @@
   "hidden": false,
   "history": [],
   "id": "schueberfouer-2eface58",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-24T12:28:36+00:00",
    "error": null,
@@ -240312,7 +241249,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lu-lcto-whats-on",
     "url": "https://www.luxembourg-city.com/en/what-s-on/event/schueberfouer"
    }
@@ -240389,7 +241326,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-ny-us-open-2027",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -240490,7 +241427,8 @@
     "Official structured data: availability instock (as of 2026-12-21 12:59 UTC)",
     "Official structured data: availability instock (as of 2026-12-22 12:42 UTC)",
     "Official structured data: availability instock (as of 2026-12-23 12:19 UTC)",
-    "Official structured data: availability instock (as of 2026-12-24 12:28 UTC)"
+    "Official structured data: availability instock (as of 2026-12-24 12:28 UTC)",
+    "Official structured data: availability instock (as of 2026-12-25 12:14 UTC)"
    ],
    "free": false,
    "inferred": [
@@ -240505,7 +241443,7 @@
     "min": 20.0,
     "per_person": null,
     "source_url": "https://www.vam.ac.uk/event/mylGBkEBR4D/p26056-songs-my-father-taught-me",
-    "verified_at": "2026-12-24T12:28:36+00:00"
+    "verified_at": "2026-12-25T12:14:07+00:00"
    },
    "primary_action": {
     "kind": "ticket",
@@ -240548,9 +241486,9 @@
   "hidden": false,
   "history": [],
   "id": "songs-my-father-taught-me-724ae072",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-29T05:54:42+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-20T10:50:53+00:00",
    "error": null,
@@ -240587,7 +241525,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/event/mylGBkEBR4D/p26056-songs-my-father-taught-me"
    }
@@ -240671,9 +241609,9 @@
   "hidden": false,
   "history": [],
   "id": "chintz-48a6f31f",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
-  "last_verified_at": "2026-12-24T12:28:36+00:00",
+  "last_verified_at": "2026-12-25T12:14:07+00:00",
   "link_check": {
    "checked_at": "2026-12-20T10:50:53+00:00",
    "error": null,
@@ -240713,7 +241651,7 @@
     "official": true,
     "published_at": null,
     "reliability": 1,
-    "seen_at": "2026-12-24T12:28:36+00:00",
+    "seen_at": "2026-12-25T12:14:07+00:00",
     "source_id": "lo-vam",
     "url": "https://www.vam.ac.uk/exhibitions/chintz"
    }
@@ -240894,7 +241832,7 @@
   "closing_soon": false,
   "confidence": "low",
   "conflicts": [],
-  "coverage": 1,
+  "coverage": 2,
   "curated": true,
   "date_basis": "Historical pattern (mid/late February); no 2027 dates found",
   "date_status": "tentative",
@@ -240916,7 +241854,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-lo-lfw-feb-2027",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
@@ -240937,15 +241875,13 @@
   "review_flags": [],
   "scores": {
    "actionability": 25,
-   "insider": 20,
+   "insider": 8,
    "reasons": {
     "actionability_gaps": [
      "date not confirmed",
      "no booking link"
     ],
-    "insider": [
-     "limited coverage detected (1 monitored source)"
-    ],
+    "insider": [],
     "relevance": [
      "reputable publication",
      "distinctive: fashion week",
@@ -241044,7 +241980,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-ny-nyfw-feb-2027",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "neighborhood": "Citywide",
@@ -241163,7 +242099,7 @@
   "hidden": false,
   "history": [],
   "id": "ev-ve-carnevale-2027",
-  "last_seen_at": "2026-12-24T12:28:36+00:00",
+  "last_seen_at": "2026-12-25T12:14:07+00:00",
   "last_updated_at": "2026-10-25T14:48:00+00:00",
   "last_verified_at": "2026-10-25T14:30:00+01:00",
   "link_check": {
