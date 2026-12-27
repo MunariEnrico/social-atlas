@@ -3,30 +3,21 @@
   "by_city": {
    "cortina": 1,
    "london": 29,
-   "luxembourg": 80,
+   "luxembourg": 78,
    "nyc": 10,
    "paris": 6,
    "venice": 2
   },
-  "live_events": 128,
-  "signals_24h": 7
+  "live_events": 126,
+  "signals_24h": 6
  },
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "empty_note": null,
- "generated_at": "2026-12-26T11:41:47+00:00",
- "run_id": "20261226T114147Z-53fa",
+ "generated_at": "2026-12-27T11:48:36+00:00",
+ "run_id": "20261227T114836Z-5354",
  "sections": {
   "booking_deadlines": [],
   "changes": [
-   {
-    "at": "2026-12-24T12:28:36+00:00",
-    "city": "luxembourg",
-    "event_id": "visite-guidee-reguliere-the-luxembourg-s-1cb8c809",
-    "field": "booking.tickets",
-    "new": "free_entry",
-    "old": "free_registration",
-    "title": "Visite guidée régulière: The Luxembourg Story"
-   },
    {
     "at": "2026-12-25T12:14:07+00:00",
     "city": "luxembourg",
@@ -48,6 +39,33 @@
    {
     "at": "2026-12-26T11:41:47+00:00",
     "city": "luxembourg",
+    "event_id": "city-promenade-78d43d16",
+    "field": "start",
+    "new": "2026-12-26T12:00:00+01:00",
+    "old": "2026-12-26T10:00:00+01:00",
+    "title": "City Promenade"
+   },
+   {
+    "at": "2026-12-26T11:41:47+00:00",
+    "city": "luxembourg",
+    "event_id": "city-promenade-78d43d16",
+    "field": "start",
+    "new": "2026-12-26T13:00:00+01:00",
+    "old": "2026-12-26T12:00:00+01:00",
+    "title": "City Promenade"
+   },
+   {
+    "at": "2026-12-26T11:41:47+00:00",
+    "city": "luxembourg",
+    "event_id": "casemates-du-bock-visite-guidee-cf523a62",
+    "field": "start",
+    "new": "2026-12-26T13:30:00+01:00",
+    "old": "2026-12-26T10:30:00+01:00",
+    "title": "Casemates du Bock - Visite Guidée"
+   },
+   {
+    "at": "2026-12-26T11:41:47+00:00",
+    "city": "luxembourg",
     "event_id": "bachata-classes-in-luxembourg-intermedia-047043fa",
     "field": "start",
     "new": "2027-01-05T21:00:00+01:00",
@@ -64,41 +82,81 @@
     "title": "Bachata classes in Luxembourg – intermediate 2 (A2) | LBF Dance School"
    },
    {
-    "at": "2026-12-26T11:41:47+00:00",
+    "at": "2026-12-27T11:48:36+00:00",
     "city": "luxembourg",
-    "event_id": "casemates-du-bock-visite-guidee-cf523a62",
+    "event_id": "bachata-classes-in-luxembourg-intermedia-047043fa",
     "field": "start",
-    "new": "2026-12-26T13:30:00+01:00",
-    "old": "2026-12-26T10:30:00+01:00",
+    "new": "2027-01-05T20:00:00+01:00",
+    "old": "2027-01-05T21:00:00+01:00",
+    "title": "Bachata classes in Luxembourg – intermediate 2 (A2) | LBF Dance School"
+   },
+   {
+    "at": "2026-12-27T11:48:36+00:00",
+    "city": "luxembourg",
+    "event_id": "bachata-classes-in-luxembourg-intermedia-047043fa",
+    "field": "end",
+    "new": "2027-10-30T21:00:00+01:00",
+    "old": "2027-10-30T22:00:00+01:00",
+    "title": "Bachata classes in Luxembourg – intermediate 2 (A2) | LBF Dance School"
+   },
+   {
+    "at": "2026-12-27T11:48:36+00:00",
+    "city": "luxembourg",
+    "event_id": "bachata-classes-in-luxembourg-intermedia-047043fa",
+    "field": "start",
+    "new": "2027-01-05T21:00:00+01:00",
+    "old": "2027-01-05T20:00:00+01:00",
+    "title": "Bachata classes in Luxembourg – intermediate 2 (A2) | LBF Dance School"
+   },
+   {
+    "at": "2026-12-27T11:48:36+00:00",
+    "city": "luxembourg",
+    "event_id": "bachata-classes-in-luxembourg-intermedia-047043fa",
+    "field": "end",
+    "new": "2027-10-30T22:00:00+01:00",
+    "old": "2027-10-30T21:00:00+01:00",
+    "title": "Bachata classes in Luxembourg – intermediate 2 (A2) | LBF Dance School"
+   },
+   {
+    "at": "2026-12-27T11:48:36+00:00",
+    "city": "luxembourg",
+    "event_id": "casemates-du-bock-visite-guidee-3737a65b",
+    "field": "start",
+    "new": "2026-12-27T13:30:00+01:00",
+    "old": "2026-12-27T10:30:00+01:00",
     "title": "Casemates du Bock - Visite Guidée"
-   },
-   {
-    "at": "2026-12-26T11:41:47+00:00",
-    "city": "luxembourg",
-    "event_id": "city-promenade-78d43d16",
-    "field": "start",
-    "new": "2026-12-26T12:00:00+01:00",
-    "old": "2026-12-26T10:00:00+01:00",
-    "title": "City Promenade"
-   },
-   {
-    "at": "2026-12-26T11:41:47+00:00",
-    "city": "luxembourg",
-    "event_id": "city-promenade-78d43d16",
-    "field": "start",
-    "new": "2026-12-26T13:00:00+01:00",
-    "old": "2026-12-26T12:00:00+01:00",
-    "title": "City Promenade"
    }
   ],
   "discovered_24h": [
    {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2026-12-27T14:00:00+01:00",
+    "event_id": "petrusse-casemates-guided-tour-90012d99",
+    "start": "2026-12-27T13:00:00+01:00",
+    "title": "Pétrusse Casemates - Guided Tour",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   },
+   {
+    "category": "art",
+    "city": "nyc",
+    "end": "2026-12-27T13:00:00-05:00",
+    "event_id": "exhibition-tour-untitled-america-b6e29ab6",
+    "start": "2026-12-27T13:00:00-05:00",
+    "title": "Exhibition Tour: “Untitled” (America)",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   },
+   {
     "category": "art",
     "city": "luxembourg",
-    "end": "2026-12-31T18:00:00+01:00",
-    "event_id": "visite-guidee-reguliere-the-luxembourg-s-9095ca35",
-    "start": "2026-12-31T18:00:00+01:00",
-    "title": "Visite guidée régulière: The Luxembourg Story",
+    "end": "2027-01-02T15:00:00+01:00",
+    "event_id": "regular-guided-tour-the-other-side-of-wi-2f2f8890",
+    "start": "2027-01-02T15:00:00+01:00",
+    "title": "Regular guided tour: The other side of Wil Lofy",
     "urgency": "book_soon",
     "verification_status": "confirmed",
     "why": "official source · happening within two weeks · free"
@@ -106,53 +164,53 @@
    {
     "category": "art",
     "city": "luxembourg",
-    "end": "2027-01-06T19:00:00+01:00",
-    "event_id": "curatorial-tour-kaiho-en-cf14658d",
-    "start": "2027-01-06T18:00:00+01:00",
-    "title": "Curatorial Tour - Kaihō (EN)",
+    "end": "2027-01-02T16:00:00+01:00",
+    "event_id": "guided-tours-of-the-shapes-beyond-geomet-8c1949fb",
+    "start": "2027-01-02T15:00:00+01:00",
+    "title": "Guided tours of the SHAPES - Beyond Geometry exhibition",
     "urgency": "information_pending",
     "verification_status": "confirmed",
     "why": "official source · happening within two weeks"
    },
    {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2027-01-02T16:00:00+01:00",
+    "event_id": "regular-guided-tour-a-stroll-through-art-a7d69118",
+    "start": "2027-01-02T16:00:00+01:00",
+    "title": "Regular guided tour: A stroll through art",
+    "urgency": "book_soon",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · free"
+   },
+   {
     "category": "food",
     "city": "luxembourg",
-    "end": "2027-01-06T21:00:00+01:00",
-    "event_id": "qoc-queers-of-colour-79aad484",
-    "start": "2027-01-06T19:00:00+01:00",
-    "title": "QOC - Queers Of Colour",
-    "urgency": "information_pending",
+    "end": "2027-01-06T21:30:00+01:00",
+    "event_id": "peer-gynt-bd17216a",
+    "start": "2027-01-06T19:30:00+01:00",
+    "title": "Peer Gynt",
+    "urgency": "book_soon",
     "verification_status": "confirmed",
     "why": "official source · happening within two weeks"
    },
    {
     "category": "culture",
     "city": "luxembourg",
-    "end": "2027-01-05T23:00:00+01:00",
-    "event_id": "thomas-decock-trio-feef05d1",
-    "start": "2027-01-05T20:30:00+01:00",
-    "title": "Thomas Decock Trio",
-    "urgency": "information_pending",
-    "verification_status": "confirmed",
-    "why": "official source · happening within two weeks"
-   },
-   {
-    "category": "nightlife",
-    "city": "luxembourg",
-    "end": "2027-01-06T19:00:00+01:00",
-    "event_id": "open-floor-clubbing-9d247406",
-    "start": "2027-01-06T19:00:00+01:00",
-    "title": "Open Floor: Clubbing",
+    "end": "2027-01-06T21:30:00+01:00",
+    "event_id": "neijoersconcert-1799af78",
+    "start": "2027-01-06T19:30:00+01:00",
+    "title": "Neijoersconcert",
     "urgency": "book_soon",
     "verification_status": "confirmed",
-    "why": "official source · happening within two weeks · free"
+    "why": "official source · happening within two weeks"
    },
    {
     "category": "art",
     "city": "luxembourg",
     "end": null,
-    "event_id": "casemates-de-la-petrusse-visite-guidee-051c2275",
-    "start": "2026-12-26T12:00:00+01:00",
+    "event_id": "casemates-de-la-petrusse-visite-guidee-7b689a31",
+    "start": "2026-12-27T12:00:00+01:00",
     "title": "Casemates de la Pétrusse - Visite Guidée",
     "urgency": "information_pending",
     "verification_status": "confirmed",
@@ -162,8 +220,8 @@
     "category": "art",
     "city": "luxembourg",
     "end": null,
-    "event_id": "city-promenade-78d43d16",
-    "start": "2026-12-26T13:00:00+01:00",
+    "event_id": "city-promenade-756b569e",
+    "start": "2026-12-27T13:00:00+01:00",
     "title": "City Promenade",
     "urgency": "information_pending",
     "verification_status": "confirmed",
@@ -173,31 +231,9 @@
     "category": "art",
     "city": "luxembourg",
     "end": null,
-    "event_id": "casemates-du-bock-visite-guidee-cf523a62",
-    "start": "2026-12-26T13:30:00+01:00",
+    "event_id": "casemates-du-bock-visite-guidee-3737a65b",
+    "start": "2026-12-27T13:30:00+01:00",
     "title": "Casemates du Bock - Visite Guidée",
-    "urgency": "information_pending",
-    "verification_status": "confirmed",
-    "why": "official source · happening within two weeks"
-   },
-   {
-    "category": "art",
-    "city": "luxembourg",
-    "end": null,
-    "event_id": "visites-guidees-de-l-exposition-shapes-b-26d4c41f",
-    "start": "2026-12-26T14:00:00+01:00",
-    "title": "Visites guidées de l'exposition \"SHAPES - Beyond Geometry\"",
-    "urgency": "information_pending",
-    "verification_status": "confirmed",
-    "why": "official source · happening within two weeks"
-   },
-   {
-    "category": "seasonal",
-    "city": "luxembourg",
-    "end": null,
-    "event_id": "winterlights-promenade-586441dd",
-    "start": "2026-12-26T16:30:00+01:00",
-    "title": "Winterlights Promenade",
     "urgency": "information_pending",
     "verification_status": "confirmed",
     "why": "official source · happening within two weeks"
@@ -205,100 +241,49 @@
   ],
   "discovered_24h_signals": [
    {
-    "city": "nyc",
-    "signal_id": "sig-aa3a54379eb2",
-    "source": "Bing News — NYC openings",
-    "title": "New York City’s 10 Best New Restaurants of 2026",
-    "url": "https://observer.com/list/new-york-city-best-new-restaurants-2026/"
-   },
-   {
-    "city": "cortina",
-    "signal_id": "sig-83fef5c2ceb1",
-    "source": "Bing News — Cortina eventi",
-    "title": "Non solo sci e après-ski: cinque dessert che valgono una sosta a Cortina",
-    "url": "https://www.italiaatavola.net/check-in/2026/12/25/non-solo-sci-e-apres-ski-cinque-dessert-che-valgono-una-sosta-a-cortina/123069/"
-   },
-   {
-    "city": "london",
-    "signal_id": "sig-72dcc0b3a7f3",
-    "source": "Bing News — London openings",
-    "title": "Major UK fast food chain reveals 176 locations staying OPEN on Christmas Day – and you can get deliveries too",
-    "url": "https://www.thesun.co.uk/money/41482461/fast-food-chain-open-christmas-day/"
-   },
-   {
-    "city": "london",
-    "signal_id": "sig-700e7be0fcc9",
-    "source": "Bing News — London openings",
-    "title": "Former Morito Head Chef Marianna Leivaditaki Is Opening Her First Solo Restaurant in Walthamstow",
-    "url": "https://londontheinside.com/former-morito-head-chef-marianna-leivaditaki-is-opening-her-first-solo-restaurant-in-walthamstow/"
-   },
-   {
-    "city": "cortina",
-    "signal_id": "sig-3cc0ec99b08b",
-    "source": "Bing News — Cortina eventi",
-    "title": "Rosso 70, il film degli Scoiattoli di Cortina al festival di Banff",
-    "url": "https://www.planetmountain.com/it/notizie/eventi/rosso-70-il-film-degli-scoiattoli-di-cortina-al-festival-di-banff.html"
+    "city": "paris",
+    "signal_id": "sig-52cf7662603c",
+    "source": "Connaissance des Arts",
+    "title": "Paris, Bordeaux, Aix-en-Provence, Lille… 11 expositions pour admirer l’artisanat d’art en 2027 dans toute la France",
+    "url": "https://www.connaissancedesarts.com/metiers_art/savoir-faire/paris-bordeaux-aix-en-provence-lille-11-expositions-pour-admirer-lartisanat-dart-en-2027-dans-toute-la-france-11219864/"
    },
    {
     "city": "paris",
-    "signal_id": "sig-0b175bb7ef02",
+    "signal_id": "sig-d0b243d4c3c7",
+    "source": "Vogue France",
+    "title": "Les 8 tendances pulls de l'automne-hiver 2026-2027",
+    "url": "https://www.vogue.fr/article/tendances-pulls-automne-hiver-2026-2027"
+   },
+   {
+    "city": "paris",
+    "signal_id": "sig-076f7e8903d8",
     "source": "Bing News — Paris ouvertures",
-    "title": "30 couverts dans le quartier des Halles à Paris : un an après sa victoire dans Top Chef, Quentin Mauro annonce l'ouverture de son premier restaurant en mars 2027",
-    "url": "https://www.purepeople.com/article/30-couverts-dans-le-quartier-des-halles-a-paris-un-an-apres-sa-victoire-dans-top-chef-quentin-mauro-annonce-louverture-de-son-premier-restaurant-en-mars-2027_a557318/1"
+    "title": "Le patriarcat relégué au passé dans un musée éphémère à Paris",
+    "url": "https://fr.news.yahoo.com/patriarcat-rel%C3%A9gu%C3%A9-au-pass%C3%A9-mus%C3%A9e-093405448.html"
    },
    {
     "city": "nyc",
-    "signal_id": "sig-faed73f89e41",
+    "signal_id": "sig-73f1d53baaa9",
     "source": "Bing News — NYC openings",
-    "title": "LINE FRIENDS Launches 'LOVE HOUSE' Pop-Up to Celebrate Landmark BT21 10th Anniversary, the First for an Artist Character IP, Expressing Gratitude to 50 Million UNISTARS",
-    "url": "https://finance.yahoo.com/media-advertising/articles/line-friends-launches-love-house-213000097.html"
+    "title": "This hibachi restaurant is opening more fast-food chains. See where",
+    "url": "https://www.charlotteobserver.com/news/business/article318685156.html"
+   },
+   {
+    "city": "nyc",
+    "signal_id": "sig-5d50f402ff3e",
+    "source": "Bing News — NYC gallery openings",
+    "title": "Guggenheim Museum Cuts 14 Percent of New York Staff After Abu Dhabi Opening",
+    "url": "https://news.artnet.com/art-world/guggenheim-museum-layoffs-2851395"
+   },
+   {
+    "city": "london",
+    "signal_id": "sig-49358cf82dbb",
+    "source": "Bing News — London openings",
+    "title": "9 New London Restaurants To Try, Winter 2027",
+    "url": "https://uk.style.yahoo.com/9-london-restaurants-try-winter-120000628.html"
    }
   ],
   "last_minute": [
-   {
-    "category": "food",
-    "city": "luxembourg",
-    "end": "2026-12-27T14:00:00+01:00",
-    "event_id": "visite-reguliere-city-visions-9e19547d",
-    "start": "2026-12-27T14:00:00+01:00",
-    "title": "Visite régulière : City Visions",
-    "urgency": "act_now",
-    "verification_status": "confirmed",
-    "why": "official source · happening within two weeks · free"
-   },
-   {
-    "category": "art",
-    "city": "luxembourg",
-    "end": "2026-12-27T15:00:00+01:00",
-    "event_id": "regelma-ige-fuhrung-the-luxembourg-story-37621cd2",
-    "start": "2026-12-27T15:00:00+01:00",
-    "title": "Regelmäßige Führung: The Luxembourg Story",
-    "urgency": "act_now",
-    "verification_status": "confirmed",
-    "why": "official source · happening within two weeks · free"
-   },
-   {
-    "category": "food",
-    "city": "luxembourg",
-    "end": "2026-12-27T15:00:00+01:00",
-    "event_id": "regelma-ige-fuhrung-the-other-side-of-wi-679563fe",
-    "start": "2026-12-27T15:00:00+01:00",
-    "title": "Regelmäßige Führung : The other side of Wil Lofy",
-    "urgency": "act_now",
-    "verification_status": "confirmed",
-    "why": "official source · happening within two weeks · free"
-   },
-   {
-    "category": "art",
-    "city": "luxembourg",
-    "end": "2026-12-27T16:00:00+01:00",
-    "event_id": "regular-guided-tour-the-luxembourg-story-b220a8f0",
-    "start": "2026-12-27T16:00:00+01:00",
-    "title": "Regular guided tour: The Luxembourg Story",
-    "urgency": "act_now",
-    "verification_status": "confirmed",
-    "why": "official source · happening within two weeks · free"
-   },
    {
     "category": "food",
     "city": "luxembourg",
@@ -317,6 +302,28 @@
     "event_id": "museum-break-snowy-fingertips-52c33eb2",
     "start": "2026-12-29T10:15:00+01:00",
     "title": "Museum Break : Snowy Fingertips",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · free"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2026-12-29T14:00:00+01:00",
+    "event_id": "museum-break-le-lac-magique-4d52805f",
+    "start": "2026-12-29T14:00:00+01:00",
+    "title": "Museum Break : Le lac magique",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · free"
+   },
+   {
+    "category": "culture",
+    "city": "luxembourg",
+    "end": "2026-12-28T20:00:00+01:00",
+    "event_id": "open-floor-funk-and-disco-0c53981a",
+    "start": "2026-12-28T20:00:00+01:00",
+    "title": "Open Floor: Funk and Disco",
     "urgency": "act_now",
     "verification_status": "confirmed",
     "why": "official source · happening within two weeks · free"
@@ -396,22 +403,22 @@
     "why": "opening reported by WWD"
    },
    {
-    "city": "nyc",
-    "published_at": "2026-12-19T18:31:32+00:00",
-    "signal_id": "sig-6e57d8460bfe",
-    "source": "Bing News — NYC gallery openings",
-    "title": "Iconic Guggenheim Museum lays off 14 percent of its New York staff after opening in Abu Dhabi",
-    "url": "https://www.msn.com/en-us/news/other/iconic-guggenheim-museum-lays-off-14-percent-of-its-new-york-staff-after-opening-in-abu-dhabi/ar-AA2jXQXU",
-    "why": "opening reported by Bing News — NYC gallery openings"
+    "city": "paris",
+    "published_at": "2026-12-27T06:00:37+00:00",
+    "signal_id": "sig-52cf7662603c",
+    "source": "Connaissance des Arts",
+    "title": "Paris, Bordeaux, Aix-en-Provence, Lille… 11 expositions pour admirer l’artisanat d’art en 2027 dans toute la France",
+    "url": "https://www.connaissancedesarts.com/metiers_art/savoir-faire/paris-bordeaux-aix-en-provence-lille-11-expositions-pour-admirer-lartisanat-dart-en-2027-dans-toute-la-france-11219864/",
+    "why": "opening reported by Connaissance des Arts"
    },
    {
-    "city": "paris",
-    "published_at": "2026-12-20T05:08:00+00:00",
-    "signal_id": "sig-5fa5c07fdd05",
-    "source": "Bing News — Paris vernissages",
-    "title": "Noël 2026 en famille : 10 expositions à voir à Paris et en Île-de-France",
-    "url": "https://www.sortiraparis.com/enfant-famille/guides/263746-noel-2026-en-famille-10-expositions-a-voir-a-paris-et-en-ile-de-france",
-    "why": "opening reported by Bing News — Paris vernissages"
+    "city": "venice",
+    "published_at": "2026-12-21T00:53:38+00:00",
+    "signal_id": "sig-03c3a7ed8d6f",
+    "source": "Bing News — Venezia aperture",
+    "title": "A Venezia apre un bar con 110 vinili dove si va per ascoltare musica, mangiare e bere",
+    "url": "https://www.msn.com/it-it/notizie/other/a-venezia-apre-un-bar-con-110-vinili-dove-si-va-per-ascoltare-musica-mangiare-e-bere/ar-AA2k1HEY",
+    "why": "opening reported by Bing News — Venezia aperture"
    }
   ],
   "plan_a_trip": [
@@ -508,17 +515,6 @@
    {
     "category": "art",
     "city": "nyc",
-    "end": "2026-12-27T14:00:00-05:00",
-    "event_id": "exhibition-tour-the-lost-world-the-art-o-a90996e5",
-    "start": "2026-12-27T14:00:00-05:00",
-    "title": "Exhibition Tour: The Lost World: The Art of Minnie Evans",
-    "urgency": "information_pending",
-    "verification_status": "confirmed",
-    "why": "official source · distinctive: limited · happening within two weeks"
-   },
-   {
-    "category": "art",
-    "city": "nyc",
     "end": "2026-12-29T12:00:00-05:00",
     "event_id": "exhibition-tour-roy-lichtenstein-like-ne-dabdba41",
     "start": "2026-12-29T12:00:00-05:00",
@@ -561,37 +557,48 @@
     "why": "official source · distinctive: premiere · happening within two weeks"
    },
    {
-    "category": "food",
+    "category": "art",
     "city": "luxembourg",
-    "end": "2026-12-26T14:00:00+01:00",
-    "event_id": "petrusse-casemates-guided-tour-01e8a2b3",
-    "start": "2026-12-26T13:00:00+01:00",
-    "title": "Pétrusse Casemates - Guided Tour",
+    "end": "2026-12-27T15:00:00+01:00",
+    "event_id": "regelma-ige-fuhrung-the-luxembourg-story-37621cd2",
+    "start": "2026-12-27T15:00:00+01:00",
+    "title": "Regelmäßige Führung: The Luxembourg Story",
     "urgency": "act_now",
     "verification_status": "confirmed",
-    "why": "official source · happening within two weeks"
-   },
-   {
-    "category": "art",
-    "city": "nyc",
-    "end": "2026-12-26T13:00:00-05:00",
-    "event_id": "exhibition-tour-untitled-america-a816f525",
-    "start": "2026-12-26T13:00:00-05:00",
-    "title": "Exhibition Tour: “Untitled” (America)",
-    "urgency": "information_pending",
-    "verification_status": "confirmed",
-    "why": "official source · happening within two weeks"
+    "why": "official source · happening within two weeks · seen in 2 sources · free"
    },
    {
     "category": "art",
     "city": "luxembourg",
-    "end": "2026-12-26T16:00:00+01:00",
-    "event_id": "guided-tours-of-the-shapes-beyond-geomet-63ecd380",
-    "start": "2026-12-26T15:00:00+01:00",
-    "title": "Guided tours of the SHAPES - Beyond Geometry exhibition",
+    "end": "2026-12-27T15:00:00+01:00",
+    "event_id": "regelma-ige-fuhrung-the-other-side-of-wi-679563fe",
+    "start": "2026-12-27T15:00:00+01:00",
+    "title": "Regelmäßige Führung : The other side of Wil Lofy",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · seen in 2 sources · free"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2026-12-27T16:00:00+01:00",
+    "event_id": "regular-guided-tour-the-luxembourg-story-b220a8f0",
+    "start": "2026-12-27T16:00:00+01:00",
+    "title": "Regular guided tour: The Luxembourg Story",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · seen in 2 sources · free"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2026-12-27T17:00:00+01:00",
+    "event_id": "visites-guidees-de-l-exposition-la-vie-s-b226fc9d",
+    "start": "2026-12-27T16:00:00+01:00",
+    "title": "Visites guidées de l'exposition La vie secrète du Naturmusée",
     "urgency": "information_pending",
     "verification_status": "confirmed",
-    "why": "official source · happening within two weeks"
+    "why": "official source · happening within two weeks · seen in 2 sources"
    },
    {
     "category": "art",
@@ -605,15 +612,15 @@
     "why": "official source · happening within two weeks"
    },
    {
-    "category": "food",
-    "city": "luxembourg",
-    "end": "2026-12-27T11:00:00+01:00",
-    "event_id": "visite-guidee-reguliere-fundatio-e7636afc",
-    "start": "2026-12-27T11:00:00+01:00",
-    "title": "Visite guidée régulière : Fundatio",
-    "urgency": "act_now",
+    "category": "art",
+    "city": "nyc",
+    "end": "2026-12-27T12:00:00-05:00",
+    "event_id": "a-closer-look-guided-close-looking-throu-7d968bcc",
+    "start": "2026-12-27T12:00:00-05:00",
+    "title": "A Closer Look: Guided Close-Looking Through Dialogue",
+    "urgency": "information_pending",
     "verification_status": "confirmed",
-    "why": "official source · happening within two weeks · free"
+    "why": "official source · happening within two weeks"
    }
   ],
   "tonight": [],
@@ -621,9 +628,20 @@
    {
     "category": "art",
     "city": "nyc",
-    "end": "2026-12-26T15:00:00-05:00",
-    "event_id": "exhibition-tour-roy-lichtenstein-like-ne-1b9c5c99",
-    "start": "2026-12-26T15:00:00-05:00",
+    "end": "2026-12-27T14:00:00-05:00",
+    "event_id": "exhibition-tour-the-lost-world-the-art-o-a90996e5",
+    "start": "2026-12-27T14:00:00-05:00",
+    "title": "Exhibition Tour: The Lost World: The Art of Minnie Evans",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: limited · happening within two weeks"
+   },
+   {
+    "category": "art",
+    "city": "nyc",
+    "end": "2026-12-27T15:00:00-05:00",
+    "event_id": "exhibition-tour-roy-lichtenstein-like-ne-3a1bddf3",
+    "start": "2026-12-27T15:00:00-05:00",
     "title": "Exhibition Tour: Roy Lichtenstein: Like New",
     "urgency": "information_pending",
     "verification_status": "confirmed",
@@ -632,10 +650,10 @@
    {
     "category": "art",
     "city": "luxembourg",
-    "end": "2026-12-26T15:00:00+01:00",
-    "event_id": "regular-guided-tour-the-other-side-of-wi-ef556b4b",
-    "start": "2026-12-26T15:00:00+01:00",
-    "title": "Regular guided tour: The other side of Wil Lofy",
+    "end": "2026-12-27T14:00:00+01:00",
+    "event_id": "visite-reguliere-city-visions-9e19547d",
+    "start": "2026-12-27T14:00:00+01:00",
+    "title": "Visite régulière : City Visions",
     "urgency": "act_now",
     "verification_status": "confirmed",
     "why": "official source · happening within two weeks · seen in 2 sources · free"
@@ -643,10 +661,10 @@
    {
     "category": "art",
     "city": "luxembourg",
-    "end": "2026-12-26T16:00:00+01:00",
-    "event_id": "regular-guided-tour-a-stroll-through-art-dc25cce4",
-    "start": "2026-12-26T16:00:00+01:00",
-    "title": "Regular guided tour: A stroll through art",
+    "end": "2026-12-27T14:15:00+01:00",
+    "event_id": "decouvrez-la-muerbelsmillen-97cfe7ee",
+    "start": "2026-12-27T14:15:00+01:00",
+    "title": "Découvrez la Muerbelsmillen",
     "urgency": "act_now",
     "verification_status": "confirmed",
     "why": "official source · happening within two weeks · seen in 2 sources · free"
@@ -654,24 +672,13 @@
    {
     "category": "art",
     "city": "luxembourg",
-    "end": "2026-12-26T22:00:00+01:00",
-    "event_id": "ugly-sweater-xmas-party-73052aa1",
-    "start": "2026-12-26T22:00:00+01:00",
-    "title": "UGLY SWEATER XMAS PARTY",
-    "urgency": "information_pending",
+    "end": "2026-12-27T15:00:00+01:00",
+    "event_id": "from-renoir-to-monet-impressionism-from-23eaae4a",
+    "start": "2026-12-27T15:00:00+01:00",
+    "title": "From Renoir to Monet. Impressionism from the Rau Collection",
+    "urgency": "monitor",
     "verification_status": "confirmed",
-    "why": "official source · happening within two weeks · seen in 2 sources"
-   },
-   {
-    "category": "art",
-    "city": "nyc",
-    "end": "2026-12-26T12:00:00-05:00",
-    "event_id": "a-closer-look-guided-close-looking-throu-59794910",
-    "start": "2026-12-26T12:00:00-05:00",
-    "title": "A Closer Look: Guided Close-Looking Through Dialogue",
-    "urgency": "information_pending",
-    "verification_status": "confirmed",
-    "why": "official source · happening within two weeks"
+    "why": "official source · happening within two weeks · seen in 2 sources · sold out per official listing"
    }
   ]
  },
