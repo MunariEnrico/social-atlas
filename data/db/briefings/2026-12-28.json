@@ -1,0 +1,660 @@
+{
+ "counts": {
+  "by_city": {
+   "cortina": 1,
+   "london": 29,
+   "luxembourg": 78,
+   "nyc": 9,
+   "paris": 6,
+   "venice": 2
+  },
+  "live_events": 125,
+  "signals_24h": 7
+ },
+ "date": "2026-12-28",
+ "empty_note": null,
+ "generated_at": "2026-12-28T14:18:51+00:00",
+ "run_id": "20261228T141851Z-dfb4",
+ "sections": {
+  "booking_deadlines": [],
+  "changes": [
+   {
+    "at": "2026-12-27T11:48:36+00:00",
+    "city": "luxembourg",
+    "event_id": "casemates-du-bock-visite-guidee-3737a65b",
+    "field": "start",
+    "new": "2026-12-27T13:30:00+01:00",
+    "old": "2026-12-27T10:30:00+01:00",
+    "title": "Casemates du Bock - Visite Guidée"
+   },
+   {
+    "at": "2026-12-28T14:18:51+00:00",
+    "city": "luxembourg",
+    "event_id": "bachata-classes-in-luxembourg-beginners-03a9d94e",
+    "field": "start",
+    "new": "2027-01-06T20:30:00+01:00",
+    "old": "2027-01-05T19:00:00+01:00",
+    "title": "Dominican Bachata classes in Luxembourg – beginners (A0) | LBF Dance School"
+   },
+   {
+    "at": "2026-12-28T14:18:51+00:00",
+    "city": "luxembourg",
+    "event_id": "bachata-classes-in-luxembourg-beginners-03a9d94e",
+    "field": "end",
+    "new": "2027-10-30T21:30:00+01:00",
+    "old": "2027-10-30T20:00:00+01:00",
+    "title": "Dominican Bachata classes in Luxembourg – beginners (A0) | LBF Dance School"
+   },
+   {
+    "at": "2026-12-28T14:18:51+00:00",
+    "city": "luxembourg",
+    "event_id": "bachata-classes-in-luxembourg-beginners-03a9d94e",
+    "field": "booking.tickets",
+    "new": "ticketed",
+    "old": "sold_out_verified",
+    "title": "Dominican Bachata classes in Luxembourg – beginners (A0) | LBF Dance School"
+   },
+   {
+    "at": "2026-12-27T11:48:36+00:00",
+    "city": "luxembourg",
+    "event_id": "bachata-classes-in-luxembourg-intermedia-047043fa",
+    "field": "start",
+    "new": "2027-01-05T20:00:00+01:00",
+    "old": "2027-01-05T21:00:00+01:00",
+    "title": "Bachata classes in Luxembourg – intermediate 2 (A2) | LBF Dance School"
+   },
+   {
+    "at": "2026-12-27T11:48:36+00:00",
+    "city": "luxembourg",
+    "event_id": "bachata-classes-in-luxembourg-intermedia-047043fa",
+    "field": "end",
+    "new": "2027-10-30T21:00:00+01:00",
+    "old": "2027-10-30T22:00:00+01:00",
+    "title": "Bachata classes in Luxembourg – intermediate 2 (A2) | LBF Dance School"
+   },
+   {
+    "at": "2026-12-27T11:48:36+00:00",
+    "city": "luxembourg",
+    "event_id": "bachata-classes-in-luxembourg-intermedia-047043fa",
+    "field": "start",
+    "new": "2027-01-05T21:00:00+01:00",
+    "old": "2027-01-05T20:00:00+01:00",
+    "title": "Bachata classes in Luxembourg – intermediate 2 (A2) | LBF Dance School"
+   },
+   {
+    "at": "2026-12-27T11:48:36+00:00",
+    "city": "luxembourg",
+    "event_id": "bachata-classes-in-luxembourg-intermedia-047043fa",
+    "field": "end",
+    "new": "2027-10-30T22:00:00+01:00",
+    "old": "2027-10-30T21:00:00+01:00",
+    "title": "Bachata classes in Luxembourg – intermediate 2 (A2) | LBF Dance School"
+   },
+   {
+    "at": "2026-12-28T14:18:51+00:00",
+    "city": "luxembourg",
+    "event_id": "bachata-classes-in-luxembourg-intermedia-047043fa",
+    "field": "start",
+    "new": "2027-01-05T20:00:00+01:00",
+    "old": "2027-01-05T21:00:00+01:00",
+    "title": "Bachata classes in Luxembourg – intermediate 2 (A2) | LBF Dance School"
+   },
+   {
+    "at": "2026-12-28T14:18:51+00:00",
+    "city": "luxembourg",
+    "event_id": "bachata-classes-in-luxembourg-intermedia-047043fa",
+    "field": "end",
+    "new": "2027-10-30T21:00:00+01:00",
+    "old": "2027-10-30T22:00:00+01:00",
+    "title": "Bachata classes in Luxembourg – intermediate 2 (A2) | LBF Dance School"
+   },
+   {
+    "at": "2026-12-28T14:18:51+00:00",
+    "city": "luxembourg",
+    "event_id": "bachata-classes-in-luxembourg-intermedia-047043fa",
+    "field": "start",
+    "new": "2027-01-05T21:00:00+01:00",
+    "old": "2027-01-05T20:00:00+01:00",
+    "title": "Bachata classes in Luxembourg – intermediate 2 (A2) | LBF Dance School"
+   },
+   {
+    "at": "2026-12-28T14:18:51+00:00",
+    "city": "luxembourg",
+    "event_id": "bachata-classes-in-luxembourg-intermedia-047043fa",
+    "field": "end",
+    "new": "2027-10-30T22:00:00+01:00",
+    "old": "2027-10-30T21:00:00+01:00",
+    "title": "Bachata classes in Luxembourg – intermediate 2 (A2) | LBF Dance School"
+   }
+  ],
+  "discovered_24h": [
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2027-01-01T15:30:00+01:00",
+    "event_id": "petrusse-casemates-guided-tour-82cd5fde",
+    "start": "2027-01-01T14:30:00+01:00",
+    "title": "Pétrusse Casemates - Guided Tour",
+    "urgency": "book_soon",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   },
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2027-01-02T12:30:00+01:00",
+    "event_id": "bock-casemates-guided-tour-4bca35da",
+    "start": "2027-01-02T11:30:00+01:00",
+    "title": "Bock Casemates - Guided Tour",
+    "urgency": "book_soon",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   },
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2027-01-03T11:00:00+01:00",
+    "event_id": "visite-guidee-reguliere-fundatio-6308ed2a",
+    "start": "2027-01-03T11:00:00+01:00",
+    "title": "Visite guidée régulière : Fundatio",
+    "urgency": "book_soon",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · free"
+   },
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2027-01-03T14:00:00+01:00",
+    "event_id": "visite-reguliere-city-visions-abd2d5dc",
+    "start": "2027-01-03T14:00:00+01:00",
+    "title": "Visite régulière : City Visions",
+    "urgency": "book_soon",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · free"
+   },
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2027-01-03T15:00:00+01:00",
+    "event_id": "regelma-ige-fuhrung-the-other-side-of-wi-f6922f94",
+    "start": "2027-01-03T15:00:00+01:00",
+    "title": "Regelmäßige Führung : The other side of Wil Lofy",
+    "urgency": "book_soon",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · free"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2027-01-03T15:00:00+01:00",
+    "event_id": "from-renoir-to-monet-impressionism-from-01ec908c",
+    "start": "2027-01-03T15:00:00+01:00",
+    "title": "From Renoir to Monet. Impressionism from the Rau Collection",
+    "urgency": "monitor",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · sold out per official listing"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2027-01-03T15:00:00+01:00",
+    "event_id": "regelma-ige-fuhrung-the-luxembourg-story-4d298192",
+    "start": "2027-01-03T15:00:00+01:00",
+    "title": "Regelmäßige Führung: The Luxembourg Story",
+    "urgency": "book_soon",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · free"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2027-01-03T17:00:00+01:00",
+    "event_id": "visites-guidees-de-l-exposition-la-vie-s-cfc5d46f",
+    "start": "2027-01-03T16:00:00+01:00",
+    "title": "Visites guidées de l'exposition La vie secrète du Naturmusée",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2027-01-03T16:00:00+01:00",
+    "event_id": "regular-guided-tour-the-luxembourg-story-0b8d8d33",
+    "start": "2027-01-03T16:00:00+01:00",
+    "title": "Regular guided tour: The Luxembourg Story",
+    "urgency": "book_soon",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · free"
+   },
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2027-01-07T17:30:00+01:00",
+    "event_id": "drawing-the-body-and-space-15e52bac",
+    "start": "2027-01-07T17:30:00+01:00",
+    "title": "Drawing the body and space",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   }
+  ],
+  "discovered_24h_signals": [
+   {
+    "city": "paris",
+    "signal_id": "sig-75c8a8cef0cd",
+    "source": "Bing News — Paris ouvertures",
+    "title": "Nouvelles cartes et paris réussis : nos 5 restaurants et 5 bars coups de cœur de 2026",
+    "url": "https://www.businessmarches.com/nouvelles-cartes-paris-reussis-nos-5-restaurants-5-bars-coups-coeur-2026/"
+   },
+   {
+    "city": "paris",
+    "signal_id": "sig-5fbf613280ac",
+    "source": "Bing News — Paris vernissages",
+    "title": "Après la caverne du Pont-Neuf, JR dévoile une œuvre monumentale dans les entrailles de la gare du Nord",
+    "url": "https://www.leparisien.fr/info-paris-ile-de-france-oise/transports/apres-la-caverne-du-pont-neuf-jr-devoile-une-oeuvre-monumentale-dans-les-entrailles-de-la-gare-du-nord-20-12-2026-VXG7IDZPO5BZ7G3SZMDKFYULII.php"
+   },
+   {
+    "city": "nyc",
+    "signal_id": "sig-e60ed4a5bf21",
+    "source": "Bing News — NYC openings",
+    "title": "Inside Keys Soulcare Let Me Glow NYC pop-up",
+    "url": "https://www.msn.com/en-us/news/other/inside-keys-soulcare-let-me-glow-nyc-pop-up/vi-AA2kraLx"
+   },
+   {
+    "city": "nyc",
+    "signal_id": "sig-5edef35ffdb9",
+    "source": "Bing News — NYC gallery openings",
+    "title": "NYC’s Guggenheim Museum axes 14% of staff just days after opening $1B Abu Dhabi outpost",
+    "url": "https://www.msn.com/en-us/news/other/nyc-s-guggenheim-museum-axes-14-of-staff-just-days-after-opening-1b-abu-dhabi-outpost/ar-AA2jZSkw"
+   },
+   {
+    "city": "london",
+    "signal_id": "sig-49ffe098104d",
+    "source": "Bing News — London openings",
+    "title": "9 New London Restaurants To Try, Winter 2027",
+    "url": "https://www.forbes.com/sites/joanneshurvell/2026/12/26/8-new-london-restaurants-to-try-winter-2027/"
+   },
+   {
+    "city": "paris",
+    "signal_id": "sig-ac734eb34c1e",
+    "source": "The Art Newspaper",
+    "title": "The most exciting museum openings in 2027",
+    "url": "https://www.theartnewspaper.com/2026/12/28/the-most-exciting-museum-openings-in-2027"
+   },
+   {
+    "city": "nyc",
+    "signal_id": "sig-41b6e53030e2",
+    "source": "Wallpaper*",
+    "title": "We check in at NoMad Singapore, a tropical take on New York glamour",
+    "url": "https://www.wallpaper.com/travel/hotels/nomad-singapore-review"
+   }
+  ],
+  "last_minute": [
+   {
+    "category": "nightlife",
+    "city": "luxembourg",
+    "end": "2026-12-30T22:00:00+01:00",
+    "event_id": "chicken-wings-5aa23b96",
+    "start": "2026-12-30T17:00:00+01:00",
+    "title": "CHICKEN WINGS",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   }
+  ],
+  "new_openings": [
+   {
+    "city": "paris",
+    "published_at": "2026-12-22T12:10:59+00:00",
+    "signal_id": "sig-0c05ad3ed130",
+    "source": "Connaissance des Arts",
+    "title": "Paris : les 7 meilleures expositions à découvrir en famille pendant les vacances de Noël",
+    "url": "https://www.connaissancedesarts.com/arts-expositions/paris/paris-les-7-meilleures-expositions-a-decouvrir-en-famille-pendant-les-vacances-de-noel-11219829/",
+    "why": "opening reported by Connaissance des Arts"
+   },
+   {
+    "city": "paris",
+    "published_at": "2026-12-22T17:00:19+00:00",
+    "signal_id": "sig-80567e9b8cd6",
+    "source": "Connaissance des Arts",
+    "title": "Vacances de Noël à Paris : 9 expositions photo incontournables pour illuminer les jours entre les fêtes",
+    "url": "https://www.connaissancedesarts.com/arts-expositions/photographie/vacances-de-noel-a-paris-9-expositions-photo-incontournables-pour-illuminer-les-jours-entre-les-fetes-11219812/",
+    "why": "opening reported by Connaissance des Arts"
+   },
+   {
+    "city": "nyc",
+    "published_at": "2026-12-22T18:20:03+00:00",
+    "signal_id": "sig-d800f21c7afa",
+    "source": "Eater New York",
+    "title": "The Most-Read Eater New York Stories of 2026",
+    "url": "https://ny.eater.com/news/415960/most-read-nyc-restaurant-stories-of-2026",
+    "why": "opening reported by Eater New York"
+   },
+   {
+    "city": "nyc",
+    "published_at": "2026-12-23T05:39:21+00:00",
+    "signal_id": "sig-54db81c92875",
+    "source": "FashionUnited",
+    "title": "JD Sports reaches milestone with 50th store opening in the New York region",
+    "url": "https://fashionunited.com/news/retail/jd-sports-reaches-milestone-with-50th-store-opening-in-the-new-york-region/2026122376446",
+    "why": "opening reported by FashionUnited"
+   },
+   {
+    "city": "paris",
+    "published_at": "2026-12-23T08:00:32+00:00",
+    "signal_id": "sig-a854d2a186f1",
+    "source": "Connaissance des Arts",
+    "title": "Du musée du Louvre au château de Sceaux : comment la duchesse de Berry, princesse rebelle, a imposé la folie du style « à la cathédrale » avec cet exceptionnel coffret néo-gothique de Sèvres",
+    "url": "https://www.connaissancedesarts.com/arts-expositions/du-musee-du-louvre-au-chateau-de-sceaux-comment-la-duchesse-de-berry-princesse-rebelle-et-icone-de-mode-a-impose-la-folie-du-style-a-la-cathedrale-avec-cet-exceptionnel-coffret-neo-g-11219814/",
+    "why": "opening reported by Connaissance des Arts"
+   },
+   {
+    "city": "london",
+    "published_at": "2026-12-23T15:51:18+00:00",
+    "signal_id": "sig-9fc03e860e4e",
+    "source": "FashionUnited",
+    "title": "Wolf & Badger launches AI-powered storefront to help shoppers discover independent designers",
+    "url": "https://fashionunited.com/news/business/wolf-badger-launches-ai-powered-storefront-to-help-shoppers-discover-independent-designers/2026122376454",
+    "why": "opening reported by FashionUnited"
+   },
+   {
+    "city": "nyc",
+    "published_at": "2026-12-23T16:59:44+00:00",
+    "signal_id": "sig-8bc436a6419d",
+    "source": "6sqft",
+    "title": "The Apollo gives sneak peek of $80M restoration ahead of grand reopening",
+    "url": "https://www.6sqft.com/the-apollo-gives-sneak-peek-of-80m-restoration-ahead-of-grand-reopening/",
+    "why": "opening reported by 6sqft"
+   },
+   {
+    "city": "cortina",
+    "published_at": "2026-12-24T06:01:00+00:00",
+    "signal_id": "sig-0702ff384d0a",
+    "source": "WWD",
+    "title": "Known for Collectible Design and Interiors, Achille Salvagni Makes His Hospitality Debut",
+    "url": "https://wwd.com/home-design/interior-design/achille-salvagni-makes-hospitality-debut-le-graal-1239507811/",
+    "why": "opening reported by WWD"
+   },
+   {
+    "city": "paris",
+    "published_at": "2026-12-27T06:00:37+00:00",
+    "signal_id": "sig-52cf7662603c",
+    "source": "Connaissance des Arts",
+    "title": "Paris, Bordeaux, Aix-en-Provence, Lille… 11 expositions pour admirer l’artisanat d’art en 2027 dans toute la France",
+    "url": "https://www.connaissancedesarts.com/metiers_art/savoir-faire/paris-bordeaux-aix-en-provence-lille-11-expositions-pour-admirer-lartisanat-dart-en-2027-dans-toute-la-france-11219864/",
+    "why": "opening reported by Connaissance des Arts"
+   },
+   {
+    "city": "nyc",
+    "published_at": "2026-12-27T22:52:39+00:00",
+    "signal_id": "sig-41b6e53030e2",
+    "source": "Wallpaper*",
+    "title": "We check in at NoMad Singapore, a tropical take on New York glamour",
+    "url": "https://www.wallpaper.com/travel/hotels/nomad-singapore-review",
+    "why": "opening reported by Wallpaper*"
+   }
+  ],
+  "plan_a_trip": [
+   {
+    "category": "fashion",
+    "city": "paris",
+    "end": "2027-01-24",
+    "event_id": "ev-pa-pfw-men-fw27",
+    "start": "2027-01-19",
+    "title": "Paris Fashion Week — Menswear FW 2027-28",
+    "urgency": "plan_ahead",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: fashion week · worth a trip"
+   },
+   {
+    "category": "art",
+    "city": "venice",
+    "end": "2027-11-21",
+    "event_id": "ev-ve-biennale-architettura-2027",
+    "start": "2027-05-08",
+    "title": "Biennale Architettura 2027",
+    "urgency": "plan_ahead",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: biennale · worth a trip"
+   },
+   {
+    "category": "fashion",
+    "city": "paris",
+    "end": "2027-03-09",
+    "event_id": "ev-pa-pfw-women-fw27",
+    "start": "2027-03-01",
+    "title": "Paris Fashion Week — Womenswear FW 2027-28",
+    "urgency": "plan_ahead",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: fashion week · worth a trip"
+   },
+   {
+    "category": "sports",
+    "city": "paris",
+    "end": "2027-06-06",
+    "event_id": "ev-pa-roland-garros-2027",
+    "start": "2027-05-23",
+    "title": "Roland-Garros 2027",
+    "urgency": "plan_ahead",
+    "verification_status": "announced_pending",
+    "why": "organiser/partner source · distinctive: grand slam · worth a trip"
+   },
+   {
+    "category": "sports",
+    "city": "london",
+    "end": "2027-07-11",
+    "event_id": "ev-lo-wimbledon-2027",
+    "start": "2027-06-28",
+    "title": "The Championships, Wimbledon 2027",
+    "urgency": "plan_ahead",
+    "verification_status": "announced_pending",
+    "why": "organiser/partner source · distinctive: grand slam · worth a trip"
+   },
+   {
+    "category": "seasonal",
+    "city": "venice",
+    "end": "2027-02-09",
+    "event_id": "ev-ve-carnevale-2027",
+    "start": null,
+    "title": "Carnevale di Venezia 2027",
+    "urgency": "information_pending",
+    "verification_status": "expected",
+    "why": "official source · distinctive: opening · worth a trip"
+   },
+   {
+    "category": "fashion",
+    "city": "paris",
+    "end": "2027-01-28",
+    "event_id": "ev-pa-couture-ss27",
+    "start": "2027-01-25",
+    "title": "Haute Couture Week — Spring/Summer 2027",
+    "urgency": "plan_ahead",
+    "verification_status": "confirmed",
+    "why": "official source · worth a trip"
+   },
+   {
+    "category": "business",
+    "city": "london",
+    "end": "2027-06-11T17:00:00+00:00",
+    "event_id": "ev-lo-tech-week-2027",
+    "start": "2027-06-07T09:00:00+00:00",
+    "title": "London Tech Week 2027",
+    "urgency": "plan_ahead",
+    "verification_status": "confirmed",
+    "why": "official source · worth a trip"
+   }
+  ],
+  "this_week": [
+   {
+    "category": "art",
+    "city": "nyc",
+    "end": "2026-12-29T12:00:00-05:00",
+    "event_id": "exhibition-tour-roy-lichtenstein-like-ne-dabdba41",
+    "start": "2026-12-29T12:00:00-05:00",
+    "title": "Exhibition Tour: Roy Lichtenstein: Like New",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: limited · happening within two weeks"
+   },
+   {
+    "category": "nightlife",
+    "city": "luxembourg",
+    "end": "2026-12-31T19:00:00+01:00",
+    "event_id": "2027-loading-8b0cdefc",
+    "start": "2026-12-31T19:00:00+01:00",
+    "title": "2027 LOADING...",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: limited · happening within two weeks"
+   },
+   {
+    "category": "culture",
+    "city": "luxembourg",
+    "end": "2026-12-31T22:00:00+01:00",
+    "event_id": "candide-4b851cd5",
+    "start": "2026-12-31T19:30:00+01:00",
+    "title": "Candide",
+    "urgency": "book_soon",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: premiere · happening within two weeks"
+   },
+   {
+    "category": "art",
+    "city": "nyc",
+    "end": "2026-12-28T11:00:00-05:00",
+    "event_id": "a-closer-look-guided-close-looking-throu-03668344",
+    "start": "2026-12-28T11:00:00-05:00",
+    "title": "A Closer Look: Guided Close-Looking Through Dialogue",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   },
+   {
+    "category": "art",
+    "city": "nyc",
+    "end": "2026-12-28T13:00:00-05:00",
+    "event_id": "exhibition-tour-untitled-america-592d3344",
+    "start": "2026-12-28T13:00:00-05:00",
+    "title": "Exhibition Tour: “Untitled” (America)",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2026-12-29T10:15:00+01:00",
+    "event_id": "museum-break-snowy-fingertips-52c33eb2",
+    "start": "2026-12-29T10:15:00+01:00",
+    "title": "Museum Break : Snowy Fingertips",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · free"
+   },
+   {
+    "category": "art",
+    "city": "nyc",
+    "end": "2026-12-29T12:00:00-05:00",
+    "event_id": "a-closer-look-guided-close-looking-throu-a187f3a3",
+    "start": "2026-12-29T11:00:00-05:00",
+    "title": "A Closer Look: Guided Close-Looking Through Dialogue",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2026-12-29T14:00:00+01:00",
+    "event_id": "museum-break-le-lac-magique-4d52805f",
+    "start": "2026-12-29T14:00:00+01:00",
+    "title": "Museum Break : Le lac magique",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · free"
+   },
+   {
+    "category": "food",
+    "city": "luxembourg",
+    "end": "2026-12-29T20:00:00+01:00",
+    "event_id": "moien-queers-0924a266",
+    "start": "2026-12-29T18:30:00+01:00",
+    "title": "Moien, Queers!",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2026-12-31T18:00:00+01:00",
+    "event_id": "visite-guidee-reguliere-the-luxembourg-s-9095ca35",
+    "start": "2026-12-31T18:00:00+01:00",
+    "title": "Visite guidée régulière: The Luxembourg Story",
+    "urgency": "book_soon",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · free"
+   }
+  ],
+  "tonight": [],
+  "top_today": [
+   {
+    "category": "culture",
+    "city": "luxembourg",
+    "end": "2026-12-31T13:00:00+01:00",
+    "event_id": "stage-theatre-cinema-99a312f1",
+    "start": "2026-12-28T09:00:00+01:00",
+    "title": "Stage Théâtre/Cinéma",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: debut · happening within two weeks"
+   },
+   {
+    "category": "art",
+    "city": "nyc",
+    "end": "2026-12-28T12:00:00-05:00",
+    "event_id": "exhibition-tour-roy-lichtenstein-like-ne-67300466",
+    "start": "2026-12-28T12:00:00-05:00",
+    "title": "Exhibition Tour: Roy Lichtenstein: Like New",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: limited · happening within two weeks"
+   },
+   {
+    "category": "art",
+    "city": "nyc",
+    "end": "2026-12-28T14:00:00-05:00",
+    "event_id": "exhibition-tour-the-lost-world-the-art-o-17049476",
+    "start": "2026-12-28T14:00:00-05:00",
+    "title": "Exhibition Tour: The Lost World: The Art of Minnie Evans",
+    "urgency": "information_pending",
+    "verification_status": "confirmed",
+    "why": "official source · distinctive: limited · happening within two weeks"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2026-12-28T18:00:00+01:00",
+    "event_id": "open-floor-breaking-5a3b5323",
+    "start": "2026-12-28T18:00:00+01:00",
+    "title": "Open Floor: Breaking",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · seen in 2 sources · free"
+   },
+   {
+    "category": "art",
+    "city": "luxembourg",
+    "end": "2026-12-28T20:00:00+01:00",
+    "event_id": "open-floor-funk-and-disco-0c53981a",
+    "start": "2026-12-28T20:00:00+01:00",
+    "title": "Open Floor: Funk and Disco",
+    "urgency": "act_now",
+    "verification_status": "confirmed",
+    "why": "official source · happening within two weeks · seen in 2 sources · free"
+   }
+  ]
+ },
+ "timezone": "Europe/Luxembourg"
+}
